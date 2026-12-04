@@ -55,19 +55,22 @@ chara	jpp	ipa	alt_group	note
 譏	gei1	kei45		
 機	gei1	kei45		
 磯	gei1	kei45		
-鬼	gai2	kɐi323		又读kvɐi³²³
+鬼	gai2	kɐi323		
+鬼	gvai2	kvɐi323		又讀
 溉	kuoi3	kʰuɔi33		
 既	gei3	kei33		
 貴	gai3	kɐi33		
 肥	fei4	fei31		
 翡	fei2	fei323		
-狒	fai3	fɐi33		又读fɐt⁵²
+狒	fai3	fɐi33		
+狒	fat9	fɐt52		
 飛	fei1	fei45		
 非	fei1	fei45		
 扉	fei1	fei45		
 匪	fei2	fei323		
-沸	fai3	fɐi33		俗读fɐt⁵²
-痱	bui6	pui52		
+沸	fai3	fɐi33		
+沸	fat9	fɐt52		俗讀
+痱	bui6	pui52		白讀
 緋	fei2	fei323		
 誹	fei2	fei323		
 輜	zei1	ʦei45		
@@ -78,7 +81,7 @@ chara	jpp	ipa	alt_group	note
 止	zi2	ʦi323		
 趾	zi2	ʦi323		
 址	zi2	ʦi323		
-織	zik1	ʦɪk45		
+織	zik7	ʦɪk45		
 誌	zi3	ʦi33		
 志	zi3	ʦi33		
 痣	zi3	ʦi33		
@@ -93,11 +96,14 @@ chara	jpp	ipa	alt_group	note
 已	ji5	ji312		
 以	ji5	ji312		
 異	ji6	ji52		
-姬	gei1	kei45		又读kʰei⁴⁵
-食	sik6	sɪk52		
-疑	ji4	ji31		又读ȵi³¹
+姬	gei1	kei45		
+姬	kei1	kʰei45		
+食	sik9	sɪk52		
+疑	ji4	ji31		
+疑	nji4	ȵi31		
 擬	ji5	ji312		
-思	slei1	ɬei45		
+思	slei1	ɬei45		思想
+思	slei1	ɬei45		意思
 絲	slei1	ɬei45		
 伺	zei6	ʦei52		伺候
 司	slei1	ɬei45		
@@ -105,7 +111,8 @@ chara	jpp	ipa	alt_group	note
 辭	cei4	ʦʰei31		
 祠	cei4	ʦʰei31		
 巳	zei6	ʦei52		
-似	cei5	ʦʰei312		又读ʦʰei³³
+似	cei5	ʦʰei312		
+似	cei3	ʦʰei33		
 祀	zei6	ʦei52		
 姒	cei5	ʦʰei312		
 嗣	zei6	ʦei52		
@@ -120,18 +127,23 @@ chara	jpp	ipa	alt_group	note
 欺	hei1	hei45		
 杞	gei2	kei323		
 起	hei2	hei323		
-亟	gik1	kɪk45		
+亟	gik7	kɪk45		亟請
+亟	gik7	kɪk45		亟需
 詩	si1	si45		
 試	si3	si33		
 始	ci2	ʦʰi323		
-幟	zik1	ʦɪk45		又读ʦʰi³³
+幟	zik7	ʦɪk45		
+幟	ci3	ʦʰi33		又读
+幟	zi3	ʦi33		可能為誤讀
 史	si2	si323		
 使	si2	si323		使用
 使	si3	si33		使者
 駛	sai2	sɐi323		
 而	nji4	ȵi31		
 耳	nji5	ȵi312		
-餌	nji5	ȵi312		又读nei³¹²
+餌	nji5	ȵi312		
+餌	nei5	nei312		又讀
+洱	nei5	nei312		
 期	kei4	kʰei31		日期
 淇	kei4	kʰei31		
 琪	kei4	kʰei31		
@@ -147,7 +159,8 @@ chara	jpp	ipa	alt_group	note
 鯉	lei5	lei312		
 吏	lei6	lei52		
 裏	lei5	lei312		
-仔	zai2	ʦɐi323		
+仔	zai2	ʦɐi323		仔細
+仔	zai2	ʦɐi323		豬仔
 滋	zei1	ʦei45		
 孜	zei1	ʦei45		
 子	zei2	ʦei323		
@@ -161,14 +174,15 @@ chara	jpp	ipa	alt_group	note
 慈	cei4	ʦʰei31		
 字	zei6	ʦei52		
 牸	zei6	ʦei52		
-廁	ci3	ʦʰi33		又读ʦʰei³³
+廁	ci3	ʦʰi33		
+廁	cei3	ʦʰei33		
 仕	si6	si52		
 士	si6	si52		
 持	ci4	ʦʰi31		
 治	zi6	ʦi52		
 峙	zei6	ʦei52		
-植	zik6	ʦɪk52		
-值	zik6	ʦɪk52		
+植	zik9	ʦɪk52		
+值	zik9	ʦɪk52		
 痔	zi3	ʦi33		
 痴	ci1	ʦʰi45		
 恥	ci2	ʦʰi323		
@@ -176,11 +190,14 @@ chara	jpp	ipa	alt_group	note
 癡	ci1	ʦʰi45		
 時	si4	si31		
 市	si5	si312		
-恃	si6	si52		又读ʦʰi³¹²
+恃	si6	si52		
+恃	ci5	ʦʰi312		
 侍	si6	si52		
 嗤	ci1	ʦʰi45		
 齒	ci2	ʦʰi323		
-熾	zi3	ʦi33		又读ʦʰɪk⁴⁵
+熾	zi3	ʦi33		
+熾	ci3	ʦʰi33		
+熾	zik7	ʦɪk45		
 肢	zi1	ʦi45		
 支	zi1	ʦi45		
 只	zi2	ʦi323		
@@ -191,7 +208,7 @@ chara	jpp	ipa	alt_group	note
 縊	ai3	ʔɐi33		
 移	ji4	ji31		
 易	ji6	ji52		容易
-易	jik6	jɪk52		交易
+易	jik9	jɪk52		交易
 賜	cei3	ʦʰei33		
 璽	slaai2	ɬai323		
 斯	slei1	ɬei45		
@@ -215,7 +232,9 @@ chara	jpp	ipa	alt_group	note
 岐	kei4	kʰei31		
 雌	ci1	ʦʰi45		
 此	cei2	ʦʰei323		
-刺	ci3	ʦʰi33		又读ʦʰɪk⁴⁵;ʦʰei³³
+刺	ci3	ʦʰi33		常用音
+刺	cei3	ʦʰei33		
+刺	cik7	ʦʰɪk45		白讀
 譬	pei3	pʰei33		
 瀰	nei4	nei31		
 獼	nei4	nei31		
@@ -225,20 +244,24 @@ chara	jpp	ipa	alt_group	note
 離	lei4	lei31		
 麗	lai6	lɐi52		
 璃	lei4	lei31		琉璃
-璃	lei1	lei45		玻璃又读lei³¹
+璃	lei1	lei45		玻璃
+璃	lei4	lei31		又读
 漓	lei4	lei31		
 籬	lei4	lei31		
-累	lui5	lui312		累積；果實累累，同「纍」
+累	lui5	lui312		累積
 累	lui6	lui52		受累；連累
-荔	lai6	lɐi52		又读lai⁵²
+累	lui5	lui312		果實累累，同「纍」
+荔	lai6	lɐi52		
+荔	laai6	lai52		白讀
 劑	zai1	ʦɐi45		
 紫	zei2	ʦei323		
-積	zik1	ʦɪk45		
+積	zik7	ʦɪk45		
 規	kai1	kʰɐi45		
-漬	zik1	ʦɪk45		
+漬	zik7	ʦɪk45		
 氏	si6	si52		姓氏
 垂	sui4	sui31		
-匙	si4	si31		
+匙	si4	si31		鑰匙
+匙	si4	si31		茶匙，湯匙，一本作「瓷」
 是	si6	si52		
 睡	sui6	sui52		
 瑞	slui6	ɬui52		
@@ -262,8 +285,10 @@ chara	jpp	ipa	alt_group	note
 椅	ji2	ji323		
 漪	ji1	ji45		
 倚	ji2	ji323		
-萎	wai2	wɐi323		又读wɐi³¹²
-委	wai2	wɐi323		委託,又读wɐi³¹²
+萎	wai2	wɐi323		
+萎	wai5	wɐi312		
+委	wai2	wɐi323		委託
+委	wai5	wɐi312		
 儀	nji4	ȵi31		
 宜	nji4	ȵi31		
 誼	nji4	ȵi31		
@@ -283,21 +308,26 @@ chara	jpp	ipa	alt_group	note
 綺	ji2	ji323		
 虧	kai1	kʰɐi45		
 跪	gai6	kɐi52		
-灑	saa2	sa323		又读ɬa³²³
+灑	saa2	sa323		
+灑	slaa2	ɬa323		
 奇	kei4	kʰei31		奇怪
 琦	kei4	kʰei31		
-騎	kei4	kʰei31		
+騎	kei4	kʰei31		騎馬，動詞
+騎	ke4	kʰɛ31		罕见，動詞
+騎	kei4	kʰei31		鐵騎
 技	gei6	kei52		
 披	pei1	pʰei45		
 糜	mei4	mei31		
+靡	mei4	mei31		
 靡	mei4	mei31		
 妓	gei6	kei52		
 畸	kei1	kʰei45		
 詭	gai2	kɐi323		
 寄	gei3	kei33		
 羈	gei1	kei45		
-差	caa1	ʦʰa45		參差；差別
+差	caa1	ʦʰa45		參差
 差	caai1	ʦʰai45		出差
+差	caa1	ʦʰa45		差別
 揣	cun2	ʦʰun323		
 池	ci4	ʦʰi31		
 錘	cui4	ʦʰui31		鐵錘，稱錘
@@ -309,11 +339,14 @@ chara	jpp	ipa	alt_group	note
 被	pei6	pʰei52		被動
 碑	bei1	pei45		
 彼	pei2	pʰei323		
+跛	bai1	pɐi45		站立時重心偏於某一足上
 跛	bai1	pɐi45		
+跛	bai1	pɐi45		白讀
 陂	bei1	pei45		
 髀	pei4	pʰei31		
 脂	zi1	ʦi45		
-錐	zui1	ʦui45		白读ȵui⁴⁵
+錐	zui1	ʦui45		
+錐	njui1	ȵui45		白读
 指	zi2	ʦi323		
 旨	zi2	ʦi323		
 摯	zi3	ʦi33		
@@ -325,7 +358,8 @@ chara	jpp	ipa	alt_group	note
 寅	jan4	jɐn31		
 姨	ji4	ji31		
 惟	wai4	wɐi31		
-唯	wai4	wɐi31		
+唯	wai4	wɐi31		唯一
+唯	wai4	wɐi31		唯唯諾諾
 遺	wai4	wɐi31		遺失
 維	wai4	wɐi31		
 彝	ji4	ji31		
@@ -336,7 +370,8 @@ chara	jpp	ipa	alt_group	note
 邃	slui6	ɬui52		
 粹	cui3	ʦʰui33		
 四	slei3	ɬei33		
-肆	slei3	ɬei33		
+肆	slei3	ɬei33		肆意
+肆	slei3	ɬei33		四的大寫
 祟	sung4	sʊŋ31		
 駟	slei3	ɬei33		
 遂	slui6	ɬui52		
@@ -363,7 +398,7 @@ chara	jpp	ipa	alt_group	note
 纍	lui5	lui312		
 梨	lei4	lei31		
 壘	lui5	lui312		堡壘
-壘	lat6	lɐt52		神荼鬱壘
+壘	lat9	lɐt52		神荼鬱壘
 履	lei5	lei312		
 淚	lui6	lui52		
 利	lei6	lei52		
@@ -378,19 +413,21 @@ chara	jpp	ipa	alt_group	note
 癸	gai3	kɐi33		
 季	gai3	kɐi33		
 地	dei6	tei52		
-悴	cui5	ʦʰui312		又读ʦʰui³³
+悴	cui5	ʦʰui312		
+悴	cui3	ʦʰui33		又读
 萃	cui3	ʦʰui33		
 瓷	cei4	ʦʰei31		
 自	zei6	ʦei52		
-嫉	zat6	ʦɐt52		
+嫉	zat9	ʦɐt52		
 糍	cei4	ʦʰei31		
 誰	sui4	sui31		
 視	si6	si52		
 嗜	si3	si33		
 推	tui1	tʰui45		
-出	cat1	ʦʰɐt45		
+出	cat7	ʦʰɐt45		
 琵	pi4	pʰi31		
-比	bei2	pei323		
+比	bei2	pei323		比鄰
+比	bei2	pei323		比較
 枇	pi4	pʰi31		
 鼻	bei6	pei52		
 妣	bei2	pei323		
@@ -401,7 +438,8 @@ chara	jpp	ipa	alt_group	note
 胝	zi1	ʦi45		
 追	zui1	ʦui45		
 致	zi3	ʦi33		
-質	zat1	ʦɐt45		
+質	zat7	ʦɐt45		人質
+質	zat7	ʦɐt45		物質
 帷	wai4	wɐi31		
 位	wai6	wɐi52		
 懿	ji5	ji312		
@@ -420,7 +458,8 @@ chara	jpp	ipa	alt_group	note
 丕	pei1	pʰei45		
 尼	nai4	nɐi31		
 呢	ni1	ni45		語氣助詞
-膩	nai6	nɐi52		又读nei⁵²
+膩	nai6	nɐi52		
+膩	nei6	nei52		又读
 麋	mei4	mei31		
 薇	mei4	mei31		
 黴	mui4	mui31		
@@ -442,7 +481,9 @@ chara	jpp	ipa	alt_group	note
 愧	kai3	kʰɐi33		
 遲	ci4	ʦʰi31		
 槌	cui4	ʦʰui31		
-椎	zui1	ʦui45		
+椎	zui1	ʦui45		鐵椎
+椎	njui1	ȵui45		又读
+椎	zui1	ʦui45		脊椎
 鎚	cui4	ʦʰui31		
 莉	lei6	lei52		
 墜	zui6	ʦui52		
@@ -467,16 +508,16 @@ chara	jpp	ipa	alt_group	note
 溫	wan1	wɐn45		
 穩	wan2	wɐn323		
 瘟	wan1	wɐn45		
-兀	ngat6	ŋɐt52		
+兀	ngat9	ŋɐt52		
 孫	slun1	ɬun45		
 損	slun2	ɬun323		
 遜	slun3	ɬun33		
-屑	slit3	ɬit3		
-窣	slat1	ɬɐt45		
+屑	slit8	ɬit3		
+窣	slat7	ɬɐt45		
 昏	fan1	fɐn45		
 婚	fan1	fɐn45		
-惚	fat1	fɐt45		
-忽	fat1	fɐt45		
+惚	fat7	fɐt45		
+忽	fat7	fɐt45		
 渾	wan4	wɐn31		渾人，雄渾
 棍	gan3	kɐn33		
 混	gan6	kɐn52		
@@ -484,43 +525,47 @@ chara	jpp	ipa	alt_group	note
 坤	kan1	kʰɐn45		
 壼	wu4	wu31		
 困	kan3	kʰɐn33		
-窟	kat1	kʰɐt45		
+窟	kat7	kʰɐt45		
 燉	dan3	tɐn33		
-突	dat6	tɐt52		
+突	dat9	tɐt52		
 村	cun1	ʦʰun45		
 寸	cun3	ʦʰun33		
-猝	cut6	ʦʰut52		
+猝	cut9	ʦʰut52		
 噴	pan3	pʰɐn33		
 嫩	nun6	nun52		
 門	mun4	mun31		
 悶	mun6	mun52		
-沒	mut6	mut52		
+沒	mut9	mut52		
 論	lan6	lɐn52		討論
 論	lan4	lɐn31		論語
 尊	zun1	ʦun45		
 樽	zun1	ʦun45		
 昆	kan1	kʰɐn45		
-骨	gat1	kɐt45		
-滑	waat6	wat52		
+骨	gat7	kɐt45		
+滑	waat9	wat52		滑稽
+滑	waat9	wat52		光滑
 鯤	kan1	kʰɐn45		
-墩	dan1	tɐn45		又读tɐn³²³
+墩	dan1	tɐn45		
+墩	dan2	tɐn323		白讀
 頓	dan6	tɐn52		安頓
-咄	cut3	ʦʰut3		
-屯	tun4	tʰun31		又读tɐn³¹
+咄	cut8	ʦʰut3		
+屯	tun4	tʰun31		
+屯	tun4	tʰun31		
+屯	tan4	tʰɐn31		又读
 臀	tan4	tʰɐn31		
 豚	tun4	tʰun31		
 沌	dan6	tɐn52		
 遁	dan6	tɐn52		
 鈍	tan5	tʰɐn312		
-凸	dat6	tɐt52		
+凸	dat9	tɐt52		
 蹲	dun1	tun45		
 存	cun4	ʦʰun31		
 盆	pun4	pʰun31		
-脖	but6	put52		
-渤	but6	put52		
-勃	but6	put52		
-?	but6	put52		
-餑	but6	put52		
+脖	but9	put52		
+渤	but9	put52		
+勃	but9	put52		
+𡋯	but9	put52		
+餑	but9	put52		
 奔	ban1	pɐn45		
 本	bun2	pun323		
 笨	ban6	pɐn52		
@@ -533,7 +578,7 @@ chara	jpp	ipa	alt_group	note
 員	jin4	jin31		
 蘊	wan6	wɐn52		
 醞	wan6	wɐn52		
-鬱	wat1	wɐt45		
+鬱	wat7	wɐt45		
 薰	fan1	fɐn45		
 醺	fan1	fɐn45		
 燻	fan1	fɐn45		
@@ -543,28 +588,31 @@ chara	jpp	ipa	alt_group	note
 勳	fan1	fɐn45		
 葷	fan1	fɐn45		
 郡	gan6	kɐn52		
-掘	gat6	kɐt52		
-倔	gat6	kɐt52		
-崛	gat6	kɐt52		
+掘	gat9	kɐt52		
+倔	gat9	kɐt52		
+崛	gat9	kɐt52		
 芬	fan1	fɐn45		
 紛	fan1	fɐn45		
-忿	fan5	fɐn312		又读fɐn⁵²
-拂	fat6	fɐt52		白读pʰɐt⁵²
-彿	fat6	fɐt52		
+忿	fan5	fɐn312		
+忿	fan6	fɐn52		又读
+拂	fat9	fɐt52		文讀
+拂	pat9	pʰɐt52		白讀
+彿	fat9	fɐt52		
 聞	man4	mɐn31		
 文	man4	mɐn31		文字
-蚊	man4	mɐn31		白读mɐn⁴⁵
+蚊	man4	mɐn31		
+蚊	man1	mɐn45		白讀
 紋	man4	mɐn31		
 刎	man5	mɐn312		
 吻	man5	mɐn312		
 問	man6	mɐn52		
 紊	man5	mɐn312		
-物	mat6	mɐt52		
-勿	mat6	mɐt52		
+物	mat9	mɐt52		
+勿	mat9	mɐt52		
 雯	man4	mɐn31		
 軍	gan1	kɐn45		
 君	gan1	kɐn45		
-屈	kat1	kʰɐt45		
+屈	kat7	kʰɐt45		
 分	fan6	fɐn52		本分
 分	fan1	fɐn45		分開
 焚	fan4	fɐn31		
@@ -572,30 +620,34 @@ chara	jpp	ipa	alt_group	note
 頒	baan1	pan45		
 氛	fan1	fɐn45		
 憤	fan5	fɐn312		
-佛	fat6	fɐt52		佛教
-佛	fat1	fɐt45		仿佛
+佛	fat9	fɐt52		佛教
+佛	fat7	fɐt45		仿佛
 扮	baan6	pan52		
 粉	fan2	fɐn323		
 糞	fan3	fɐn33		
 奮	fan5	fɐn312		
-弗	fat6	fɐt52		
-殷	jan1	jɐn45		
+弗	fat9	fɐt52		
+殷	jan1	jɐn45		殷切
+殷	jan1	jɐn45		殷紅
 隱	jan5	jɐn312		
 齦	ngan4	ŋɐn31		
-屹	ngat6	ŋɐt52		
+屹	ngat9	ŋɐt52		
 欣	jan1	jɐn45		
-迄	ngat3	ŋɐt3		
-乞	hat1	hɐt45		
+迄	ngat9	ŋɐt52		
+乞	hat7	hɐt45		
 芹	kan4	kʰɐn31		
 勤	kan4	kʰɐn31		
 近	kan5	kʰɐn312		白讀
-近	gan6	kɐn52		靠近
+近	gan6	kɐn52		文讀：靠近
 筋	gan1	kɐn45		
 斤	gan1	kɐn45		
 槿	gan2	kɐn323		
 謹	gan2	kɐn323		
-吃	hat1	hɐt45		
-訖	hat1	hɐt45		
+吃	hat7	hɐt45		口吃
+吃	hik7	hɪk45		口吃
+吃	hat7	hɐt45		
+吃	hik7	hɪk45		又读
+訖	hat7	hɐt45		
 振	zan3	ʦɐn33		
 諄	zan1	ʦɐn45		
 真	zan1	ʦɐn45		
@@ -606,8 +658,10 @@ chara	jpp	ipa	alt_group	note
 賑	zan3	ʦɐn33		
 震	zan3	ʦɐn33		
 盹	dan2	tɐn323		
-侄	zat6	ʦɐt52		
+侄	zat9	ʦɐt52		
+娠	san4	sɐn31		
 娠	san4	sɐn31		妊娠
+蛭	zi3	ʦi33		
 蛭	zi3	ʦi33		
 甄	zan1	ʦɐn45		
 洇	jan1	jɐn45		
@@ -617,16 +671,18 @@ chara	jpp	ipa	alt_group	note
 茵	jan1	jɐn45		
 姻	jan1	jɐn45		
 印	jan3	jɐn33		
-壹	jat1	jɐt45		
-一	jat1	jɐt45		
+壹	jat7	jɐt45		
+一	jat7	jɐt45		
 蚓	jan5	jɐn312		
+蚓	han2	hɐn323		白讀
 引	jan5	jɐn312		
-逸	jat6	jɐt52		
-溢	jat6	jɐt52		
-佚	jat6	jɐt52		
+逸	jat9	jɐt52		
+溢	jat9	jɐt52		
+佚	jat9	jɐt52		
 勻	wan4	wɐn31		
 允	wan5	wɐn312		
 尹	wan5	wɐn312		
+鷸	wat9	wɐt52		
 峻	zan3	ʦɐn33		
 荀	can4	ʦʰɐn31		
 浚	zan3	ʦɐn33		
@@ -639,29 +695,31 @@ chara	jpp	ipa	alt_group	note
 訊	slan3	ɬɐn33		
 迅	slan3	ɬɐn33		
 信	slan3	ɬɐn33		
-窸	slik1	ɬɪk45		
-悉	slik1	ɬɪk45		
-膝	slat1	ɬɐt45		
-恤	slat1	ɬɐt45		
-蟋	slik1	ɬɪk45		
-戌	slat1	ɬɐt45		
+窸	slik7	ɬɪk45		
+悉	slik7	ɬɪk45		
+膝	slat7	ɬɐt45		
+恤	slat7	ɬɐt45		
+蟋	slik7	ɬɪk45		
+戌	slat7	ɬɐt45		
 殉	slan3	ɬɐn33		
 巡	can4	ʦʰɐn31		
 馴	fan3	fɐn33		
 旬	can4	ʦʰɐn31		
 循	can4	ʦʰɐn31		
-詰	kit3	kʰit3		
+詰	kit8	kʰit3		
 身	san1	sɐn45		
 申	san1	sɐn45		
 伸	san1	sɐn45		
 紳	san1	sɐn45		
-呻	san1	sɐn45		白读sɐn³³
+呻	san1	sɐn45		文讀
+呻	san3	sɐn33		白讀
 舜	san6	sɐn52		
 瞬	san3	sɐn33		
-失	sat1	sɐt45		
-室	sat1	sɐt45		
+失	sat7	sɐt45		
+室	sat7	sɐt45		
 人	njan4	ȵɐn31		
-仁	njan4	ȵɐn31		
+仁	njan4	ȵɐn31		常用讀音
+仁	ngan4	ŋɐn31		又讀：『砂仁』
 忍	njan2	ȵɐn323		
 仞	njan6	ȵɐn52		
 閏	njan6	ȵɐn52		
@@ -669,20 +727,20 @@ chara	jpp	ipa	alt_group	note
 認	njan6	ȵɐn52		
 潤	njan6	ȵɐn52		
 韌	njan6	ȵɐn52		
-日	njat6	ȵɐt52		
+日	njat9	ȵɐt52		
 軔	njan6	ȵɐn52		
 竣	zan3	ʦɐn33		
 親	can1	ʦʰɐn45		親人
 親	can3	ʦʰɐn33		親家
-柒	cat1	ʦʰɐt45		
-七	cat1	ʦʰɐt45		
-漆	cat1	ʦʰɐt45		
+柒	cat7	ʦʰɐt45		
+七	cat7	ʦʰɐt45		
+漆	cat7	ʦʰɐt45		
 黢	zan3	ʦɐn33		
 繽	ban1	pɐn45		
-匹	pat1	pʰɐt45		
+匹	pat7	pʰɐt45		
 民	man4	mɐn31		
-謐	mat6	mɐt52		
-蜜	mat6	mɐt52		
+謐	mat9	mɐt52		
+蜜	mat9	mɐt52		
 泯	man5	mɐn312		
 麟	lan4	lɐn31		
 磷	lan4	lɐn31		
@@ -696,9 +754,9 @@ chara	jpp	ipa	alt_group	note
 藺	lan6	lɐn52		
 遴	lan4	lɐn31		
 吝	lan6	lɐn52		
-栗	lat6	lɐt52		
-律	lat6	lɐt52		
-慄	lat6	lɐt52		
+栗	lat9	lɐt52		
+律	lat9	lɐt52		
+慄	lat9	lɐt52		
 粼	lan4	lɐn31		
 嶙	lan4	lɐn31		
 侖	lan4	lɐn31		
@@ -708,24 +766,24 @@ chara	jpp	ipa	alt_group	note
 俊	zan3	ʦɐn33		
 晉	zan3	ʦɐn33		
 駿	zan3	ʦɐn33		
-卒	zat1	ʦɐt45		士卒
-唧	zik1	ʦɪk45		
+卒	zat7	ʦɐt45		士卒
+唧	zik7	ʦɪk45		
 鈞	kan1	kʰɐn45		
 均	kan1	kʰɐn45		
 緊	gan2	kɐn323		
-橘	gat1	kɐt45		
-吉	gat1	kɐt45		
-拮	git3	kit3		
+橘	gat7	kɐt45		
+吉	gat7	kɐt45		
+拮	git8	kit3		
 秦	can4	ʦʰɐn31		
 盡	zan6	ʦɐn52		
-疾	zat6	ʦɐt52		
+疾	zat9	ʦɐt52		
 脣	san4	sɐn31		
 神	san4	sɐn31		
 順	san6	sɐn52		
-朮	sat6	sɐt52		
-實	sat6	sɐt52		
-述	sat6	sɐt52		
-術	sat6	sɐt52		
+朮	sat9	sɐt52		
+實	sat9	sɐt52		
+述	sat9	sɐt52		
+術	sat9	sɐt52		
 盾	tan5	tʰɐn312		
 淳	san4	sɐn31		
 醇	san4	sɐn31		
@@ -748,24 +806,25 @@ chara	jpp	ipa	alt_group	note
 檳	ban1	pɐn45		
 賓	ban1	pɐn45		
 鬢	ban3	pɐn33		
-必	bit3	pit3		
-畢	bat1	pɐt45		
+必	bit8	pit3		中老派常用
+必	bit7	pit45		廣州音
+畢	bat7	pɐt45		
 殯	ban1	pɐn45		
 填	tin4	tʰin31		
 珍	zan1	ʦɐn45		
 鎮	zan3	ʦɐn33		
-茁	cut3	ʦʰut3		
-窒	zat6	ʦɐt52		
-絀	cut3	ʦʰut3		
+茁	cut8	ʦʰut3		
+窒	zat9	ʦɐt52		
+絀	cut8	ʦʰut3		
 隕	wan5	wɐn312		
 殞	wan5	wɐn312		
-乙	jit3	jit3		
+乙	jit8	jit3		
 銀	ngan4	ŋɐn31		
 垠	ngan4	ŋɐn31		
 釁	han3	hɐn33		
-率	slat1	ɬɐt45		率領
-率	lat6	lɐt52		效率
-蟀	slat1	ɬɐt45		
+率	slat7	ɬɐt45		率領
+率	lat9	lɐt52		效率
+蟀	slat7	ɬɐt45		
 窘	kan3	kʰɐn33		
 菌	kan5	kʰɐn312		
 瑾	gan2	kɐn323		
@@ -773,38 +832,39 @@ chara	jpp	ipa	alt_group	note
 饉	gan2	kɐn323		
 覲	gan2	kɐn323		
 紉	njan6	ȵɐn52		
-暱	nik1	nɪk45		
+暱	nik7	nɪk45		
 岷	man4	mɐn31		
 閩	man5	mɐn312		
 憫	man5	mɐn312		
 敏	man5	mɐn312		
-密	mat6	mɐt52		
+密	mat9	mɐt52		
 巾	gan1	kɐn45		
 襯	can3	ʦʰɐn33		
 塵	can4	ʦʰɐn31		
 陳	can4	ʦʰɐn31		
 趁	can3	ʦʰɐn33		
 陣	zan6	ʦɐn52		
-秩	dit6	tit52		
-姪	zat6	ʦɐt52		
-怵	zat1	ʦɐt45		
+秩	dit9	tit52		
+姪	zat9	ʦɐt52		
+怵	zat7	ʦɐt45		
 椿	can1	ʦʰɐn45		
 貧	pan4	pʰɐn31		
 份	fan6	fɐn52		
 彬	ban1	pɐn45		
-筆	bat1	pɐt45		
+筆	bat7	pɐt45		
 斌	ban1	pɐn45		
-櫛	zit3	ʦit3		
+櫛	zit8	ʦit3		
 榛	zan1	ʦɐn45		
 臻	zan1	ʦɐn45		
-瑟	slat1	ɬɐt45		
-蝨	slat1	ɬɐt45		
+瑟	slat7	ɬɐt45		
+蝨	slat7	ɬɐt45		
 莘	slan1	ɬɐn45		
 嗚	wu1	wu45		
 烏	wu1	wu45		
 惡	wu3	wu33		可惡
-惡	ok3	ʔuɔk3		惡毒
-塢	wu1	wu45		
+惡	ok8	ʔuɔk3		惡毒
+塢	wu1	wu45		山塢
+塢	wu1	wu45		船塢
 蜈	ung4	ʔʊŋ31		
 梧	ung4	ʔʊŋ31		
 吾	ung4	ʔʊŋ31		
@@ -821,7 +881,8 @@ chara	jpp	ipa	alt_group	note
 酥	slou1	ɬou45		
 穌	slou1	ɬou45		
 訴	slou3	ɬou33		
-塑	sok3	suɔk3		又读ɬuɔk³
+塑	sok8	suɔk3		
+塑	slok8	ɬuɔk3		又读
 素	slou3	ɬou33		
 呼	fu1	fu45		
 琥	fu2	fu323		
@@ -864,7 +925,8 @@ chara	jpp	ipa	alt_group	note
 弩	nou5	nou312		
 模	mou4	mou31		
 摸	mo1	muɔ45		
-膜	mok3	muɔk3		
+膜	mok8	muɔk3		膜拜
+膜	mok8	muɔk3		薄膜
 媽	maa5	ma312		
 莽	mong5	muɔŋ312		
 慕	mou6	mou52		
@@ -890,7 +952,7 @@ chara	jpp	ipa	alt_group	note
 租	zou1	ʦou45		
 組	zou2	ʦou323		
 祖	zou2	ʦou323		
-作	zok3	ʦuɔk3		
+作	zok8	ʦuɔk3		
 辜	gu1	ku45		
 箍	ku1	kʰu45		
 孤	gu1	ku45		
@@ -920,9 +982,9 @@ chara	jpp	ipa	alt_group	note
 杜	dou6	tou52		
 渡	dou6	tou52		
 度	dou6	tou52		度量衡
-度	dok6	tuɔk52		量度
+度	dok9	tuɔk52		量度
 粗	cou1	ʦʰou45		
-樸	pok3	pʰuɔk3		
+樸	pok8	pʰuɔk3		
 菩	pou4	pʰou31		
 匍	pou4	pʰou31		
 蒲	pou4	pʰou31		
@@ -941,18 +1003,21 @@ chara	jpp	ipa	alt_group	note
 詛	zui2	ʦui323		
 豬	zi1	ʦi45		
 著	zi3	ʦi33		顯著
-著	zek3	ʦiɛk3		著衫
-著	zek6	ʦiɛk52		著涼
+著	zek8	ʦiɛk3		著衫
+著	zek9	ʦiɛk52		著涼
 貯	ci5	ʦʰi312		
 諸	zi1	ʦi45		
-淤	ji1	ji45		又读ji³²³
+淤	ji1	ji45		
+淤	ji2	ji323		又读
 瘀	ji1	ji45		
 於	ji1	ji45		
 菸	jin1	jin45		
 予	ji5	ji312		給予
 餘	ji4	ji31		
 輿	ji4	ji31		
-與	ji5	ji312		我與你；參與
+與	ji5	ji312		
+與	ji5	ji312		我與你
+與	ji5	ji312		參與
 譽	ji6	ji52		
 余	ji4	ji31		
 豫	ji6	ji52		
@@ -1024,9 +1089,10 @@ chara	jpp	ipa	alt_group	note
 鋤	co4	ʦʰuɔ31		
 助	zo6	ʦuɔ52		
 涂	tou4	tʰou31		
-躇	ji4	ji31		
+躇	i4	i31		
 除	ci4	ʦʰi31		
-儲	ci2	ʦʰi323		白读ʦʰou³¹²
+儲	ci2	ʦʰi323		
+儲	cou5	ʦʰou312		白读
 屠	tou4	tʰou31		
 箸	zi6	ʦi52		
 野	je5	jɛ312		
@@ -1038,7 +1104,7 @@ chara	jpp	ipa	alt_group	note
 處	ci2	ʦʰi323		處理
 處	ci3	ʦʰi33		住處
 株	zi1	ʦi45		
-列	lit6	lit52		
+列	lit9	lit52		
 蛛	zi1	ʦi45		
 拄	zi2	ʦi323		
 駐	zi3	ʦi33		
@@ -1110,14 +1176,15 @@ chara	jpp	ipa	alt_group	note
 颶	gei6	kei52		
 趨	cei1	ʦʰei45		
 取	cei2	ʦʰei323		
-孵	fu1	fu45		白读pou⁵²
+孵	fu1	fu45		
+孵	bou6	pou52		白读
 敷	fu1	fu45		
 俘	fu1	fu45		
 撫	fu2	fu323		
 剖	pau2	pʰɐu323		
-仆	buk6	pʊk52		
+仆	buk9	pʊk52		
 赴	fu6	fu52		
-訃	buk1	pʊk45		
+訃	buk7	pʊk45		
 孚	fu1	fu45		
 蕪	mou4	mou31		
 無	mou4	mou31		
@@ -1135,9 +1202,11 @@ chara	jpp	ipa	alt_group	note
 鏤	lau5	lɐu312		
 縷	lau5	lɐu312		
 屢	lui5	lui312		
-俱	kei1	kʰei45		又读kei⁵²
+俱	kei1	kʰei45		
+俱	gei6	kei52		又读
 拘	kei1	kʰei45		
-矩	kei2	kʰei323		又读kei³²³
+矩	kei2	kʰei323		
+矩	gei2	kei323		又读
 駒	kei1	kʰei45		
 聚	zei6	ʦei52		
 雛	co1	ʦʰuɔ45		
@@ -1161,14 +1230,18 @@ chara	jpp	ipa	alt_group	note
 釜	fu2	fu323		
 膚	fu1	fu45		
 夫	fu1	fu45		農夫
-斧	fu2	fu323		白读pou³²³
-脯	pou2	pʰou323		
+斧	fu2	fu323		
+斧	bou2	pou323		白读
+脯	pou2	pʰou323		胸脯
+脯	fu2	fu323		又读
+脯	pou2	pʰou323		肉脯
+脯	fu2	fu323		又读
 俯	fu2	fu323		
 父	fu6	fu52		
 府	fu2	fu323		
 甫	pou2	pʰou323		杜甫
 付	fu6	fu52		
-搏	bok3	puɔk3		
+搏	bok8	puɔk3		
 傅	fu6	fu52		師傅
 賦	fu3	fu33		
 腑	fu2	fu323		
@@ -1176,7 +1249,7 @@ chara	jpp	ipa	alt_group	note
 肺	fai3	fɐi33		
 吠	fai6	fɐi52		
 廢	fai3	fɐi33		
-喝	hot3	huɔt3		
+喝	hot8	huɔt3		
 話	waa6	wa52		
 快	faai3	fai33		
 邁	maai6	mai52		
@@ -1231,7 +1304,8 @@ chara	jpp	ipa	alt_group	note
 戴	daai3	tai33		
 臺	tuoi4	tʰuɔi31		
 檯	tuoi4	tʰuɔi31		
-苔	tuoi4	tʰuɔi31		
+苔	tuoi4	tʰuɔi31		青苔
+苔	tuoi4	tʰuɔi31		舌苔
 怠	duoi6	tuɔi52		
 待	duoi6	tuɔi52		
 代	duoi6	tuɔi52		
@@ -1249,11 +1323,14 @@ chara	jpp	ipa	alt_group	note
 碎	slui3	ɬui33		
 灰	fui1	fui45		
 悔	fui3	fui33		
-賄	kui5	kʰui312		又读kʰui³³;fui³²³
+賄	kui5	kʰui312		
+賄	kui3	kʰui33		又读
+賄	fui2	fui323		又读
 誨	fui3	fui33		
 晦	fui3	fui33		
 回	wui4	wui31		
-瑰	gai3	kɐi33		
+瑰	gai3	kɐi33		玫瑰
+瑰	gai3	kɐi33		瑰麗
 洄	wui4	wui31		
 迴	wui4	wui31		
 徊	wui4	wui31		
@@ -1263,7 +1340,8 @@ chara	jpp	ipa	alt_group	note
 傀	kui1	kʰui45		傀儡
 恢	fui1	fui45		
 魁	kui1	kʰui45		
-盔	kui1	kʰui45		又读kɐi⁴⁵
+盔	kui1	kʰui45		
+盔	gai1	kɐi45		又读
 塊	kaai3	kʰai33		
 詼	fui1	fui45		
 腿	tui2	tʰui323		
@@ -1304,7 +1382,8 @@ chara	jpp	ipa	alt_group	note
 培	pui4	pʰui31		
 蓓	pui5	pʰui312		
 倍	pui5	pʰui312		
-背	bui3	pui33		
+背	bui3	pui33		背書
+背	bui3	pui33		背後
 珮	pui3	pʰui33		
 佩	pui3	pʰui33		
 杯	bui1	pui45		
@@ -1317,16 +1396,16 @@ chara	jpp	ipa	alt_group	note
 曳	jai6	jɐi52		
 裔	jui6	jui52		
 睿	jui6	jui52		
-泄	slit3	ɬit3		
+泄	slit8	ɬit3		
 藝	ngai6	ŋɐi52		
 歲	slui3	ɬui33		
 說	sui3	sui33		以言服人
-說	sit3	sit3		講
+說	sit8	sit3		講
 世	sai3	sɐi33		
 稅	sui3	sui33		
 勢	sai3	sɐi33		
 蛻	tui3	tʰui33		
-鈉	naap6	nap52		
+鈉	naap9	nap52		
 脆	cui3	ʦʰui33		
 厲	lai6	lɐi52		
 例	lai6	lɐi52		
@@ -1343,19 +1422,20 @@ chara	jpp	ipa	alt_group	note
 弊	bai6	pɐi52		
 幣	bai6	pɐi52		
 蔽	bai3	pɐi33		
-彆	bit6	pit52		
-輟	cut3	ʦʰut3		
-啜	cut3	ʦʰut3		
+彆	bit9	pit52		
+輟	cut8	ʦʰut3		
+啜	cut8	ʦʰut3		
 綴	zui6	ʦui52		點綴
 衛	wai6	wɐi52		
 憩	hei3	hei33		
-揭	kit3	kʰit3		
+揭	kit8	kʰit3		
 滯	zai6	ʦɐi52		
 債	zaai3	ʦai33		
 蛙	waa1	wa45		
 哇	waa1	wa45		
 娃	waa1	wa45		
-矮	ai2	ʔɐi323		又读ʔai³²³
+矮	ai2	ʔɐi323		
+矮	aai2	ʔai323		又读
 隘	ai3	ʔɐi33		
 鞋	haai4	hai31		
 夥	fo2	fuɔ323		
@@ -1364,8 +1444,9 @@ chara	jpp	ipa	alt_group	note
 蟹	haai5	hai312		
 邂	haai5	hai312		
 畫	waa6	wa52		圖畫
-畫	wak6	wɐk52		畫圖
+畫	wak9	wɐk52		畫圖
 曬	saai3	sai33		
+崽	zai2	ʦɐi323		
 崽	zai2	ʦɐi323		
 拐	gaai2	kai323		
 派	paai3	pʰai33		
@@ -1385,7 +1466,8 @@ chara	jpp	ipa	alt_group	note
 牌	paai4	pʰai31		
 擺	baai2	pai323		
 齋	zaai1	ʦai45		
-挨	aai1	ʔai45		又读ʔɐi⁴⁵
+挨	aai1	ʔai45		
+挨	ai1	ʔɐi45		又读
 骸	huoi4	huɔi31		
 淮	waai4	wai31		
 槐	waai4	wai31		
@@ -1396,7 +1478,7 @@ chara	jpp	ipa	alt_group	note
 匯	wui6	wui52		
 揩	haai1	hai45		
 殺	saai3	sai33		殺哀
-殺	saat3	sat3		殺敵
+殺	saat8	sat3		殺敵
 湃	baai3	pai33		
 霾	maai4	mai31		
 埋	maai4	mai31		
@@ -1439,9 +1521,11 @@ chara	jpp	ipa	alt_group	note
 睽	kai4	kʰɐi31		
 谿	kai1	kʰɐi45		
 契	kai3	kʰɐi33		契約
-啓	kaai2	kʰai323		又读kɐi³²³
+啓	kaai2	kʰai323		
+啓	gai2	kɐi323		又读
 梯	tai1	tʰɐi45		
-涕	tai3	tʰɐi33		又读tʰɐi³¹²
+涕	tai3	tʰɐi33		
+涕	tai5	tʰɐi312		又读
 體	tai2	tʰɐi323		
 剃	tai3	tʰɐi33		
 替	tai3	tʰɐi33		
@@ -1450,15 +1534,17 @@ chara	jpp	ipa	alt_group	note
 萋	cai1	ʦʰɐi45		
 淒	cai1	ʦʰɐi45		
 悽	cai1	ʦʰɐi45		
-砌	cai3	ʦʰɐi33		又读ʦʰei³³
+砌	cai3	ʦʰɐi33		
+砌	cei3	ʦʰei33		又读
 切	cai3	ʦʰɐi33		一切
-切	cit3	ʦʰit3		急切
+切	cit8	ʦʰit3		急切
 批	pai1	pʰɐi45		
 泥	nai4	nɐi31		泥土
 迷	mai4	mɐi31		
 米	mai5	mɐi312		
 謎	mai6	mɐi52		
-眯	mai3	mɐi33		又读mi⁴⁵
+眯	mai3	mɐi33		
+眯	mi1	mi45		又读
 犁	lai4	lɐi31		
 黎	lai4	lɐi31		
 豊	lai5	lɐi312		
@@ -1493,32 +1579,39 @@ chara	jpp	ipa	alt_group	note
 弟	dai6	tɐi52		
 逮	dai6	tɐi52		
 第	dai6	tɐi52		
-娣	tai5	tʰɐi312		又读tɐi⁵²
+娣	tai5	tʰɐi312		白讀
+娣	dai6	tɐi52		文讀
 齊	cai4	ʦʰɐi31		整齊
 臍	ci4	ʦʰi31		
 陛	bai6	pɐi52		
 閉	bai3	pɐi33		
 藹	uoi2	ʔuɔi323		
 外	nguoi6	ŋuɔi52		
-艾	aai3	ʔai33		白读ŋɔi⁵²\n又读ŋai⁵²
+艾	aai3	ʔai33		文讀
+艾	ngoi6	ŋɔi52		白讀
+艾	ngaai6	ŋai52		又读
 渙	fun6	fun52		
-會	wui6	wui52		會面；會計
-會	wui5	wui312		懂得,又读wɐi³¹²
+會	wui6	wui52		會面
+會	wui6	wui52		會計
+會	wui5	wui312		文讀：懂得
+會	wai5	wɐi312		白讀：會不會
 繪	kui3	kʰui33		
 害	huoi6	huɔi52		
-轄	hat6	hɐt52		又读hat⁵²
+轄	hat9	hɐt52		
+轄	haat9	hat52		又读
 汰	taai3	tʰai33		
 太	taai3	tʰai33		
 泰	taai3	tʰai33		
 蔡	cuoi3	ʦʰuɔi33		
 奈	nuoi6	nuɔi52		
-沫	mut6	mut52		
+沫	mut9	mut52		
 籟	laai6	lai52		
 賴	laai6	lai52		
 癩	laai6	lai52		
 瀨	laai6	lai52		
 最	zui3	ʦui33		
-蓋	guoi3	kuɔi33		
+蓋	guoi3	kuɔi33		杯蓋
+蓋	guoi3	kuɔi33		覆蓋
 丐	kuoi3	kʰuɔi33		
 鈣	kuoi3	kʰuɔi33		
 帶	daai3	tai33		
@@ -1532,7 +1625,8 @@ chara	jpp	ipa	alt_group	note
 懊	ou3	ʔou33		
 奧	ou3	ʔou33		
 澳	ou3	ʔou33		
-熬	ngou4	ŋou31		白读ŋou⁵²
+熬	ngou4	ŋou31		
+熬	ngou6	ŋou52		白讀，熬製
 翱	ngou4	ŋou31		
 遨	ngou4	ŋou31		
 敖	ngou4	ŋou31		
@@ -1559,7 +1653,8 @@ chara	jpp	ipa	alt_group	note
 濠	hou4	hou31		
 昊	hou6	hou52		
 考	haau2	hau323		
-靠	kau3	kʰɐu33		又读kʰou³³
+靠	kau3	kʰɐu33		
+靠	kou3	kʰou33		又读
 犒	kou3	kʰou33		
 滔	tou1	tʰou45		
 絛	tou1	tʰou45		
@@ -1568,9 +1663,11 @@ chara	jpp	ipa	alt_group	note
 綢	cau4	ʦʰɐu31		
 套	tou3	tʰou33		
 討	tou2	tʰou323		
-操	cou1	ʦʰou45		
+操	cou1	ʦʰou45		早操
+操	cou1	ʦʰou45		操行
 草	cou2	ʦʰou323		
-造	zou6	ʦou52		
+造	zou6	ʦou52		造訪
+造	zou6	ʦou52		製造
 糙	cou3	ʦʰou33		
 腦	nou5	nou312		
 惱	nou5	nou312		
@@ -1581,7 +1678,8 @@ chara	jpp	ipa	alt_group	note
 撈	lou1	lou45		捞面
 撈	laau1	lau45		打捞
 牢	lou4	lou31		
-勞	lou4	lou31		
+勞	lou4	lou31		勤勞
+勞	lou4	lou31		慰勞
 老	lou5	lou312		
 獠	liu4	liu31		
 糟	zou1	ʦou45		
@@ -1598,7 +1696,8 @@ chara	jpp	ipa	alt_group	note
 羔	gou1	kou45		
 篙	gou1	kou45		
 咎	gau3	kɐu33		
-告	gou3	kou33		
+告	gou3	kou33		報告
+告	gou3	kou33		忠告
 刀	dou1	tou45		
 擣	dou2	tou323		
 島	dou2	tou323		
@@ -1610,7 +1709,8 @@ chara	jpp	ipa	alt_group	note
 逃	tou4	tʰou31		
 桃	tou4	tʰou31		
 啕	tou4	tʰou31		
-濤	tou4	tʰou31		又读tʰou⁴⁵
+濤	tou4	tʰou31		中老派
+濤	tou1	tʰou45		新派
 萄	tou4	tʰou31		
 道	dou6	tou52		
 稻	dou6	tou52		
@@ -1641,7 +1741,7 @@ chara	jpp	ipa	alt_group	note
 要	jiu1	jiu45		要求
 要	jiu3	jiu33		要點
 腰	jiu1	jiu45		
-約	jek3	jiɛk3		
+約	jek8	jiɛk3		
 遙	jiu4	jiu31		
 瑤	jiu4	jiu31		
 搖	jiu4	jiu31		
@@ -1662,15 +1762,19 @@ chara	jpp	ipa	alt_group	note
 硝	sliu1	ɬiu45		
 小	sliu2	ɬiu323		
 笑	sliu3	ɬiu33		
-蹺	kiu3	kʰiu33		白读kʰiɐu³³
+蹺	kiu3	kʰiu33		
+蹺	kiau3	kʰiɐu33		白读
 燒	siu1	siu45		
 少	siu2	siu323		多少
 少	siu3	siu33		年少
 饒	jiu4	jiu31		
 擾	jiu2	jiu323		
-繞	jiu2	jiu323		又读ȵiu³¹²;jiu³¹²
+繞	jiu2	jiu323		
+繞	njiu5	ȵiu312		又读
+繞	jiu5	jiu312		又读
 翹	kiu4	kʰiu31		翹首
-翹	kiu3	kʰiu33		白读kʰiɐu³³
+翹	kiu3	kʰiu33		
+翹	kiau3	kʰiɐu33		白读
 悄	ciu1	ʦʰiu45		
 峭	ciu3	ʦʰiu33		
 俏	ciu3	ʦʰiu33		
@@ -1742,13 +1846,15 @@ chara	jpp	ipa	alt_group	note
 曉	hiu2	hiu323		
 竅	kiu3	kʰiu33		
 撬	giu6	kiu52		
-挑	tiu1	tʰiu45		挑水,白读tʰiɐu⁴⁵
+挑	tiu1	tʰiu45		挑水
+挑	tiau1	tʰiɐu45		白读
 眺	tiu3	tʰiu33		
 尿	niau6	niɐu52		
 聊	liu4	liu31		
 撩	liau4	liɐu31		
 嘹	liu4	liu31		
-瞭	liu4	liu31		
+瞭	liu4	liu31		瞭望
+瞭	liu4	liu31		明瞭
 遼	liu4	liu31		
 料	liu6	liu52		
 繚	liu4	liu31		
@@ -1762,7 +1868,7 @@ chara	jpp	ipa	alt_group	note
 驍	hiu2	hiu323		
 繳	giu2	kiu323		
 皎	gaau2	kau323		
-激	gik1	kɪk45		
+激	gik7	kɪk45		
 叫	giu3	kiu33		
 刁	diu1	tiu45		
 雕	diu1	tiu45		
@@ -1776,11 +1882,13 @@ chara	jpp	ipa	alt_group	note
 迢	tiu4	tʰiu31		
 跳	tiu3	tʰiu33		
 調	diu4	tiu31		調味
-調	diu6	tiu52		調動，又读tiu³¹
+調	diu6	tiu52		調動
+調	diu4	tiu31		又读
 條	tiu4	tʰiu31		
 掉	diu6	tiu52		
 窕	diu6	tiu52		
-抓	zaa1	ʦa45		白读ȵa⁴⁵
+抓	zaa1	ʦa45		
+抓	njaa1	ȵa45		白读
 爪	zaau2	ʦau323		
 嘲	zaau1	ʦau45		
 罩	zaau3	ʦau33		
@@ -1797,11 +1905,13 @@ chara	jpp	ipa	alt_group	note
 姣	haau4	hau31		發姣
 跤	gaau1	kau45		
 敲	haau1	hau45		
-巧	haau2	hau323		又读kʰiu³²³
+巧	haau2	hau323		
+巧	kiu2	kʰiu323		又读
 梢	saau1	sau45		
 稍	saau2	sau323		
 潲	saau3	sau33		
 炮	paau3	pʰau33		炮彈
+炮	paau3	pʰau33		
 泡	paau3	pʰau33		浸泡
 泡	paau1	pʰau45		燈泡
 泡	pau5	pʰɐu312		白讀
@@ -1821,8 +1931,9 @@ chara	jpp	ipa	alt_group	note
 絞	gaau2	kau323		
 狡	gaau2	kau323		
 覺	gaau3	kau33		睡覺
-覺	gwok3	kʷɔk3		直覺
-較	gaau3	kau33		白读kɐu³³
+覺	gwok8	kʷɔk3		直覺
+較	gaau3	kau33		
+較	gau3	kɐu33		白读
 酵	haau1	hau45		
 窖	gaau3	kau33		
 鉸	gaau3	kau33		
@@ -1848,8 +1959,8 @@ chara	jpp	ipa	alt_group	note
 犯	faan6	fan52		
 範	faan6	fan52		
 范	faan6	fan52		
-乏	faat6	fat52		
-法	faat3	fat3		
+乏	faat9	fat52		
+法	faat8	fat3		
 庵	am1	ʔɐm45		
 諳	am1	ʔɐm45		
 暗	am3	ʔɐm33		
@@ -1860,99 +1971,104 @@ chara	jpp	ipa	alt_group	note
 含	ham4	hɐm31		
 撼	haam6	ham52		
 憾	haam6	ham52		
-盒	hap6	hɐp52		
-合	hap6	hɐp52		合格
-合	gaap3	kap3		(老派)地名「合水」
+盒	hap9	hɐp52		
+合	hap9	hɐp52		合格
+合	gaap8	kap3		(老派)地名「合水」
 堪	ham1	hɐm45		
 坎	ham2	hɐm323		
 勘	ham3	hɐm33		
-磡	ham1	hɐm45		又读hɐm³³
+磡	ham1	hɐm45		
+磡	ham3	hɐm33		又读
 探	taam3	tʰam33		
 貪	taam1	tʰam45		
-踏	daap6	tap52		
-參	caam1	ʦʰam45		參加；參差
+踏	daap9	tap52		
+參	caam1	ʦʰam45		參加
 參	slaam1	ɬam45		三的大寫
 參	sam1	sɐm45		人參
+參	caam1	ʦʰam45		參差
 慘	caam2	ʦʰam323		
 南	naam4	nam31		
 楠	naam4	nam31		
 男	naam4	nam31		
-納	naap6	nap52		
-衲	naap6	nap52		
+納	naap9	nap52		
+衲	naap9	nap52		
 嵐	laam4	lam31		
 婪	laam4	lam31		
 纜	laam6	lam52		
-摺	zip3	ʦip3		
+摺	zip8	ʦip3		
 拉	laai1	lai45		
 簪	zaam1	ʦam45		
-感	gaam2	kam323		又读kɐm³²³
-鴿	gaap3	kap3		
-蛤	gap1	kɐp45		圓蛤
+簪	zaam1	ʦam45		
+感	gaam2	kam323		
+感	gam2	kɐm323		又读
+鴿	gaap8	kap3		
+蛤	gap7	kɐp45		圓蛤
 贛	gung3	kʊŋ33		江西省的簡稱
 耽	daam1	tam45		
-答	daap3	tap3		
+答	daap8	tap3		
 譚	taam4	tʰam31		
 眈	daam1	tam45		
 潭	taam4	tʰam31		
-沓	taap6	tʰap52		又读tʰap³
+沓	taap9	tʰap52		
+沓	taap8	tʰap3		又读
 蠶	caam4	ʦʰam31		
-雜	zaap6	ʦap52		
+雜	zaap9	ʦap52		
 三	slaam1	ɬam45		
 憨	gam2	kɐm323		
 喊	haam3	ham33		
 酣	ham1	hɐm45		
-嗑	hap1	hɐp45		
-闔	hap6	hɐp52		
+嗑	hap7	hɐp45		
+闔	hap9	hɐp52		
 瞰	gam2	kɐm323		
 毯	taam2	tʰam323		
-榻	taap3	tʰap3		
-搭	daap3	tap3		
-塔	taap3	tʰap3		
+榻	taap8	tʰap3		
+搭	daap8	tap3		
+塔	taap8	tʰap3		
 坍	taan1	tʰan45		
-遢	taap3	tʰap3		
+遢	taap8	tʰap3		
 藍	laam4	lam31		
 籃	laam4	lam31		
 攬	laam5	lam312		
 覽	laam5	lam312		
 欖	laam5	lam312		
-臘	laap6	lap52		
-蠟	laap6	lap52		
-邋	laat3	lat3		
+臘	laap9	lap52		
+蠟	laap9	lap52		
+邋	laat8	lat3		
 柑	gam1	kɐm45		
 甘	gam1	kɐm45		
 橄	gam2	kɐm323		
 敢	gam2	kɐm323		
-砝	faat3	fat3		
-閘	zaap6	ʦap52		
+砝	faat8	fat3		
+閘	zaap9	ʦap52		
 擔	daam1	tam45		擔水
 擔	daam3	tam33		重擔
 膽	daam2	tam323		
-耷	daap3	tap3		
+耷	daap8	tap3		
 淡	daam6	tam52		冷淡
 淡	taam5	tʰam312		白讀
 談	taam4	tʰam31		
 痰	taam4	tʰam31		
 澹	daam6	tam52		
-蹋	taap6	tʰap52		
+蹋	taap9	tʰap52		
 慚	caam4	ʦʰam31		
 暫	zaam6	ʦam52		
 嫌	jim4	jim31		
-挾	hip6	hip52		
-俠	haap6	hap52		
-協	hip3	hip3		
+挾	hip9	hip52		
+俠	haap9	hap52		
+協	hip8	hip3		
 謙	him1	him45		
-歉	hip3	hip3		
-愜	hip3	hip3		
+歉	hip8	hip3		
+愜	hip8	hip3		
 添	tim1	tʰim45		
-帖	tip3	tʰip3		
-蝶	diap6	tiɐp52		
-貼	tip3	tʰip3		
+帖	tip8	tʰip3		
+蝶	diap9	tiɐp52		
+貼	tip8	tʰip3		
 拈	zin1	ʦin45		拈花惹草
 念	nim6	nim52		
 鮎	niam4	niɐm31		
 兼	gim1	kim45		
-頰	gaap3	kap3		
-莢	gaap3	kap3		
+頰	gaap8	kap3		
+莢	gaap8	kap3		
 蒹	gim1	kim45		
 佔	zim3	ʦim33		
 玷	dim3	tim33		
@@ -1962,170 +2078,178 @@ chara	jpp	ipa	alt_group	note
 掂	dim6	tim52		
 恬	tim4	tʰim31		
 甜	tim4	tʰim31		
-疊	dip6	tip52		
-喋	diap6	tiɐp52		
-牒	diap6	tiɐp52		
-諜	diap6	tiɐp52		
+疊	dip9	tip52		
+喋	diap9	tiɐp52		
+牒	diap9	tiɐp52		
+諜	diap9	tiɐp52		
 斬	zaam2	ʦam323		
 蘸	zaam3	ʦam33		
-眨	zaap3	ʦap3		又读ʦam³²³
+眨	zaap8	ʦap3		
+眨	zaam2	ʦam323		又读
 站	zaam6	ʦam52		
 黯	am3	ʔɐm33		
-凹	nap1	nɐp45		
+凹	nap7	nɐp45		
 鹹	haam4	ham31		
 咸	haam4	ham31		
 減	gaam2	kam323		
 陷	haam6	ham52		
-洽	hap1	hɐp45		
-峽	haap6	hap52		
-狹	haap6	hap52		
-掐	haap3	hap3		
-恰	hap1	hɐp45		
+洽	hap7	hɐp45		
+峽	haap9	hap52		
+狹	haap9	hap52		
+掐	haap8	hap3		
+恰	hap7	hɐp45		
 杉	caam3	ʦʰam33		
 摻	caam1	ʦʰam45		
 喃	naam1	nam45		喃斋
-夾	gaap6	kap52		
-插	caap3	ʦʰap3		
+夾	gaap9	kap52		
+插	caap8	ʦʰap3		
 攙	caam1	ʦʰam45		
 饞	caam4	ʦʰam31		
-鴨	aap3	ʔap3		
-壓	aat3	ʔat3		
-押	aat3	ʔat3		
+鴨	aap8	ʔap3		
+壓	aat8	ʔat3		
+押	aat8	ʔat3		
 巖	ngaam4	ŋam31		
-銜	haam4	ham31		又读hɐm³¹
+銜	haam4	ham31		
+銜	ham4	hɐm31		又读
 艦	laam6	lam52		
 濫	laam6	lam52		
-匣	haap6	hap52		
-嵌	ham3	hɐm33		又读ʦʰim³³
+匣	haap9	hap52		
+嵌	ham3	hɐm33		
+嵌	cim3	ʦʰim33		又读
 衫	saam1	sam45		
 監	gaam1	kam45		監獄
 監	gaam3	kam33		太監
 鑑	gaam3	kam33		
 鑒	gaam3	kam33		
-甲	gaap3	kap3		
-胛	gaap3	kap3		
+甲	gaap8	kap3		
+胛	gaap8	kap3		
 嚴	njim4	ȵim31		
 儼	njim5	ȵim312		
-業	njip6	ȵip52		
-脅	hip6	hip52		
+業	njip9	ȵip52		
+脅	hip9	hip52		
 鍁	hin1	hin45		
 欠	him3	him33		
-怯	hip3	hip3		
-劫	gip3	kip3		
+怯	hip8	hip3		
+劫	gip8	kip3		
 詹	zim1	ʦim45		
 瞻	zim1	ʦim45		
 占	zim1	ʦim45		占卜
 占	zim3	ʦim33		占領
-懾	sip3	sip3		
+懾	sip8	sip3		
 厭	jim3	jim33		
-靨	jip3	jip3		
+靨	jip8	jip3		
 鹽	jim4	jim31		
 閻	njim4	ȵim31		
 簷	jim4	jim31		
 燄	jim6	jim52		
 焰	jim6	jim52		
 豔	jim6	jim52		
-葉	jip6	jip52		
+葉	jip9	jip52		
 艷	jim6	jim52		
 纖	cim1	ʦʰim45		
 陝	sim2	sim323		
 閃	sim2	sim323		
-攝	sip3	sip3		
+攝	sip8	sip3		
 冉	njim5	ȵim312		
 染	njim5	ȵim312		
-囁	zip3	ʦip3		
+囁	zip8	ʦip3		
 髯	njim5	ȵim312		
 苒	njim5	ȵim312		
 鹼	gaan2	kan323		
 臉	lim5	lim312		
 籤	cim1	ʦʰim45		
 塹	cim3	ʦʰim33		
-妾	cip3	ʦʰip3		
+妾	cip8	ʦʰip3		
 廉	lim4	lim31		
 鐮	lim4	lim31		
 簾	lim4	lim31		
 撿	gim2	kim323		
 斂	lim5	lim312		
 殮	lim5	lim312		
-獵	liap6	liɐp52		
+獵	liap9	liɐp52		
 尖	zim1	ʦim45		
-接	zip3	ʦip3		
-睫	zip6	ʦip52		
+接	zip8	ʦip3		
+睫	zip9	ʦip52		
 殲	cim1	ʦʰim45		
 漸	zim6	ʦim52		逐漸
 潛	cim4	ʦʰim31		
-捷	zip6	ʦip52		
-涉	sip3	sip3		
+捷	zip9	ʦip52		
+涉	sip8	sip3		
 沾	zim1	ʦim45		
-炎	jim4	jim31		人名读jim⁵²
+炎	jim4	jim31		文讀
+炎	jim6	jim52		白讀，人名
 閹	jim1	jim45		
 淹	jim1	jim45		
-醃	jim1	jim45		白读jip³
+醃	jim1	jim45		
+醃	jip8	jip3		白读
 掩	jim2	jim323		
 俺	jim3	jim33		
 驗	nim6	nim52		
 險	him2	him323		
-霎	saap3	sap3		
+霎	saap8	sap3		
 拑	kiam4	kʰiɐm31		
 鉗	kiam4	kʰiɐm31		
 儉	gim6	kim52		
 芡	him3	him33		
 黔	kim4	kʰim31		
+黔	kim4	kʰim31		
 粘	nim1	nim45		
 黏	nim1	nim45		
-躡	nip3	nip3		
-聶	nip3	nip3		
-鑷	nip3	nip3		白读niɐp³
+躡	nip8	nip3		
+聶	nip8	nip3		
+鑷	nip8	nip3		
+鑷	niap8	niɐp3		白读
 檢	gim2	kim323		
 瞼	gim2	kim323		
-貶	ben2	piɛn323		罕见pin³²³
-沃	juk1	jʊk45		
+貶	ben2	piɛn323		
+貶	bin2	pin323		罕见
+沃	juk7	jʊk45		
 鬆	slung1	ɬʊŋ45		
 宋	slung3	ɬʊŋ33		
-酷	huk6	hʊk52		
+酷	huk9	hʊk52		
 統	tung2	tʰʊŋ323		
-褥	juk6	jʊk52		
+褥	juk9	jʊk52		
 農	nung4	nʊŋ31		
 膿	nung4	nʊŋ31		
 儂	nung4	nʊŋ31		
 宗	zung1	ʦʊŋ45		
 綜	zung1	ʦʊŋ45		
 冬	dung1	tʊŋ45		
-篤	duk1	tʊk45		
-督	duk1	tʊk45		
+篤	duk7	tʊk45		
+督	duk7	tʊk45		
 疼	tung3	tʰʊŋ33		疼愛
 彤	tung4	tʰʊŋ31		
-毒	duk6	tʊk52		
+毒	duk9	tʊk52		
 淙	zung1	ʦʊŋ45		
 鬃	zung1	ʦʊŋ45		
 衷	zung1	ʦʊŋ45		
 忠	zung1	ʦʊŋ45		
 中	zung1	ʦʊŋ45		中間
 中	zung3	ʦʊŋ33		中獎
-竹	zuk1	ʦʊk45		
-築	zuk1	ʦʊk45		
+竹	zuk7	ʦʊk45		
+築	zuk7	ʦʊk45		
 眾	zung3	ʦʊŋ33		
 螽	zung1	ʦʊŋ45		
 終	zung1	ʦʊŋ45		
 雄	hung4	hʊŋ31		
 熊	hung4	hʊŋ31		
 甕	ung3	ʔʊŋ33		
-屋	uk1	ʔʊk45		
+屋	uk7	ʔʊk45		
 翁	jung1	jʊŋ45		
 蓊	jung2	jʊŋ323		
-郁	juk1	jʊk45		
+郁	juk7	jʊk45		
 融	jung4	jʊŋ31		
-粥	zuk1	ʦʊk45		
-育	juk6	jʊk52		
-昱	juk1	jʊk45		
-毓	juk1	jʊk45		
-速	cuk1	ʦʰʊk45		
+粥	zuk7	ʦʊk45		
+育	juk9	jʊk52		
+昱	juk7	jʊk45		
+毓	juk7	jʊk45		
+速	cuk7	ʦʰʊk45		
 嵩	slung1	ɬʊŋ45		
 送	slung3	ɬʊŋ33		
-肅	sluk1	ɬʊk45		
-夙	sluk1	ɬʊk45		
-宿	sluk1	ɬʊk45		住宿
-蓄	cuk1	ʦʰʊk45		
+肅	sluk7	ɬʊk45		
+夙	sluk7	ɬʊk45		
+宿	sluk7	ɬʊk45		住宿
+蓄	cuk7	ʦʰʊk45		
 訌	hung3	hʊŋ33		
 洪	hung4	hʊŋ31		
 虹	hung4	hʊŋ31		
@@ -2134,31 +2258,34 @@ chara	jpp	ipa	alt_group	note
 鴻	hung4	hʊŋ31		
 哄	hung3	hʊŋ33		哄騙
 哄	hung1	hʊŋ45		亂哄哄
-斛	fuk6	fʊk52		
+斛	fuk9	fʊk52		
 汞	gung3	kʊŋ33		
 空	hung1	hʊŋ45		
-孔	kung2	kʰʊŋ323		又读hʊŋ³²³
-哭	huk1	hʊk45		
-麴	kuk1	kʰʊk45		
+孔	kung2	kʰʊŋ323		
+孔	hung2	hʊŋ323		又读
+哭	huk7	hʊk45		
+麴	kuk7	kʰʊk45		
 俑	jung2	jʊŋ323		
 通	tung1	tʰʊŋ45		
 桶	tung2	tʰʊŋ323		
 痛	tung3	tʰʊŋ33		
-禿	tuk1	tʰʊk45		
+禿	tuk7	tʰʊk45		
 捅	tung2	tʰʊŋ323		
-倏	suk1	sʊk45		
-叔	suk1	sʊk45		
-縮	suk1	sʊk45		又读ɬʊk⁴⁵
+倏	suk7	sʊk45		
+叔	suk7	sʊk45		
+縮	suk7	sʊk45		
+縮	sluk7	ɬʊk45		又读
 絨	jung4	jʊŋ31		
-肉	njuk6	ȵʊk52		
+肉	njuk9	ȵʊk52		
 戎	jung4	jʊŋ31		
 窮	kung4	kʰʊŋ31		
 聰	cung1	ʦʰʊŋ45		
 囪	cung1	ʦʰʊŋ45		
 蔥	cung1	ʦʰʊŋ45		
-簇	cuk1	ʦʰʊk45		
+簇	cuk7	ʦʰʊk45		
 豐	fung1	fʊŋ45		
-撲	pok3	pʰuɔk3		又读pʰʊk⁴⁵
+撲	pok8	pʰuɔk3		
+撲	puk7	pʰʊk45		又读
 矇	mung4	mʊŋ31		
 濛	mung4	mʊŋ31		
 朦	mung4	mʊŋ31		
@@ -2166,12 +2293,12 @@ chara	jpp	ipa	alt_group	note
 蒙	mung4	mʊŋ31		
 夢	mung6	mʊŋ52		
 懵	mung5	mʊŋ312		
-木	muk6	mʊk52		
-沐	muk6	mʊk52		
-睦	muk6	mʊk52		
-穆	muk6	mʊk52		
-目	muk6	mʊk52		
-牧	muk6	mʊk52		
+木	muk9	mʊk52		
+沐	muk9	mʊk52		
+睦	muk9	mʊk52		
+穆	muk9	mʊk52		
+目	muk9	mʊk52		
+牧	muk9	mʊk52		
 聾	lung4	lʊŋ31		
 朧	lung4	lʊŋ31		
 嚨	lung4	lʊŋ31		
@@ -2181,16 +2308,16 @@ chara	jpp	ipa	alt_group	note
 窿	lung1	lʊŋ45		
 攏	lung5	lʊŋ312		
 弄	nung6	nʊŋ52		
-麓	luk1	lʊk45		
-鹿	luk6	lʊk52		
-漉	luk1	lʊk45		
-碌	luk1	lʊk45		
-角	gwok3	kʷɔk3		
-祿	luk6	lʊk52		
-陸	luk6	lʊk52		
-六	luk6	lʊk52		
-戮	luk6	lʊk52		
-轆	luk1	lʊk45		
+麓	luk7	lʊk45		
+鹿	luk9	lʊk52		
+漉	luk7	lʊk45		
+碌	luk7	lʊk45		
+角	gwok8	kʷɔk3		
+祿	luk9	lʊk52		
+陸	luk9	lʊk52		
+六	luk9	lʊk52		
+戮	luk9	lʊk52		
+轆	luk7	lʊk45		
 總	zung2	ʦʊŋ323		
 粽	zung3	ʦʊŋ33		
 功	gung1	kʊŋ45		
@@ -2202,17 +2329,18 @@ chara	jpp	ipa	alt_group	note
 宮	gung1	kʊŋ45		
 弓	gung1	kʊŋ45		
 貢	gung3	kʊŋ33		
-穀	guk1	kʊk45		
-谷	guk1	kʊk45		山谷
-掬	guk1	kʊk45		
-鞠	guk1	kʊk45		
-菊	guk1	kʊk45		
+穀	guk7	kʊk45		
+谷	guk7	kʊk45		山谷
+掬	guk7	kʊk45		
+鞠	guk7	kʊk45		
+菊	guk7	kʊk45		
 東	dung1	tʊŋ45		
 凍	dung3	tʊŋ33		
 董	dung2	tʊŋ323		
 棟	dung3	tʊŋ33		
-啄	dek3	tiɛk3		白读tiɛŋ⁴⁵
-竺	zuk1	ʦʊk45		
+啄	dek8	tiɛk3		
+啄	deng1	tiɛŋ45		白读
+竺	zuk7	ʦʊk45		
 桐	tung4	tʰʊŋ31		
 洞	dung6	tʊŋ52		
 筒	tung4	tʰʊŋ31		
@@ -2221,27 +2349,27 @@ chara	jpp	ipa	alt_group	note
 同	tung4	tʰʊŋ31		
 仝	tung4	tʰʊŋ31		
 動	dung6	tʊŋ52		
-犢	duk6	tʊk52		
-獨	duk6	tʊk52		
-瀆	duk6	tʊk52		
-讀	duk6	tʊk52		朗讀
+犢	duk9	tʊk52		
+獨	duk9	tʊk52		
+瀆	duk9	tʊk52		
+讀	duk9	tʊk52		朗讀
 瞳	tung4	tʰʊŋ31		
-牘	duk6	tʊk52		
+牘	duk9	tʊk52		
 叢	cung4	ʦʰʊŋ31		
-族	zuk6	ʦʊk52		
-鑿	zok6	ʦuɔk52		
-矗	cuk1	ʦʰʊk45		
+族	zuk9	ʦʊk52		
+鑿	zok9	ʦuɔk52		
+矗	cuk7	ʦʰʊk45		
 崇	sung4	sʊŋ31		
 蟲	cung4	ʦʰʊŋ31		
 沖	cung1	ʦʰʊŋ45		
 仲	zung6	ʦʊŋ52		
-逐	zuk6	ʦʊk52		
-軸	zuk6	ʦʊk52		
-筑	zuk1	ʦʊk45		
-淑	suk6	sʊk52		
-熟	suk6	sʊk52		
-塾	suk6	sʊk52		
-孰	suk6	sʊk52		
+逐	zuk9	ʦʊk52		
+軸	zuk9	ʦʊk52		
+筑	zuk7	ʦʊk45		
+淑	suk9	sʊk52		
+熟	suk9	sʊk52		
+塾	suk9	sʊk52		
+孰	suk9	sʊk52		
 充	cung1	ʦʰʊŋ45		
 蓬	pung4	pʰʊŋ31		
 篷	pung4	pʰʊŋ31		
@@ -2249,19 +2377,19 @@ chara	jpp	ipa	alt_group	note
 梵	faan6	fan52		
 馮	fung4	fʊŋ31		馮姓
 鳳	fung6	fʊŋ52		
-僕	buk6	pʊk52		
-服	fuk6	fʊk52		
-瀑	buk6	pʊk52		
+僕	buk9	pʊk52		
+服	fuk9	fʊk52		
+瀑	buk9	pʊk52		
 楓	fung1	fʊŋ45		
 風	fung1	fʊŋ45		
 俸	fung6	fʊŋ52		
 諷	fung3	fʊŋ33		
-蹼	buk6	pʊk52		
-卜	buk1	pʊk45		
-腹	fuk1	fʊk45		
-蝠	fuk1	fʊk45		
-福	fuk1	fʊk45		
-幅	fuk1	fʊk45		
+蹼	buk9	pʊk52		
+卜	buk7	pʊk45		
+腹	fuk7	fʊk45		
+蝠	fuk7	fʊk45		
+福	fuk7	fʊk45		
+幅	fuk7	fʊk45		
 冢	zung2	ʦʊŋ323		
 塚	zung2	ʦʊŋ323		
 鐘	zung1	ʦʊŋ45		
@@ -2272,9 +2400,9 @@ chara	jpp	ipa	alt_group	note
 腫	zung2	ʦʊŋ323		
 種	zung2	ʦʊŋ323		種子
 種	zung3	ʦʊŋ33		種植
-燭	zuk1	ʦʊk45		
-囑	zuk1	ʦʊk45		
-矚	zuk1	ʦʊk45		
+燭	zuk7	ʦʊk45		
+囑	zuk7	ʦʊk45		
+矚	zuk7	ʦʊk45		
 盅	zung1	ʦʊŋ45		
 壅	jung1	jʊŋ45		
 雍	jung1	jʊŋ45		
@@ -2289,139 +2417,147 @@ chara	jpp	ipa	alt_group	note
 蛹	jung2	jʊŋ323		
 勇	jung5	jʊŋ312		
 用	jung6	jʊŋ52		
-浴	juk6	jʊk52		
-慾	juk6	jʊk52		
+浴	juk9	jʊk52		
+慾	juk9	jʊk52		
 頌	zung6	ʦʊŋ52		
-欲	juk6	jʊk52		
+欲	juk9	jʊk52		
 甬	jung2	jʊŋ323		
 踊	jung5	jʊŋ312		
-獄	juk6	jʊk52		
-玉	njuk6	ȵʊk52		
+獄	juk9	jʊk52		
+玉	njuk9	ȵʊk52		
 聳	slung2	ɬʊŋ323		
 悚	slung2	ɬʊŋ323		
 慫	slung2	ɬʊŋ323		
-粟	sluk1	ɬʊk45		
+粟	sluk7	ɬʊk45		
 松	cung4	ʦʰʊŋ31		
 訟	zung6	ʦʊŋ52		
 誦	zung6	ʦʊŋ52		
-續	zuk6	ʦʊk52		
-俗	zuk6	ʦʊk52		
-旭	juk1	jʊk45		
+續	zuk9	ʦʊk52		
+俗	zuk9	ʦʊk52		
+旭	juk7	jʊk45		
 凶	hung1	hʊŋ45		
 洶	hung1	hʊŋ45		
 兇	hung1	hʊŋ45		
 匈	hung1	hʊŋ45		
-恐	hung2	hʊŋ323		又读kʰʊŋ³²³
-曲	kuk1	kʰʊk45		
+恐	hung2	hʊŋ323		
+恐	kung2	kʰʊŋ323		又读
+曲	kuk7	kʰʊk45		
 舂	zung1	ʦʊŋ45		
-束	cuk1	ʦʰʊk45		
+束	cuk7	ʦʰʊk45		
 茸	jung4	jʊŋ31		
-辱	juk6	jʊk52		
+辱	juk9	jʊk52		
 冗	jung5	jʊŋ312		
-縟	juk6	jʊk52		
-局	guk6	kʊk52		
-從	cung4	ʦʰʊŋ31		
-促	cuk1	ʦʰʊk45		
+縟	juk9	jʊk52		
+局	guk9	kʊk52		
+從	cung4	ʦʰʊŋ31		從容
+從	cung4	ʦʰʊŋ31		跟從
+促	cuk7	ʦʰʊk45		
 鋒	fung1	fʊŋ45		
 烽	fung1	fʊŋ45		
 丰	fung1	fʊŋ45		
 捧	fung2	fʊŋ323		
-濃	nung4	nʊŋ31		白读ȵʊŋ³¹
+濃	nung4	nʊŋ31		文讀
+濃	njung4	ȵʊŋ31		白讀
 龍	lung4	lʊŋ31		
 隴	lung5	lʊŋ312		
-綠	luk6	lʊk52		
-錄	luk6	lʊk52		
+綠	luk9	lʊk52		
+錄	luk9	lʊk52		
 縱	zung3	ʦʊŋ33		放縱
 蹤	zung1	ʦʊŋ45		
 樅	zung1	ʦʊŋ45		
-足	zuk1	ʦʊk45		足跡
+足	zuk7	ʦʊk45		足跡
 共	gung6	kʊŋ52		
 恭	gung1	kʊŋ45		
 供	gung1	kʊŋ45		提供
 供	gung3	kʊŋ33		供奉
 鞏	gung2	kʊŋ323		
 拱	gung2	kʊŋ323		
-鋦	guk6	kʊk52		
-贖	suk6	sʊk52		
+鋦	guk9	kʊk52		
+贖	suk9	sʊk52		
 重	cung4	ʦʰʊŋ31		重新
 重	cung5	ʦʰʊŋ312		重量
 重	zung6	ʦʊŋ52		重要
 寵	cung2	ʦʰʊŋ323		
-屬	suk6	sʊk52		屬於
-蜀	suk6	sʊk52		
-鐲	ak1	ʔɐk45		训读
+屬	suk9	sʊk52		屬於
+蜀	suk9	sʊk52		
+鐲	ak7	ʔɐk45		训读
 憧	cung1	ʦʰʊŋ45		
-衝	cung1	ʦʰʊŋ45		
-觸	cuk1	ʦʰʊk45		
+衝	cung1	ʦʰʊŋ45		衝鋒
+衝	cung1	ʦʰʊŋ45		衝勁
+觸	cuk7	ʦʰʊk45		
 逢	fung4	fʊŋ31		
-縫	fung4	fʊŋ31		
+縫	fung4	fʊŋ31		裁縫
+縫	fung4	fʊŋ31		裂縫
 奉	fung6	fʊŋ52		
 封	fung1	fʊŋ45		
 針	zam1	ʦɐm45		
 斟	zam1	ʦɐm45		
-汁	zap1	ʦɐp45		
-執	zap1	ʦɐp45		
+汁	zap7	ʦɐp45		
+執	zap7	ʦɐp45		
 枕	zam2	ʦɐm323		枕頭
 枕	zam3	ʦɐm33		枕戈待旦
-揖	jap1	jɐp45		
+揖	jap7	jɐp45		
 淫	njam4	ȵɐm31		
 心	slam1	ɬɐm45		
 尋	cam4	ʦʰɐm31		
-襲	zap6	ʦɐp52		
-習	zap6	ʦɐp52		
-褶	zip3	ʦip3		皺褶
+襲	zap9	ʦɐp52		
+習	zap9	ʦɐp52		
+褶	zip8	ʦip3		皺褶
 深	sam1	sɐm45		
 審	sam2	sɐm323		
-溼	sap1	sɐp45		
-濕	sap1	sɐp45		
-任	njam6	ȵɐm52		
+溼	sap7	sɐp45		
+濕	sap7	sɐp45		
+任	njam6	ȵɐm52		信任
+任	njam6	ȵɐm52		任姓
 壬	njam4	ȵɐm31		
 飪	njam6	ȵɐm52		
-入	jap6	jɐp52		
+入	jap9	jɐp52		
 廿	njaa6	ȵa52		
 稔	niam1	niɐm45		
 妊	njam6	ȵɐm52		
 恁	njam4	ȵɐm31		
-沁	jam3	jɐm33		又读ɬɐm³¹²
+沁	jam3	jɐm33		
+沁	slam5	ɬɐm312		又读
 浸	zam3	ʦɐm33		
 侵	cam1	ʦʰɐm45		
 寢	cam2	ʦʰɐm323		
-緝	cap1	ʦʰɐp45		
+緝	cap7	ʦʰɐp45		
 淋	lam4	lɐm31		
 琳	lam4	lɐm31		
 臨	lam4	lɐm31		
 霖	lam4	lɐm31		
 林	lam4	lɐm31		
-笠	lap1	lɐp45		
-粒	nap1	nɐp45		
-立	lap6	lɐp52		
-集	zap6	ʦɐp52		
-輯	cap1	ʦʰɐp45		
+笠	lap7	lɐp45		
+粒	nap7	nɐp45		
+立	lap9	lɐp52		
+集	zap9	ʦɐp52		
+輯	cap7	ʦʰɐp45		
 忱	sam4	sɐm31		
 甚	sam6	sɐm52		
-什	zaap6	ʦap52		什錦
+什	zaap9	ʦap52		什錦
 什	sam6	sɐm52		什麼
-十	sap6	sɐp52		
-拾	sap6	sɐp52		
+十	sap9	sɐp52		
+拾	sap9	sɐp52		
 陰	jam1	jɐm45		
 瘖	jam1	jɐm45		
 音	jam1	jɐm45		
 飲	njam2	ȵɐm323		飲水
 蔭	jam1	jɐm45		
-邑	jap1	jɐp45		
+邑	jap7	jɐp45		
 吟	njam4	ȵɐm31		
-吸	kiap1	kʰiɐp45		
+吸	kiap7	kʰiɐp45		
 鑫	jam1	jɐm45		
-欽	jam1	jɐm45		又读hiɐm⁴⁵
-泣	jap1	jɐp45		
+欽	jam1	jɐm45		
+欽	hiam1	hiɐm45		又读
+泣	jap7	jɐp45		
 森	sam1	sɐm45		
 滲	sam3	sɐm33		
-澀	giap4	kiɐp31		
+澀	giap10	kiɐp31		
 擒	kiam4	kʰiɐm31		
 琴	kiam4	kʰiɐm31		
 禽	kiam4	kʰiɐm31		
-苙	lap1	lɐp45		
-及	giap6	kiɐp52		
+苙	lap7	lɐp45		
+及	giap9	kiɐp52		
 品	ban2	pɐn323		
 金	giam1	kiɐm45		
 襟	kiam1	kʰiɐm45		
@@ -2429,16 +2565,17 @@ chara	jpp	ipa	alt_group	note
 禁	giam3	kiɐm33		禁止
 禁	kiam1	kʰiɐm45		禁著
 錦	giam2	kiɐm323		
-汲	kiap1	kʰiɐp45		
-急	giap1	kiɐp45		
-給	kiap1	kʰiɐp45		
-級	kiap1	kʰiɐp45		
+汲	kiap7	kʰiɐp45		
+急	giap7	kiɐp45		
+給	kiap7	kʰiɐp45		
+級	kiap7	kʰiɐp45		
 涔	sam4	sɐm31		
 岑	sam4	sɐm31		
 沈	sam2	sɐm323		
-湛	zaam3	ʦam33		又读ʦam⁵²
+湛	zaam3	ʦam33		
+湛	zaam6	ʦam52		又读
 沉	cam4	ʦʰɐm31		
-蟄	gik1	kɪk45		
+蟄	gik7	kɪk45		
 闖	cong2	ʦʰuɔŋ323		
 琛	sam1	sɐm45		
 稟	ban2	pɐn323		
@@ -2451,7 +2588,8 @@ chara	jpp	ipa	alt_group	note
 胺	on1	ʔuɔn45		
 惋	wun2	wun323		
 岸	ngon6	ŋuɔn52		
-玩	waan2	wan323		
+玩	waan2	wan323		玩弄
+玩	waan2	wan323		去玩
 跚	saan1	san45		
 酸	slun1	ɬun45		
 珊	saan1	san45		
@@ -2462,14 +2600,14 @@ chara	jpp	ipa	alt_group	note
 算	slun3	ɬun33		
 傘	slaan3	ɬan33		
 蒜	slun3	ɬun33		
-薩	slaat3	ɬat3		
+薩	slaat8	ɬat3		
 歡	fun1	fun45		
 鼾	hon4	huɔn31		
 奐	wun6	wun52		
 喚	fun6	fun52		
 漢	hon3	huɔn33		
 煥	fun6	fun52		
-豁	kut3	kʰut3		
+豁	kut8	kʰut3		
 焊	hon6	huɔn52		
 院	jin6	jin52		
 完	jin4	jin31		
@@ -2482,21 +2620,25 @@ chara	jpp	ipa	alt_group	note
 棵	kwo1	kʷʰɔ45		
 浣	wun5	wun312		
 旱	hon5	huɔn312		
-緩	fun6	fun52		又读fun³¹ ;wun³¹
+緩	fun6	fun52		
+緩	fun4	fun31		又读
+緩	wun4	wun31		又读
 換	wun6	wun52		
 悍	hon5	huɔn312		
 瀚	hon6	huɔn52		
-褐	hot3	huɔt3		
+褐	hot8	huɔt3		
 莞	wun2	wun323		莞爾
-莞	gun2	kun323		莞草；東莞
+莞	gun2	kun323		莞草
+莞	gun2	kun323		東莞
 捍	hon5	huɔn312		
 刊	hon2	huɔn323		
 寬	fun1	fun45		
-看	hon3	huɔn33		
+看	hon3	huɔn33		看守
+看	hon3	huɔn33		看待
 侃	hon2	huɔn323		
 款	fun2	fun323		
-闊	fut3	fut3		
-渴	hot3	huɔt3		
+闊	fut8	fut3		
+渴	hot8	huɔt3		
 湍	cun1	ʦʰun45		
 嘆	taan3	tʰan33		
 攤	taan1	tʰan45		
@@ -2505,7 +2647,7 @@ chara	jpp	ipa	alt_group	note
 瘓	fun6	fun52		
 歎	taan3	tʰan33		
 炭	taan3	tʰan33		
-達	daat6	tat52		
+達	daat9	tat52		
 餐	caan1	ʦʰan45		
 璨	caan3	ʦʰan33		
 燦	caan3	ʦʰan33		
@@ -2517,18 +2659,20 @@ chara	jpp	ipa	alt_group	note
 難	naan4	nan31		困難
 難	naan6	nan52		難民
 暖	nun5	nun312		
-捺	naat6	nat52		又读nap⁵²
+捺	naat9	nat52		
+捺	naap9	nap52		又读
 饅	maan6	man52		
-蔓	maan6	man52		
+蔓	maan6	man52		蔓菁
+蔓	maan6	man52		藤蔓
 鰻	maan4	man31		
 瞞	mun4	mun31		
 曼	maan6	man52		
 滿	mun5	mun312		
 漫	maan6	man52		
 幔	maan6	man52		
-末	mut6	mut52		
-抹	mut3	mut3		塗抹
-抹	maat3	mat3		抹檯
+末	mut9	mut52		
+抹	mut8	mut3		塗抹
+抹	maat8	mat3		抹檯
 闌	laan4	lan31		
 巒	lun4	lun31		
 蘭	laan4	lan31		
@@ -2540,18 +2684,19 @@ chara	jpp	ipa	alt_group	note
 亂	lun6	lun52		
 爛	laan6	lan52		
 鸞	lun4	lun31		
-捋	lut3	lut3		
-剌	lak6	lɐk52		
+捋	lut8	lut3		
+剌	lak9	lɐk52		
 鑽	zun3	ʦun33		
 讚	zaan3	ʦan33		
 贊	zaan3	ʦan33		
-撮	cut3	ʦʰut3		
+撮	cut8	ʦʰut3		
 纂	saan3	san33		
 棺	gun1	kun45		
 奸	gaan1	kan45		
 肝	gwon1	kʷɔn45		
 竿	gwon1	kʷɔn45		
-觀	gun1	kun45		
+觀	gun1	kun45		參觀
+觀	gun1	kun45		道觀
 冠	gun1	kun45		衣冠
 冠	gun3	kun33		冠軍
 官	gun1	kun45		
@@ -2567,22 +2712,25 @@ chara	jpp	ipa	alt_group	note
 館	gun2	kun323		
 灌	gun3	kun33		
 幹	gwon3	kʷɔn33		
-聒	kut3	kʰut3		
-割	gwot3	kʷɔt3		
-活	wut6	wut52		
-括	kut3	kʰut3		
-葛	gwot3	kʷɔt3		又读kuɔk³
+聒	kut8	kʰut3		
+割	gwot8	kʷɔt3		
+活	wut9	wut52		
+括	kut8	kʰut3		
+葛	gwot8	kʷɔt3		
+葛	gwok8	kʷɔk3		又读
 端	dun1	tun45		
 單	daan1	tan45		單純
 單	sin6	sin52		單姓
 殫	daan1	tan45		
 丹	daan1	tan45		
-斷	dun6	tun52		恩斷義絕；診斷
+斷	dun6	tun52		恩斷義絕
+斷	dun6	tun52		診斷
 斷	tun5	tʰun312		白讀
 短	dun2	tun323		
-旦	daan3	tan33		
+旦	daan3	tan33		元旦
+旦	daan3	tan33		花旦
 鍛	dun6	tun52		
-掇	cut3	ʦʰut3		
+掇	cut8	ʦʰut3		
 團	tun4	tʰun31		
 壇	taan4	tʰan31		
 檀	taan4	tʰan31		
@@ -2594,56 +2742,60 @@ chara	jpp	ipa	alt_group	note
 緞	dun6	tun52		
 憚	daan6	tan52		
 段	dun6	tun52		
-奪	dut6	tut52		
-脫	tut3	tʰut3		
+奪	dut9	tut52		
+脫	tut8	tʰut3		
 椴	dun6	tun52		
 殘	caan4	ʦʰan31		
 盤	pun4	pʰun31		
-伴	bun6	pun52		罕见pʰun³¹²
+伴	bun6	pun52		
+伴	pun5	pʰun312		罕见
 叛	bun6	pun52		
 畔	bun6	pun52		
-跋	baat6	pat52		
-鈸	baat6	pat52		
+跋	baat9	pat52		
+鈸	baat9	pat52		
 磐	pun4	pʰun31		
-般	bun1	pun45		
+般	bun1	pun45		一般
+般	bun1	pun45		般若
 半	bun3	pun33		
 絆	bun6	pun52		
-撥	but3	put3		
-鉢	but3	put3		
+撥	but8	put3		
+鉢	but8	put3		
 盞	zaan2	ʦan323		
-札	zaat3	ʦat3		
-紮	zaat3	ʦat3		
-扎	zaat3	ʦat3		
-揠	aat3	ʔat3		
+札	zaat8	ʦat3		
+紮	zaat8	ʦat3		
+扎	zaat8	ʦat3		
+揠	aat8	ʔat3		
 眼	ngaan5	ŋan312		
 限	haan6	han52		
 幻	waan6	wan52		
-猾	waat6	wat52		
+猾	waat9	wat52		
 閑	haan4	han31		
 莧	hen6	hiɛn52		
 產	caan2	ʦʰan323		
+汕	saan3	san33		
 汕	saan3	san33		汕頭
 山	saan1	san45		
-煞	saat3	sat3		
+煞	saat8	sat3		
+拴	saan1	san45		
 拴	saan1	san45		
 盼	paan3	pʰan33		
 斕	laan4	lan31		
-楔	sliap3	ɬiɐp3		
+楔	sliap8	ɬiɐp3		
 閒	haan4	han31		
 艱	gaan1	kan45		
 揀	gaan2	kan323		
 簡	gaan2	kan323		
-頡	kit3	kʰit3		
+頡	kit8	kʰit3		
 柬	gaan2	kan323		
 鏟	caan2	ʦʰan323		
-察	caat3	ʦʰat3		
+察	caat8	ʦʰat3		
 潺	saan4	san31		
 棧	zaan6	ʦan52		
 綻	zaan6	ʦan52		
 瓣	baan6	pan52		
 辦	baan6	pan52		
-捌	baat3	pat3		
-八	baat3	pat3		
+捌	baat8	pat3		
+八	baat8	pat3		
 灣	waan1	wan45		
 彎	waan1	wan45		
 頑	ngaan4	ŋan31		
@@ -2656,16 +2808,17 @@ chara	jpp	ipa	alt_group	note
 患	waan6	wan52		
 皖	wun2	wun323		
 宦	waan6	wan52		
-舌	sit6	sit52		
+舌	sit9	sit52		
 訕	saan3	san33		
 刪	saan1	san45		
 閂	saan1	san45		
-刷	saat3	sat3		
+刷	saat8	sat3		
 攀	paan1	pʰan45		
+扳	baan1	pan45		
 扳	baan1	pan45		扳手
 蠻	maan4	man31		
 慢	maan6	man52		
-帕	pak1	pʰɐk45		
+帕	pak7	pʰɐk45		
 謾	maan6	man52		
 關	gaan1	kan45		
 姦	gaan1	kan45		
@@ -2673,21 +2826,22 @@ chara	jpp	ipa	alt_group	note
 澗	gaan3	kan33		
 諫	gaan3	kan33		
 串	cin3	ʦʰin33		
-刮	kaat3	kʰat3		又读kat³
+刮	kaat8	kʰat3		
+刮	gaat8	kat3		又读
 篡	saan3	san33		
 撰	zaan6	ʦan52		
 斑	baan1	pan45		
 班	baan1	pan45		
 板	baan2	pan323		
 版	baan2	pan323		
-折	zit3	ʦit3		骨折
-折	sit6	sit52		折本
+折	zit8	ʦit3		骨折
+折	sit9	sit52		折本
 專	zin1	ʦin45		
 氈	zin1	ʦin45		
 顫	zin3	ʦin33		
 戰	zin3	ʦin33		
-浙	zit3	ʦit3		
-拙	cut3	ʦʰut3		
+浙	zit8	ʦit3		
+拙	cut8	ʦʰut3		
 娟	gin1	kin45		
 捐	gin1	kin45		
 筵	jin4	jin31		
@@ -2699,30 +2853,31 @@ chara	jpp	ipa	alt_group	note
 延	jin4	jin31		
 衍	jin2	jin323		
 演	jin2	jin323		
-悅	jit6	jit52		
-閱	jit6	jit52		
+悅	jit9	jit52		
+閱	jit9	jit52		
 癬	slin2	ɬin323		
-鮮	slin1	ɬin45		
+鮮	slin1	ɬin45		鮮美
+鮮	slin1	ɬin45		鮮有
 仙	slin1	ɬin45		
 宣	slin1	ɬin45		
 選	slin2	ɬin323		
 蘚	slin2	ɬin323		
 渲	slin3	ɬin33		
 線	slin3	ɬin33		
-雪	slit3	ɬit3		
-薛	slit3	ɬit3		
+雪	slit8	ɬit3		
+薛	slit8	ɬit3		
 鏇	slin4	ɬin31		
 璇	slin4	ɬin31		
 旋	sin4	sin31		
 遣	hin2	hin323		
 譴	hin2	hin323		
-設	cit3	ʦʰit3		
+設	cit8	ʦʰit3		
 扇	sin3	sin33		
 煽	sin3	sin33		
 燃	njin4	ȵin31		
 然	njin4	ȵin31		
 軟	njin5	ȵin312		
-熱	njit6	ȵit52		
+熱	njit9	ȵit52		
 遷	cin1	ʦʰin45		
 詮	cin4	ʦʰin31		
 痊	cin4	ʦʰin31		
@@ -2733,14 +2888,15 @@ chara	jpp	ipa	alt_group	note
 綿	min4	min31		
 緬	min5	min312		
 面	min6	min52		
-滅	mit6	mit52		
+滅	mit9	mit52		
 連	lin4	lin31		
 漣	lin4	lin31		
-戀	lun5	lun312		又读lin³¹²
-劣	lut3	lut3		
-冽	lit6	lit52		
-烈	lit6	lit52		
-裂	lit3	lit3		
+戀	lun5	lun312		
+戀	lin5	lin312		又读
+劣	lut8	lut3		
+冽	lit9	lit52		
+烈	lit9	lit52		
+裂	lit8	lit3		
 鰱	lin4	lin31		
 攣	lun4	lun31		
 煎	zin1	ʦin45		
@@ -2749,12 +2905,14 @@ chara	jpp	ipa	alt_group	note
 箭	zin3	ʦin33		
 濺	zin6	ʦin52		飛濺
 絹	gin3	kin33		
-全	cun4	ʦʰun31		又读ʦʰin³¹
+全	cun4	ʦʰun31		
+全	cin4	ʦʰin31		又读
 錢	cin4	ʦʰin31		
 泉	cin4	ʦʰin31		
-踐	zin6	ʦin52		又读ʦʰin³¹²
+踐	zin6	ʦin52		
+踐	cin5	ʦʰin312		又读
 賤	zin6	ʦin52		
-絕	zit6	ʦit52		
+絕	zit9	ʦit52		
 船	sin4	sin31		
 蟬	sim4	sim31		
 禪	sin4	sin31		禪師
@@ -2771,59 +2929,69 @@ chara	jpp	ipa	alt_group	note
 膳	sin6	sin52		
 便	bin6	pin52		便利
 平	ping4	pʰɪŋ31		
-鞭	ben1	piɛn45		又读pin⁴⁵
-鱉	bit3	pit3		
-憋	bit3	pit3		
+鞭	ben1	piɛn45		
+鞭	bin1	pin45		又读
+鱉	bit8	pit3		
+憋	bit8	pit3		
+憋	bit8	pit3		
 展	zin2	ʦin323		
 輾	zin2	ʦin323		輾轉
 輾	nen5	niɛn312		輾穀
 轉	zin2	ʦin323		轉變
 轉	zin3	ʦin33		自轉
-哲	zit3	ʦit3		
-蜇	zit3	ʦit3		
+哲	zit8	ʦit3		
+蜇	zit8	ʦit3		
 焉	jin4	jin31		心不在焉
 焉	jin1	jin45		焉知非福
 圓	jin4	jin31		
 諺	njin6	ȵin52		
 彥	njin6	ȵin52		
 這	ze2	ʦɛ323		
-孽	nip3	nip3		
+孽	nip8	nip3		
 嫣	jin1	jin45		
 騫	hin1	hin45		
 栓	saan1	san45		
-捲	gin2	kin323		白读kiɛn³²³;ʔiɛn³²³
+捲	gin2	kin323		
+捲	gen2	kiɛn323		白读
+捲	en2	ʔiɛn323		白读
 虔	kin4	kʰin31		
 蜷	gin2	kin323		
 鍵	gin6	kin52		
 權	kin4	kʰin31		
-卷	gin4	kin31		白读kiɛn³²³,kʰiɛn³²³
+卷	gin4	kin31		
+卷	gen2	kiɛn323		白读
+卷	ken2	kʰiɛn323		白读
 卷	gin2	kin323		試卷
 拳	kin4	kʰin31		
 件	gin6	kin52		
 倦	gin6	kin52		
-杰	git6	kit52		
-傑	git6	kit52		
-桀	git6	kit52		
-碣	kit3	kʰit3		
-碾	nen2	niɛn323		又读ŋan³²³
-吶	naap6	nap52		
-冕	min5	min312		白读miɛn³¹²
+杰	git9	kit52		
+傑	git9	kit52		
+桀	git9	kit52		
+碣	kit8	kʰit3		
+碾	nen2	niɛn323		
+碾	ngaan2	ŋan323		又读
+吶	naap9	nap52		
+冕	min5	min312		
+冕	men5	miɛn312		白读
 免	men5	miɛn312		
-勉	min5	min312		白读miɛn³¹²
-娩	min5	min312		白读miɛn³¹²
+勉	min5	min312		
+勉	men5	miɛn312		白读
+娩	min5	min312		
+娩	men5	miɛn312		白读
 眷	gin3	kin33		
 傳	cin4	ʦʰin31		傳播
 傳	zin6	ʦin52		自傳
 纏	cin4	ʦʰin31		
-轍	cit3	ʦʰit3		
-撤	cit3	ʦʰit3		
-徹	cit3	ʦʰit3		
-澈	cit3	ʦʰit3		
+轍	cit8	ʦʰit3		
+撤	cit8	ʦʰit3		
+徹	cit8	ʦʰit3		
+澈	cit8	ʦʰit3		
 鏈	lin6	lin52		
 辨	bin6	pin52		
 辯	bin6	pin52		
 汴	bin6	pin52		
-別	bit6	pit52		
+別	bit9	pit52		
 變	bin3	pin33		
 胭	jin1	jin45		
 燕	jin3	jin33		燕子
@@ -2833,14 +3001,15 @@ chara	jpp	ipa	alt_group	note
 煙	jin1	jin45		
 宴	jin3	jin33		
 妍	njin4	ȵin31		
-研	njin4	ȵin31		又读ŋan³¹
+研	njin4	ȵin31		
+研	ngaan4	ŋan31		又读
 硯	njin6	ȵin52		
 銑	slin2	ɬin323		
 冼	slin2	ɬin323		
 先	slin1	ɬin45		
 顯	hin2	hin323		
-決	kit3	kʰit3		
-血	hit3	hit3		
+決	kit8	kʰit3		
+血	hit8	hit3		
 縣	jin6	jin52		
 絃	jin4	jin31		
 懸	jin4	jin31		
@@ -2849,31 +3018,32 @@ chara	jpp	ipa	alt_group	note
 玄	jin4	jin31		
 炫	jin4	jin31		
 現	jin6	jin52		
-頁	jip6	jip52		
-穴	jit6	jit52		
+頁	jip9	jip52		
+穴	jit9	jit52		
 縴	hin1	hin45		
 牽	hin1	hin45		
 犬	hin2	hin323		
-缺	hit3	hit3		
+缺	hit8	hit3		
 天	tin1	tʰin45		
 腆	din2	tin323		
-鐵	tit3	tʰit3		
+鐵	tit8	tʰit3		
 倩	slin6	ɬin52		
-竊	sit3	sit3		
+竊	sit8	sit3		
 仟	cin1	ʦʰin45		
 阡	cin1	ʦʰin45		
 千	cin1	ʦʰin45		
 茜	slai1	ɬɐi45		
-片	pin3	pʰin33		白读pʰiɛn³³
-瞥	pit3	pʰit3		
+片	pin3	pʰin33		
+片	pen3	pʰiɛn33		白读
+瞥	pit8	pʰit3		
 年	nin4	nin31		
-捏	net6	niɛt52		
+捏	net9	niɛt52		
 攆	nen2	niɛn323		
-涅	nip6	nip52		
+涅	nip9	nip52		
 眠	min4	min31		
 麵	min6	min52		
-篾	mit6	mit52		
-蔑	mit6	mit52		
+篾	mit9	mit52		
+蔑	mit9	mit52		
 零	ling4	lɪŋ31		
 蓮	lin4	lin31		
 憐	lin4	lin31		
@@ -2882,21 +3052,20 @@ chara	jpp	ipa	alt_group	note
 楝	lin6	lin52		
 淺	cen2	ʦʰiɛn323		
 薦	zin3	ʦin33		
-節	zit3	ʦit3		
-癤	zit3	ʦit3		
+節	zit8	ʦit3		
+癤	zit8	ʦit3		
 肩	gin1	kin45		
 堅	gin1	kin45		
 涓	gin1	kin45		
 鵑	gin1	kin45		
 繭	gin2	kin323		
 見	gin3	kin33		看見
-訣	kit3	kʰit3		
-桔	gat1	kɐt45		桔梗
-桔	git3	kit3		桔柣
-結	git3	kit3		
-鍥	kit3	kʰit3		
-抉	kit3	kʰit3		
-潔	git3	kit3		
+訣	kit8	kʰit3		
+桔	gat7	kɐt45		桔梗
+結	git8	kit3		
+鍥	kit8	kʰit3		
+抉	kit8	kʰit3		
+潔	git8	kit3		
 癲	din1	tin45		
 巔	din1	tin45		
 顛	din1	tin45		
@@ -2910,29 +3079,31 @@ chara	jpp	ipa	alt_group	note
 殿	din6	tin52		
 甸	din6	tin52		
 澱	din6	tin52		
-跌	dit3	tit3		
-迭	dit6	tit52		
+跌	dit8	tit3		
+迭	dit9	tit52		
 前	cin4	ʦʰin31		
 荐	zin3	ʦin33		
-截	zit6	ʦit52		
+截	zit9	ʦit52		
 辮	bin1	pin45		
-癟	bit6	pit52		
+癟	bit9	pit52		
 扁	ben2	piɛn323		扁平
-邊	bin1	pin45		白读piɛn⁴⁵
+邊	bin1	pin45		
+邊	ben1	piɛn45		白读
 蝙	pin1	pʰin45		
 編	pin1	pʰin45		
 匾	ben2	piɛn323		
 遍	pin3	pʰin33		
-援	jin4	jin31		又读wun³¹
+援	jin4	jin31		
+援	wun4	wun31		又读
 垣	fun4	fun31		
 園	jin4	jin31		
 轅	jin4	jin31		
 猿	jin4	jin31		
 袁	jin4	jin31		
 遠	jin5	jin312		遠方
-粵	jit6	jit52		
-曰	jit3	jit3		
-越	jit6	jit52		
+粵	jit9	jit52		
+曰	jit8	jit3		
+越	jit9	jit52		
 鴛	jin1	jin45		
 冤	jin1	jin45		
 怨	jin3	jin33		
@@ -2948,33 +3119,34 @@ chara	jpp	ipa	alt_group	note
 原	njin4	ȵin31		
 言	njin4	ȵin31		
 願	njin6	ȵin52		
-月	njit6	ȵit52		
+月	njit9	ȵit52		
 掀	hin1	hin45		
 軒	hin1	hin45		
 喧	hin1	hin45		
 暄	hin1	hin45		
 憲	hin3	hin33		
-歇	hit3	hit3		
-蠍	kit3	kʰit3		
+歇	hit8	hit3		
+蠍	kit8	kʰit3		
 萱	slin1	ɬin45		
 券	kin3	kʰin33		
 勸	hin3	hin33		
-闕	kit3	kʰit3		
+闕	kit8	kʰit3		
 圈	ken1	kʰiɛn45		豬圈
-圈	hin1	hin45		白读kʰiɛn⁴⁵
+圈	hin1	hin45		
+圈	ken1	kʰiɛn45		白读
 健	gin6	kin52		
-竭	kit3	kʰit3		
+竭	kit8	kʰit3		
 反	faan2	fan323		
 翻	faan1	fan45		
 挽	waan2	wan323		
 輓	waan2	wan323		
 晚	maan5	man312		
 萬	maan6	man52		
-襪	maat6	mat52		
+襪	maat9	mat52		
 建	gin3	kin33		
-撅	kit3	kʰit3		
-蕨	kit3	kʰit3		
-厥	kit3	kʰit3		
+撅	kit8	kʰit3		
+蕨	kit8	kʰit3		
+厥	kit8	kʰit3		
 藩	faan1	fan45		
 樊	faan4	fan31		
 繁	faan4	fan31		
@@ -2982,14 +3154,14 @@ chara	jpp	ipa	alt_group	note
 番	faan1	fan45		
 煩	faan4	fan31		
 飯	faan6	fan52		
-罰	faat6	fat52		
-拔	baat6	pat52		
-筏	faat6	fat52		
-伐	faat6	fat52		
+罰	faat9	fat52		
+拔	baat9	pat52		
+筏	faat9	fat52		
+伐	faat9	fat52		
 返	faan2	fan323		
 販	faan3	fan33		
-髮	faat3	fat3		
-發	faat3	fat3		
+髮	faat8	fat3		
+發	faat8	fat3		
 歐	au1	ʔɐu45		
 嘔	au2	ʔɐu323		嘔吐
 謳	au1	ʔɐu45		
@@ -3072,17 +3244,19 @@ chara	jpp	ipa	alt_group	note
 丟	diu1	tiu45		
 彪	biu1	piu45		
 鄒	zau1	ʦɐu45		
-皺	zau3	ʦɐu33		白读ȵɐu³³
+皺	zau3	ʦɐu33		
+皺	njau3	ȵɐu33		白读
 晝	zau3	ʦɐu33		
 州	zau1	ʦɐu45		
 洲	zau1	ʦɐu45		
 舟	zau1	ʦɐu45		
 周	zau1	ʦɐu45		
-祝	zuk1	ʦʊk45		
+祝	zuk7	ʦʊk45		
 囿	jau6	jɐu52		
 疣	jau4	jɐu31		
 尤	jau4	jɐu31		
 郵	jau4	jɐu31		
+有	jau5	jɐu312		
 有	jau5	jɐu312		
 右	jau6	jɐu52		
 友	jau5	jɐu312		
@@ -3111,9 +3285,11 @@ chara	jpp	ipa	alt_group	note
 秀	slau3	ɬɐu33		
 囚	cau4	ʦʰɐu31		
 袖	zau6	ʦɐu52		
-休	jau1	jɐu45		又读hiɐu⁴⁵
+休	jau1	jɐu45		
+休	hiau1	hiɐu45		又读
 朽	lau5	lɐu312		
-蚯	kau4	kʰɐu31		
+蚯	hiau1	hiɐu45		文讀
+蚯	kau4	kʰɐu31		白讀
 丘	hiau1	hiɐu45		
 邱	hiau1	hiɐu45		
 糗	cau3	ʦʰɐu33		
@@ -3122,8 +3298,10 @@ chara	jpp	ipa	alt_group	note
 守	sau2	sɐu323		
 手	sau2	sɐu323		
 首	sau2	sɐu323		
-獸	cau3	ʦʰɐu33		又读sɐu³³
+獸	cau3	ʦʰɐu33		白讀
+獸	sau3	sɐu33		文讀，新派
 狩	sau3	sɐu33		
+餿	slou1	ɬou45		
 颼	slau1	ɬɐu45		
 搜	slau2	ɬɐu323		
 蒐	slau2	ɬɐu323		
@@ -3132,15 +3310,20 @@ chara	jpp	ipa	alt_group	note
 柔	jau4	jɐu31		
 揉	jau4	jɐu31		
 蹂	jau4	jɐu31		
+蹂	jau4	jɐu31		
+蹂	jau4	jɐu31		
 求	kiau4	kʰiɐu31		
 球	kiau4	kʰiɐu31		
 毬	kiau4	kʰiɐu31		
 舅	kiau5	kʰiɐu312		
-臼	gaau3	kau33		又读kiɐu⁵²;kʰiɐu³¹²
+臼	gaau3	kau33		
+臼	giau6	kiɐu52		又读
+臼	kiau5	kʰiɐu312		又读
 舊	giau6	kiɐu52		
 裘	kiau4	kʰiɐu31		
+鰍	nau1	nɐu45		白讀：泥鰍
 秋	cau1	ʦʰɐu45		
-覆	fuk1	fʊk45		
+覆	fuk7	fʊk45		
 副	fu3	fu33		
 鈕	nau2	nɐu323		
 紐	nau2	nɐu323		
@@ -3187,7 +3370,7 @@ chara	jpp	ipa	alt_group	note
 惆	cau4	ʦʰɐu31		
 抽	cau1	ʦʰɐu45		
 丑	cau2	ʦʰɐu323		
-畜	cuk1	ʦʰʊk45		
+畜	cuk7	ʦʰʊk45		
 壽	sau6	sɐu52		
 受	sau6	sɐu52		
 授	sau6	sɐu52		
@@ -3195,39 +3378,44 @@ chara	jpp	ipa	alt_group	note
 酬	cau4	ʦʰɐu31		
 醜	cau2	ʦʰɐu323		
 臭	cau3	ʦʰɐu33		
-浮	fau4	fɐu31		白读pʰou³¹
+浮	fau4	fɐu31		文讀
+浮	pou4	pʰou31		白讀
 負	fu6	fu52		
 婦	fu5	fu312		
-複	fuk1	fʊk45		
-復	fuk6	fʊk52		又读fʊk⁴⁵
-復	fuk1	fʊk45		回復
-伏	fuk6	fʊk52		
+複	fuk7	fʊk45		
+復	fuk9	fʊk52		
+復	fuk7	fʊk45		又读
+復	fuk7	fʊk45		回復
+伏	fuk9	fʊk52		
 阜	fau6	fɐu52		
 否	fau2	fɐu323		否定
-不	bat1	pɐt45		
-輻	fuk1	fʊk45		
+不	bat7	pɐt45		
+輻	fuk7	fʊk45		
 富	fu3	fu33		
-捉	zuk1	ʦʊk45		白读ʦuɔk³
+捉	zuk7	ʦʊk45		
+捉	zok8	ʦuɔk3		白读
 樁	zong1	ʦuɔŋ45		
-桌	cek3	ʦʰiɛk3		又读ʦuɔk³
-琢	dek3	tiɛk3		
-卓	cek3	ʦʰiɛk3		
-握	ak1	ʔɐk45		
-岳	ngok6	ŋuɔk52		
-樂	ngok6	ŋuɔk52		音樂
-樂	lok6	luɔk52		快樂
+桌	cek8	ʦʰiɛk3		
+桌	zok8	ʦuɔk3		又读
+琢	dek8	tiɛk3		
+卓	cek8	ʦʰiɛk3		
+握	ak7	ʔɐk45		
+岳	ngok9	ŋuɔk52		
+樂	ngok9	ŋuɔk52		音樂
+樂	lok9	luɔk52		快樂
 缸	gwong1	kʷɔŋ45		
-降	hong4	huɔŋ31		投降,老派koŋ³³
+降	hong4	huɔŋ31		投降
+降	goong3	koŋ33		老派
 降	gwong3	kʷɔŋ33		降落
 項	hong6	huɔŋ52		
 巷	hong6	huɔŋ52		
-學	hok6	huɔk52		
+學	hok9	huɔk52		
 控	hung3	hʊŋ33		
 腔	hong1	huɔŋ45		
-確	kwok3	kʷʰɔk3		
+確	kwok8	kʷʰɔk3		
 雙	song1	suɔŋ45		
-朔	sok3	suɔk3		
-朴	pok3	pʰuɔk3		
+朔	sok8	suɔk3		
+朴	pok8	pʰuɔk3		
 邈	miu2	miu323		
 江	gwong1	kʷɔŋ45		
 肛	gwong1	kʷɔŋ45		
@@ -3238,24 +3426,27 @@ chara	jpp	ipa	alt_group	note
 絳	gwong3	kʷɔŋ33		
 撞	zong6	ʦuɔŋ52		
 幢	dung6	tʊŋ52		量詞
-濁	zok6	ʦuɔk52		
+濁	zok9	ʦuɔk52		
 龐	pong4	pʰuɔŋ31		
 棒	pang5	pʰɐŋ312		
 蚌	pong5	pʰuɔŋ312		
-雹	paau1	pʰau45		又读pau⁴⁵；又读puɔk⁵²
+雹	paau1	pʰau45		
+雹	baau1	pau45		又读
+雹	bok9	puɔk52		又读
 邦	bong1	puɔŋ45		
-剝	bok1	puɔk45		
-駁	bok3	puɔk3		
-渣	zaa1	ʦa45		白读ȵa⁴⁵
+剝	bok7	puɔk45		
+駁	bok8	puɔk3		
+渣	zaa1	ʦa45		
+渣	njaa1	ȵa45		白读
 詐	zaa3	ʦa33		
 榨	zaa3	ʦa33		
 爹	de1	tɛ45		
-吒	zaat3	ʦat3		哪吒
-吒	cak1	ʦʰɐk45		叱吒
+吒	zaat8	ʦat3		哪吒
+吒	cak7	ʦʰɐk45		叱吒
 遮	ze1	ʦɛ45		
 者	ze2	ʦɛ323		
 蔗	ze3	ʦɛ33		
-炙	zik1	ʦɪk45		
+炙	zik7	ʦɪk45		
 鴉	aa1	ʔa45		
 椏	aa1	ʔa45		
 窪	waa1	wa45		
@@ -3267,7 +3458,8 @@ chara	jpp	ipa	alt_group	note
 邪	ce4	ʦʰɛ31		
 耶	je4	jɛ31		
 冶	je5	jɛ312		
-也	jaa5	ja312		白读jɛ³¹²
+也	jaa5	ja312		文讀
+也	je5	jɛ312		白讀
 夜	je6	jɛ52		
 芽	ngaa4	ŋa31		
 呀	aa1	ʔa45		
@@ -3284,22 +3476,24 @@ chara	jpp	ipa	alt_group	note
 謝	ze6	ʦɛ52		
 譁	waa1	wa45		
 花	faa1	fa45		
-嚇	hak1	hɐk45		
+嚇	hak7	hɐk45		
 唬	fu2	fu323		
 化	faa3	fa33		
 瘕	haa1	ha45		
-罅	laa3	la33		又读lɛ³³
+罅	laa3	la33		
+罅	le3	lɛ33		又读
 遐	haa4	ha31		
 樺	waa4	wa31		
 瑕	haa4	ha31		
 蝦	haa1	ha45		蝦仁
 霞	haa4	ha31		
-華	waa4	wa31		
+華	waa4	wa31		中華
+華	waa4	wa31		華山
 踝	waai4	wai31		
 夏	haa6	ha52		
 廈	haa6	ha52		
 下	haa6	ha52		下面
-下	haa5	ha312		白讀
+下	haa5	ha312		白讀，動詞
 暇	haa6	ha52		
 跨	kaa1	kʰa45		
 夸	kaa1	kʰa45		
@@ -3335,14 +3529,15 @@ chara	jpp	ipa	alt_group	note
 嘉	gaa1	ka45		
 家	gaa1	ka45		家人
 寡	gaa2	ka323		
-假	gaa2	ka323		
+假	gaa2	ka323		假如
+假	gaa2	ka323		放假
 價	gaa3	ka33		
 嫁	gaa3	ka33		
 駕	gaa3	ka33		
 架	gaa3	ka33		
 痂	gaa1	ka45		
 稼	gaa3	ka33		
-藉	zik6	ʦɪk52		
+藉	zik9	ʦɪk52		
 蛇	se4	sɛ31		毒蛇
 射	se6	sɛ52		發射
 杈	caa1	ʦʰa45		
@@ -3355,7 +3550,7 @@ chara	jpp	ipa	alt_group	note
 搽	caa4	ʦʰa31		
 詫	caa3	ʦʰa33		
 社	se5	sɛ312		
-斥	cik1	ʦʰɪk45		
+斥	cik7	ʦʰɪk45		
 杷	paa4	pʰa31		
 琶	paa4	pʰa31		
 爬	paa4	pʰa31		
@@ -3383,7 +3578,8 @@ chara	jpp	ipa	alt_group	note
 餓	ngo6	ŋuɔ52		
 臥	ngo6	ŋuɔ52		
 獻	hin3	hin33		
-唆	so1	suɔ45		又读ɬuɔ⁴⁵
+唆	so1	suɔ45		
+唆	slo1	ɬuɔ45		又读
 娑	so1	suɔ45		
 莎	so1	suɔ45		莎草
 莎	saa1	sa45		莎士比亞
@@ -3398,7 +3594,8 @@ chara	jpp	ipa	alt_group	note
 何	ho4	huɔ31		
 蚵	ho4	huɔ31		
 苛	ho1	huɔ45		
-荷	ho4	huɔ31		
+荷	ho4	huɔ31		荷花
+荷	ho4	huɔ31		負荷
 和	wo4	wuɔ31		和諧
 和	wo6	wuɔ52		唱和
 河	ho4	huɔ31		
@@ -3411,7 +3608,8 @@ chara	jpp	ipa	alt_group	note
 稞	kwo1	kʷʰɔ45		
 科	fo1	fuɔ45		
 可	ho2	huɔ323		可以
-坷	ho1	huɔ45		又读hɔ³²³
+坷	ho1	huɔ45		
+坷	ho2	huɔ323		又读
 顆	kwo2	kʷʰɔ323		
 他	taa1	tʰa45		
 它	taa1	tʰa45		
@@ -3430,13 +3628,15 @@ chara	jpp	ipa	alt_group	note
 挪	no4	nuɔ31		
 那	naa5	na312		那個
 那	no4	nuɔ31		地名
-娜	no4	nuɔ31		
+娜	no4	nuɔ31		婀娜
+娜	no4	nuɔ31		安娜
 摩	mo1	muɔ45		
 魔	mo1	muɔ45		
 磨	mo6	muɔ52		
 磨	mo4	muɔ31		
 麼	mo1	muɔ45		
-囉	lo4	luɔ31		
+囉	lo4	luɔ31		囉嗦
+囉	lo4	luɔ31		嘍囉
 蘿	lo4	luɔ31		
 羅	lo4	luɔ31		
 儸	lo4	luɔ31		
@@ -3473,17 +3673,19 @@ chara	jpp	ipa	alt_group	note
 惰	do6	tuɔ52		
 舵	to4	tʰuɔ31		
 垛	do6	tuɔ52		
-坐	zo6	ʦuɔ52		白读ʦʰuɔ³¹²
+坐	zo6	ʦuɔ52		文讀
+坐	co5	ʦʰuɔ312		白讀
 座	zo6	ʦuɔ52		
 婆	po4	pʰuɔ31		
 爸	baa1	pa45		
-縛	fok6	fuɔk52		
+縛	fok9	fuɔk52		
 波	bo1	puɔ45		
 簸	bo2	puɔ323		
 播	bo3	puɔ33		
-窄	zak1	ʦɐk45		
+窄	zak7	ʦɐk45		
 趟	tong3	tʰuɔŋ33		
-嫡	dik1	tɪk45		
+嫡	dik7	tɪk45		
+嫡	dik7	tɪk45		
 榮	wing4	wɪŋ31		
 嶸	wing4	wɪŋ31		
 永	wing5	wɪŋ312		
@@ -3493,22 +3695,25 @@ chara	jpp	ipa	alt_group	note
 瑛	jing1	jɪŋ45		
 英	jing1	jɪŋ45		
 影	jing2	jɪŋ323		
-額	ngak6	ŋɐk52		
+額	ngak9	ŋɐk52		
 迎	njing4	ȵɪŋ31		
-逆	ngik6	ŋɪk52		
+逆	ngik9	ŋɪk52		
 亨	hang1	hɐŋ45		
 兄	hing1	hɪŋ45		
-赫	hak1	hɐk45		
+赫	hak7	hɐk45		
 硅	gai1	kɐi45		
-行	hang4	hɐŋ31		步行；行路；品行
-行	hong4	huɔŋ31		銀行；行行
+行	hang4	hɐŋ31		步行
+行	hang4	hɐŋ31		行路
+行	hang4	hɐŋ31		品行
+行	hong4	huɔŋ31		銀行
+行	hong4	huɔŋ31		行行
 衡	hang4	hɐŋ31		
 杏	hang6	hɐŋ52		
 坑	hang1	hɐŋ45		
 卿	hing1	hɪŋ45		
 慶	hing3	hɪŋ33		
-客	hak1	hɐk45		
-隙	kik1	kʰɪk45		
+客	hak7	hɐk45		
+隙	kik7	kʰɪk45		
 牲	sang1	sɐŋ45		
 笙	sang1	sɐŋ45		
 猩	sling1	ɬɪŋ45		
@@ -3519,11 +3724,12 @@ chara	jpp	ipa	alt_group	note
 擎	king4	kʰɪŋ31		
 鯨	king4	kʰɪŋ31		
 競	ging6	kɪŋ52		
-劇	kek3	kʰiɛk3		
+劇	kek8	kʰiɛk3		
 儆	ging3	kɪŋ33		
-魄	pak1	pʰɐk45		
-珀	pak1	pʰɐk45		
-拍	pak1	pʰɐk45		
+魄	pak7	pʰɐk45		魂魄
+魄	pak7	pʰɐk45		落魄
+珀	pak7	pʰɐk45		
+拍	pak7	pʰɐk45		
 獰	ning4	nɪŋ31		
 檸	ning4	nɪŋ31		
 盲	mang4	mɐŋ31		
@@ -3535,11 +3741,12 @@ chara	jpp	ipa	alt_group	note
 皿	ming5	mɪŋ312		
 孟	mang6	mɐŋ52		
 命	ming6	mɪŋ52		
-驀	mak6	mɐk52		
-陌	mak6	mɐk52		
-佰	bak6	pɐk52		
+驀	mak9	mɐk52		
+陌	mak9	mɐk52		
+佰	bak9	pɐk52		
 羹	gang1	kɐŋ45		
-更	gang1	kɐŋ45		更改；三更半夜
+更	gang1	kɐŋ45		更改
+更	gang1	kɐŋ45		三更半夜
 更	gang3	kɐŋ33		更加
 埂	gang2	kɐŋ323		
 庚	gang1	kɐŋ45		
@@ -3555,10 +3762,11 @@ chara	jpp	ipa	alt_group	note
 景	ging2	kɪŋ323		
 敬	ging3	kɪŋ33		
 鏡	ging3	kɪŋ33		
-竟	ging6	kɪŋ52		又读kɪŋ³²³
-骼	lok3	luɔk3		
-戟	gik1	kɪk45		
-柵	cak1	ʦʰɐk45		木柵
+竟	ging6	kɪŋ52		
+竟	ging2	kɪŋ323		又读
+骼	lok8	luɔk3		
+戟	gik7	kɪk45		
+柵	cak7	ʦʰɐk45		木柵
 柵	saan1	san45		柵極
 鐺	cang1	ʦʰɐŋ45		瓦鐺
 鐺	tong1	tʰuɔŋ45		鐺鐺
@@ -3566,13 +3774,14 @@ chara	jpp	ipa	alt_group	note
 崢	zang1	ʦɐŋ45		
 盯	ding1	tɪŋ45		
 澄	cing4	ʦʰɪŋ31		
-宅	zak6	ʦɐk52		
-澤	zak6	ʦɐk52		
-擇	zak6	ʦɐk52		白读tuɔk⁵²
-翟	zak6	ʦɐk52		翟姓
+宅	zak9	ʦɐk52		
+澤	zak9	ʦɐk52		
+擇	zak9	ʦɐk52		
+擇	dok9	tuɔk52		白读
+翟	zak9	ʦɐk52		翟姓
 瞠	tong2	tʰuɔŋ323		
-坼	cak3	ʦʰɐk3		
-㿭	cak1	ʦʰɐk45		
+坼	cak8	ʦʰɐk3		
+㿭	cak7	ʦʰɐk45		
 棚	pang4	pʰɐŋ31		
 榜	bong2	puɔŋ323		
 膨	pang4	pʰɐŋ31		
@@ -3581,28 +3790,28 @@ chara	jpp	ipa	alt_group	note
 評	ping4	pʰɪŋ31		
 坪	ping4	pʰɪŋ31		
 病	bing6	pɪŋ52		
-帛	bak6	pɐk52		
-白	bak6	pɐk52		
-舶	bak6	pɐk52		
+帛	bak9	pɐk52		
+白	bak9	pɐk52		
+舶	bak9	pɐk52		
 兵	bing1	pɪŋ45		
 炳	bing2	pɪŋ323		
 秉	bing2	pɪŋ323		
 丙	bing2	pɪŋ323		
 柄	bing3	pɪŋ33		
-柏	bak1	pɐk45		
-伯	bak1	pɐk45		老伯
-百	bak1	pɐk45		
-迫	bik1	pɪk45		
+柏	bak7	pɐk45		
+伯	bak7	pɐk45		老伯
+百	bak7	pɐk45		
+迫	bik7	pɪk45		
 爭	zang1	ʦɐŋ45		
 猙	zang1	ʦɐŋ45		
 箏	zang1	ʦɐŋ45		
-責	zak3	ʦɐk3		
+責	zak8	ʦɐk3		
 丁	ding1	tɪŋ45		
-摘	zak6	ʦɐk52		
+摘	zak9	ʦɐk52		
 鶯	ang1	ʔɐŋ45		
 罌	ang1	ʔɐŋ45		
-厄	ak1	ʔɐk45		
-軛	ak1	ʔɐk45		
+厄	ak7	ʔɐk45		
+軛	ak7	ʔɐk45		
 鸚	jing1	jɪŋ45		
 櫻	jing1	jɪŋ45		
 硬	ngang6	ŋɐŋ52		
@@ -3612,22 +3821,22 @@ chara	jpp	ipa	alt_group	note
 莖	hang4	hɐŋ31		
 倖	hang6	hɐŋ52		
 幸	hang6	hɐŋ52		
-獲	wok3	wuɔk3		
-核	hat6	hɐt52		
-劃	wak6	wɐk52		
+獲	wok8	wuɔk3		
+核	hat9	hɐt52		
+劃	wak9	wɐk52		
 鏗	hang1	hɐŋ45		
 砰	ping4	pʰɪŋ31		
 抨	ping4	pʰɪŋ31		
 萌	mang4	mɐŋ31		
-麥	mak6	mɐk52		
-脈	mak6	mɐk52		
+麥	mak9	mɐk52		
+脈	mak9	mɐk52		
 氓	mong4	muɔŋ31		
 耕	gang1	kɐŋ45		
 耿	gang2	kɐŋ323		
-隔	gak1	kɐk45		
-革	gak1	kɐk45		
-冊	cak1	ʦʰɐk45		
-策	cak1	ʦʰɐk45		
+隔	gak7	kɐk45		
+革	gak7	kɐk45		
+冊	cak7	ʦʰɐk45		
+策	cak7	ʦʰɐk45		
 瞪	dang4	tɐŋ31		
 橙	cang4	ʦʰɐŋ31		
 庄	zong1	ʦuɔŋ45		
@@ -3639,10 +3848,10 @@ chara	jpp	ipa	alt_group	note
 腥	sling1	ɬɪŋ45		
 惺	sling1	ɬɪŋ45		
 星	sling1	ɬɪŋ45		
-淅	slik1	ɬɪk45		
-蜥	slik1	ɬɪk45		
-錫	slik1	ɬɪk45		
-析	slik1	ɬɪk45		
+淅	slik7	ɬɪk45		
+蜥	slik7	ɬɪk45		
+錫	slik7	ɬɪk45		
+析	slik7	ɬɪk45		
 馨	hing1	hɪŋ45		
 迥	king2	kʰɪŋ323		
 炯	king2	kʰɪŋ323		
@@ -3654,28 +3863,32 @@ chara	jpp	ipa	alt_group	note
 螢	jing4	jɪŋ31		
 形	jing4	jɪŋ31		
 罄	hing3	hɪŋ33		
-喫	hat1	hɐt45		又读hɪk⁴⁵
+喫	hat7	hɐt45		
+喫	hik7	hɪk45		又读
 汀	ting1	tʰɪŋ45		
-聽	ting3	tʰɪŋ33		
+聽	ting3	tʰɪŋ33		聽力
+聽	ting3	tʰɪŋ33		聽任
 訂	ding6	tɪŋ52		
 廳	ting1	tʰɪŋ45		
-踢	tik1	tʰɪk45		
-剔	tik1	tʰɪk45		
-惕	tik1	tʰɪk45		
+踢	tik7	tʰɪk45		
+剔	tik7	tʰɪk45		
+惕	tik7	tʰɪk45		
 青	cing1	ʦʰɪŋ45		
-戚	cik1	ʦʰɪk45		
-劈	pik1	pʰɪk45		
-霹	pik1	pʰɪk45		
-癖	pik1	pʰɪk45		
-溺	nik6	nɪk52		溺死
+戚	cik7	ʦʰɪk45		
+劈	pik7	pʰɪk45		
+霹	pik7	pʰɪk45		
+癖	pik7	pʰɪk45		
+癖	pik7	pʰɪk45		
+溺	nik9	nɪk52		溺死
 嚀	ning4	nɪŋ31		
 寧	ning4	nɪŋ31		
 濘	ning6	nɪŋ52		
 冥	ming4	mɪŋ31		
-銘	ming4	mɪŋ31		
+銘	ming4	mɪŋ31		文讀
+銘	ming5	mɪŋ312		人名，白讀
 螟	ming4	mɪŋ31		
-覓	mik6	mɪk52		
-冪	mik6	mɪk52		
+覓	mik9	mɪk52		
+冪	mik9	mɪk52		
 暝	ming4	mɪŋ31		
 瞑	ming5	mɪŋ312		
 聆	ling4	lɪŋ31		
@@ -3688,24 +3901,24 @@ chara	jpp	ipa	alt_group	note
 玲	ling4	lɪŋ31		
 拎	ling1	lɪŋ45		
 靈	ling4	lɪŋ31		
-瀝	lik1	lɪk45		瀝乾
-靂	lik1	lɪk45		
-曆	lik6	lɪk52		
-礫	lik1	lɪk45		
-歷	lik6	lɪk52		
-績	zik1	ʦɪk45		
+瀝	lik7	lɪk45		瀝乾
+靂	lik7	lɪk45		
+曆	lik9	lɪk52		
+礫	lik7	lɪk45		
+歷	lik9	lɪk52		
+績	zik7	ʦɪk45		
 涇	ging1	kɪŋ45		
 經	ging1	kɪŋ45		
 逕	gang3	kɐŋ33		
 徑	ging3	kɪŋ33		
-擊	gik1	kɪk45		
+擊	gik7	kɪk45		
 仃	ding1	tɪŋ45		
 釘	ding1	tɪŋ45		
 叮	ding1	tɪŋ45		
 鼎	ding2	tɪŋ323		
 頂	ding2	tɪŋ323		
-的	dik1	tɪk45		
-滴	dik1	tɪk45		
+的	dik7	tɪk45		
+滴	dik7	tɪk45		
 亭	ting4	tʰɪŋ31		
 挺	ting5	tʰɪŋ312		
 蜓	ting4	tʰɪŋ31		
@@ -3715,69 +3928,71 @@ chara	jpp	ipa	alt_group	note
 庭	ting4	tʰɪŋ31		
 艇	ting5	tʰɪŋ312		
 定	ding6	tɪŋ52		
-笛	dek6	tiɛk52		
-滌	dik6	tɪk52		
-迪	dik6	tɪk52		
-敵	dik6	tɪk52		
-荻	dik6	tɪk52		
-狄	dik6	tɪk52		
+笛	dek9	tiɛk52		
+滌	dik9	tɪk52		
+迪	dik9	tɪk52		
+敵	dik9	tɪk52		
+荻	dik9	tɪk52		
+狄	dik9	tɪk52		
 錠	ding6	tɪŋ52		
-糴	dik6	tɪk52		
-寂	zik6	ʦɪk52		又读ʦɪk⁴⁵
+糴	dik9	tɪk52		
+寂	zik9	ʦɪk52		又读
+寂	zik7	ʦɪk45		又读
 屏	ping4	pʰɪŋ31		屏幕
 瓶	ping4	pʰɪŋ31		
 萍	ping4	pʰɪŋ31		
 並	bing6	pɪŋ52		
-壁	bik1	pɪk45		
+壁	bik7	pɪk45		
 正	zing1	ʦɪŋ45		正月
 正	zing3	ʦɪŋ33		正午
 怔	zing1	ʦɪŋ45		
 征	zing1	ʦɪŋ45		
 整	zing2	ʦɪŋ323		
 政	zing3	ʦɪŋ33		
-隻	zik3	ʦɪk3		
+隻	zik8	ʦɪk3		
 纓	jing1	jɪŋ45		
 縈	jing4	jɪŋ31		
 嬰	jing1	jɪŋ45		
-益	jik1	jɪk45		
+益	jik7	jɪk45		
 潁	wing6	wɪŋ52		
 穎	wing6	wɪŋ52		
 塋	jing4	jɪŋ31		
-弈	jik6	jɪk52		
+弈	jik9	jɪk52		
 瀛	jing4	jɪŋ31		
-營	jing4	jɪŋ31		又读wɪŋ³¹
+營	jing4	jɪŋ31		常用音
+營	wing4	wɪŋ31		又讀：老派
 盈	jing4	jɪŋ31		
 贏	jing4	jɪŋ31		
-亦	jik6	jɪk52		
-疫	wik6	wɪk52		
-液	jik6	jɪk52		
-奕	jik6	jɪk52		
-驛	jik6	jɪk52		
-腋	jik6	jɪk52		
-繹	jik6	jɪk52		
-譯	jik6	jɪk52		
-蜴	jik6	jɪk52		
-役	wik6	wɪk52		
+亦	jik9	jɪk52		
+疫	wik9	wɪk52		
+液	jik9	jɪk52		
+奕	jik9	jɪk52		
+驛	jik9	jɪk52		
+腋	jik9	jɪk52		
+繹	jik9	jɪk52		
+譯	jik9	jɪk52		
+蜴	jik9	jɪk52		
+役	wik9	wɪk52		
 性	sling3	ɬɪŋ33		
 姓	sling3	ɬɪŋ33		
-惜	slik1	ɬɪk45		
-昔	slik1	ɬɪk45		
-汐	zik6	ʦɪk52		
-夕	zik6	ʦɪk52		
-蓆	zik6	ʦɪk52		
-席	zik6	ʦɪk52		
+惜	slik7	ɬɪk45		
+昔	slik7	ɬɪk45		
+汐	zik9	ʦɪk52		
+夕	zik9	ʦɪk52		
+蓆	zik9	ʦɪk52		
+席	zik9	ʦɪk52		
 頃	king2	kʰɪŋ323		
 傾	king1	kʰɪŋ45		
 輕	hing1	hɪŋ45		
 聲	sling1	ɬɪŋ45		
 聖	sling3	ɬɪŋ33		
-釋	slik1	ɬɪk45		
-適	sik1	sɪk45		
+釋	slik7	ɬɪk45		
+適	sik7	sɪk45		
 瓊	king4	kʰɪŋ31		
 頸	ging2	kɪŋ323		
 清	cing1	ʦʰɪŋ45		
 聘	ping3	pʰɪŋ33		
-僻	pik1	pʰɪk45		
+僻	pik7	pʰɪk45		
 名	ming4	mɪŋ31		
 嶺	ling5	lɪŋ312		
 領	ling5	lɪŋ312		
@@ -3787,9 +4002,9 @@ chara	jpp	ipa	alt_group	note
 蜻	zing1	ʦɪŋ45		
 晶	zing1	ʦɪŋ45		
 井	zing2	ʦɪŋ323		
-跡	zik1	ʦɪk45		
-蹟	zik1	ʦɪk45		
-脊	zik1	ʦɪk45		
+跡	zik7	ʦɪk45		
+蹟	zik7	ʦɪk45		
+脊	zik7	ʦɪk45		
 勁	ging6	kɪŋ52		
 情	cing4	ʦʰɪŋ31		
 請	cing2	ʦʰɪŋ323		
@@ -3799,55 +4014,58 @@ chara	jpp	ipa	alt_group	note
 靖	zing6	ʦɪŋ52		
 靜	zing6	ʦɪŋ52		
 淨	zing6	ʦɪŋ52		
-瘠	zik1	ʦɪk45		
-籍	zik6	ʦɪk52		
+瘠	zik7	ʦɪk45		
+籍	zik9	ʦɪk52		
 誠	sing4	sɪŋ31		
 成	sing4	sɪŋ31		
 城	sing4	sɪŋ31		
 盛	sing6	sɪŋ52		旺盛
-碩	sek6	siɛk52		又读siɛk³
-石	sik6	sɪk52		
-尺	cik1	ʦʰɪk45		
-赤	cik1	ʦʰɪk45		
-闢	pik1	pʰɪk45		
+碩	sek9	siɛk52		常用音
+碩	sek8	siɛk3		常用音
+碩	sok8	sɔk3		少見
+石	sik9	sɪk52		
+尺	cik7	ʦʰɪk45		
+赤	cik7	ʦʰɪk45		
+闢	pik7	pʰɪk45		
 并	bing6	pɪŋ52		
 餅	bing2	pɪŋ323		
 併	bing3	pɪŋ33		
 摒	bing2	pɪŋ323		
-璧	bik1	pɪk45		
+璧	bik7	pɪk45		
 楨	zing1	ʦɪŋ45		
 貞	zing1	ʦɪŋ45		
 禎	zing1	ʦɪŋ45		
 程	cing4	ʦʰɪŋ31		
 呈	cing4	ʦʰɪŋ31		
 鄭	zing6	ʦɪŋ52		
-擲	zak6	ʦɐk52		
+擲	zak9	ʦɐk52		
 偵	zing1	ʦɪŋ45		
 逞	cing2	ʦʰɪŋ323		
 騁	cing2	ʦʰɪŋ323		
-碧	bik1	pɪk45		
+碧	bik7	pɪk45		
 汪	wong1	wuɔŋ45		
 盎	ong3	ʔuɔŋ33		
-堊	ok3	ʔuɔk3		
+堊	ok8	ʔuɔk3		
 映	jing2	jɪŋ323		
 昂	ngong4	ŋuɔŋ31		
-噩	ok3	ʔuɔk3		
-愕	ngok6	ŋuɔk52		
-顎	ngok6	ŋuɔk52		
-鄂	ngok6	ŋuɔk52		
-諤	ngok6	ŋuɔk52		
-齶	ngok6	ŋuɔk52		
-桑	song1	suɔŋ45		又读ɬuɔŋ⁴⁵
+噩	ok8	ʔuɔk3		
+愕	ngok9	ŋuɔk52		
+顎	ngok9	ŋuɔk52		
+鄂	ngok9	ŋuɔk52		
+諤	ngok9	ŋuɔk52		
+齶	ngok9	ŋuɔk52		
+桑	song1	suɔŋ45		春城以北讀法
+桑	slong1	ɬuɔŋ45		春城以南讀法
 喪	slong1	ɬuɔŋ45		喪事
 喪	slong3	ɬuɔŋ33		喪失
-索	slok3	ɬuɔk3		
+索	slok8	ɬuɔk3		
 炕	kwong3	kʷʰɔŋ33		
 荒	fong1	fuɔŋ45		
 慌	fong1	fuɔŋ45		
-壑	kwok3	kʷʰɔk3		
-霍	kwok3	kʷʰɔk3		
-郝	kwok3	kʷʰɔk3		
-藿	kwok3	kʷʰɔk3		
+壑	kwok8	kʷʰɔk3		
+霍	kwok8	kʷʰɔk3		
+郝	kwok8	kʷʰɔk3		
+藿	kwok8	kʷʰɔk3		
 杭	hong4	huɔŋ31		
 凰	wong4	wuɔŋ31		
 航	hong4	huɔŋ31		
@@ -3863,10 +4081,10 @@ chara	jpp	ipa	alt_group	note
 骯	ong1	ʔuɔŋ45		
 晃	fong2	fuɔŋ323		
 擴	kwong3	kʷʰɔŋ33		
-穫	wok6	wuɔk52		
-鶴	hok6	huɔk52		
+穫	wok9	wuɔk52		
+鶴	hok9	huɔk52		
 蝗	wong4	wuɔŋ31		
-鑊	wok6	wuɔk52		
+鑊	wok9	wuɔk52		
 遑	wong4	wuɔŋ31		
 璜	wong4	wuɔŋ31		
 蟥	wong4	wuɔŋ31		
@@ -3874,31 +4092,33 @@ chara	jpp	ipa	alt_group	note
 康	hong1	huɔŋ45		
 慷	kwong1	kʷʰɔŋ45		
 曠	kwong3	kʷʰɔŋ33		
-廓	kwok3	kʷʰɔk3		
+廓	kwok8	kʷʰɔk3		
 糠	hong1	huɔŋ45		
 盪	dong6	tuɔŋ52		
-託	tok3	tʰuɔk3		
-拓	tok3	tʰuɔk3		
-錯	co3	ʦʰuɔ33		
+託	tok8	tʰuɔk3		
+拓	tok8	tʰuɔk3		開拓
+拓	tok8	tʰuɔk3		拓本
+錯	co3	ʦʰuɔ33		錯誤
+錯	co3	ʦʰuɔ33		交錯
 滄	cong1	ʦʰuɔŋ45		
 蒼	cong1	ʦʰuɔŋ45		
 倉	cong1	ʦʰuɔŋ45		
 磅	pong4	pʰuɔŋ31		磅礴
 磅	bong6	puɔŋ52		重量單位
 滂	pong4	pʰuɔŋ31		
-粕	pak1	pʰɐk45		
-膊	bok3	puɔk3		
+粕	pak7	pʰɐk45		
+膊	bok8	puɔk3		
 鎊	bong6	puɔŋ52		
 囊	nong4	nuɔŋ31		
-諾	nok6	nuɔk52		
+諾	nok9	nuɔk52		
 曩	nong4	nuɔŋ31		
 忙	mong4	muɔŋ31		
 茫	mong4	muɔŋ31		
 蟒	mong5	muɔŋ312		
-莫	mok6	muɔk52		
-寞	mok6	muɔk52		
-漠	mok3	muɔk3		
-幕	mok3	muɔk3		
+莫	mok9	muɔk52		
+寞	mok9	muɔk52		
+漠	mok8	muɔk3		
+幕	mok8	muɔk3		
 瑯	long4	luɔŋ31		
 琅	long4	luɔŋ31		
 榔	long4	luɔŋ31		
@@ -3907,13 +4127,14 @@ chara	jpp	ipa	alt_group	note
 廊	long4	luɔŋ31		
 狼	long4	luɔŋ31		
 朗	long5	luɔŋ312		
-酪	lok3	luɔk3		
-洛	lok3	luɔk3		
-烙	lok3	luɔk3		
-絡	lok3	luɔk3		
-落	lok6	luɔk52		落下
-駱	lok3	luɔk3		
-鉻	gwok3	kʷɔk3		
+酪	lok8	luɔk3		乳酪
+酪	lok8	luɔk3		杏仁酪
+洛	lok8	luɔk3		
+烙	lok8	luɔk3		
+絡	lok8	luɔk3		
+落	lok9	luɔk52		落下
+駱	lok8	luɔk3		
+鉻	gwok8	kʷɔk3		
 贓	zong1	ʦuɔŋ45		
 髒	zong1	ʦuɔŋ45		
 葬	zong3	ʦuɔŋ33		
@@ -3928,11 +4149,11 @@ chara	jpp	ipa	alt_group	note
 綱	gwong1	kʷɔŋ45		
 鋼	gwong3	kʷɔŋ33		
 廣	gwong2	kʷɔŋ323		
-格	gak1	kɐk45		
-閣	gwok3	kʷɔk3		
-胳	gwok3	kʷɔk3		
-各	gwok3	kʷɔk3		
-郭	gwok3	kʷɔk3		
+格	gak7	kɐk45		
+閣	gwok8	kʷɔk3		
+胳	gwok8	kʷɔk3		
+各	gwok8	kʷɔk3		
+郭	gwok8	kʷɔk3		
 罡	gwong1	kʷɔŋ45		
 當	dong1	tuɔŋ45		當然
 當	dong3	tuɔŋ33		適當
@@ -3945,12 +4166,12 @@ chara	jpp	ipa	alt_group	note
 堂	tong4	tʰuɔŋ31		
 蕩	dong6	tuɔŋ52		
 宕	dong6	tuɔŋ52		
-踱	dok6	tuɔk52		
-鐸	dok6	tuɔk52		
+踱	dok9	tuɔk52		
+鐸	dok9	tuɔk52		
 藏	cong4	ʦʰuɔŋ31		收藏
 藏	zong6	ʦuɔŋ52		寶藏
 奘	zong6	ʦuɔŋ52		
-昨	zok6	ʦuɔk52		
+昨	zok9	ʦuɔk52		
 膀	pong4	pʰuɔŋ31		膀胱
 膀	pong2	pʰuɔŋ323		肩膀
 旁	pong4	pʰuɔŋ31		
@@ -3960,13 +4181,14 @@ chara	jpp	ipa	alt_group	note
 傍	bong6	puɔŋ52		依山傍水
 傍	pong4	pʰuɔŋ31		傍晚
 徬	pong4	pʰuɔŋ31		
-薄	bok6	puɔk52		
-泊	bok6	puɔk52		
-箔	bok6	puɔk52		
-礴	bok6	puɔk52		
+薄	bok9	puɔk52		
+泊	bok9	puɔk52		湖泊
+泊	pak7	pʰɐk45		停車
+箔	bok9	puɔk52		
+礴	bok9	puɔk52		
 幫	bong1	puɔŋ45		
-博	bok3	puɔk3		
-謗	bong3	puɔŋ33		
+博	bok8	puɔk3		
+謗	bong6	puɔŋ52		
 妝	zong1	ʦuɔŋ45		
 莊	zong1	ʦuɔŋ45		
 裝	zong1	ʦuɔŋ45		
@@ -3984,11 +4206,12 @@ chara	jpp	ipa	alt_group	note
 漳	zeng1	ʦiɛŋ45		
 彰	zeng1	ʦiɛŋ45		
 掌	zeng2	ʦiɛŋ323		
-酌	zek3	ʦiɛk3		又读ʦʰiɛk³
-灼	cek3	ʦʰiɛk3		
-勺	sek3	siɛk3		
+酌	zek8	ʦiɛk3		
+酌	cek8	ʦʰiɛk3		
+灼	cek8	ʦʰiɛk3		
+勺	sek8	siɛk3		
 瘴	zeng1	ʦiɛŋ45		
-焯	cek3	ʦʰiɛk3		
+焯	cek8	ʦʰiɛk3		
 王	wong4	wuɔŋ31		國王
 往	wong5	wuɔŋ312		
 旺	wong6	wuɔŋ52		
@@ -4012,12 +4235,12 @@ chara	jpp	ipa	alt_group	note
 癢	jeng5	jiɛŋ312		
 養	jeng5	jiɛŋ312		
 漾	jeng6	jiɛŋ52		
-躍	jek6	jiɛk52		
-藥	jek6	jiɛk52		
-鑰	jek6	jiɛk52		
+躍	jek9	jiɛk52		
+藥	jek9	jiɛk52		
+鑰	jek9	jiɛk52		
 仰	njeng5	ȵiɛŋ312		
-瘧	njek6	ȵiɛk52		
-虐	njek6	ȵiɛk52		
+瘧	njek9	ȵiɛk52		
+虐	njek9	ȵiɛk52		
 襄	sleng1	ɬiɛŋ45		
 湘	sleng1	ɬiɛŋ45		
 相	sleng1	ɬiɛŋ45		互相
@@ -4025,7 +4248,7 @@ chara	jpp	ipa	alt_group	note
 廂	sleng1	ɬiɛŋ45		
 箱	sleng1	ɬiɛŋ45		
 想	sleng2	ɬiɛŋ323		
-削	slek3	ɬiɛk3		
+削	slek8	ɬiɛk3		
 翔	ceng4	ʦʰiɛŋ31		
 祥	ceng4	ʦʰiɛŋ31		
 橡	zeng6	ʦiɛŋ52		
@@ -4037,15 +4260,19 @@ chara	jpp	ipa	alt_group	note
 響	heng2	hiɛŋ323		
 饗	heng2	hiɛŋ323		
 況	kwong3	kʷʰɔŋ33		
-謔	jek6	jiɛk52		
-框	hong1	huɔŋ45		又读kʰuɔŋ⁴⁵
-筐	hong1	huɔŋ45		又读kʰuɔŋ⁴⁵
+謔	jek9	jiɛk52		
+框	hong1	huɔŋ45		
+框	kwong1	kʷʰɔŋ45		
+筐	hong1	huɔŋ45		
+筐	kwong1	kʷʰɔŋ45		
 羌	geng1	kiɛŋ45		
-眶	kwong1	kʷʰɔŋ45		又读huɔŋ⁴⁵
-匡	hong1	huɔŋ45		又读kʰuɔŋ⁴⁵
+眶	kwong1	kʷʰɔŋ45		
+眶	hong1	huɔŋ45		
+匡	kwong1	kʷʰɔŋ45		
+匡	kwong1	kʷʰɔŋ45		
 湯	tong1	tʰuɔŋ45		
 向	heng3	hiɛŋ33		
-爍	lik1	lɪk45		
+爍	lik7	lɪk45		
 餉	heng2	hiɛŋ323		
 商	seng1	siɛŋ45		
 傷	seng1	siɛŋ45		
@@ -4053,11 +4280,12 @@ chara	jpp	ipa	alt_group	note
 孀	song1	suɔŋ45		
 霜	song1	suɔŋ45		
 爽	song2	suɔŋ323		
-若	jek6	jiɛk52		假若
+若	njek9	ȵiɛk52		假若
 攘	njeng5	ȵiɛŋ312		攘除
-壤	njeng4	ȵiɛŋ31		
+壤	njeng4	ȵiɛŋ31		中老派
+壤	njeng2	ȵiɛŋ323		新派
 讓	njeng6	ȵiɛŋ52		
-弱	njek6	ȵiɛk52		
+弱	njek9	ȵiɛk52		
 瓤	neng4	niɛŋ31		
 鑲	sleng1	ɬiɛŋ45		
 強	geng4	kiɛŋ31		強壯
@@ -4067,7 +4295,7 @@ chara	jpp	ipa	alt_group	note
 搶	ceng1	ʦʰiɛŋ45		
 鏘	ceng1	ʦʰiɛŋ45		
 槍	ceng1	ʦʰiɛŋ45		
-鵲	zek3	ʦiɛk3		
+鵲	zek8	ʦiɛk3		
 妨	fong4	fuɔŋ31		
 芳	fong1	fuɔŋ45		
 仿	fong2	fuɔŋ323		
@@ -4094,9 +4322,9 @@ chara	jpp	ipa	alt_group	note
 兩	neng5	niɛŋ312		兩個
 兩	leng2	liɛŋ323		十兩
 亮	leng6	liɛŋ52		
-掠	lek6	liɛk52		
+掠	lek9	liɛk52		
 諒	leng6	liɛŋ52		
-略	lek6	liɛk52		
+略	lek9	liɛk52		
 蔣	zeng2	ʦiɛŋ323		
 將	zeng1	ʦiɛŋ45		將來
 將	zeng3	ʦiɛŋ33		將領
@@ -4104,22 +4332,23 @@ chara	jpp	ipa	alt_group	note
 獎	zeng2	ʦiɛŋ323		
 槳	zeng2	ʦiɛŋ323		
 醬	zeng3	ʦiɛŋ33		
-雀	cek3	ʦʰiɛk3		
-爵	zek3	ʦiɛk3		
+雀	cek8	ʦʰiɛk3		
+爵	zek8	ʦiɛk3		
 疆	geng1	kiɛŋ45		
 薑	geng1	kiɛŋ45		
 韁	geng1	kiɛŋ45		
 僵	geng1	kiɛŋ45		
 姜	geng1	kiɛŋ45		
 獷	kwong3	kʷʰɔŋ33		
-腳	gek3	kiɛk3		
-卻	kek3	kʰiɛk3		
+腳	gek8	kiɛk3		
+卻	kek8	kʰiɛk3		
 繮	geng1	kiɛŋ45		
 牆	ceng4	ʦʰiɛŋ31		
 薔	ceng4	ʦʰiɛŋ31		
 匠	zeng6	ʦiɛŋ52		
-嚼	zek3	ʦiɛk3		
-創	cong3	ʦʰuɔŋ33		
+嚼	zek8	ʦiɛk3		
+創	cong3	ʦʰuɔŋ33		創傷
+創	cong3	ʦʰuɔŋ33		創造
 瘡	cong1	ʦʰuɔŋ45		
 愴	cong2	ʦʰuɔŋ323		
 床	cong4	ʦʰuɔŋ31		
@@ -4149,140 +4378,148 @@ chara	jpp	ipa	alt_group	note
 敞	cong2	ʦʰuɔŋ323		
 廠	cong2	ʦʰuɔŋ323		
 唱	ceng3	ʦʰiɛŋ33		
-綽	cek3	ʦʰiɛk3		
+綽	cek8	ʦʰiɛk3		
 娼	ceng1	ʦʰiɛŋ45		
 鯧	ceng1	ʦʰiɛŋ45		
 肪	fong1	fuɔŋ45		
 方	fong1	fuɔŋ45		
 防	fong4	fuɔŋ31		
 房	fong4	fuɔŋ31		
-坊	fong1	fuɔŋ45		
+坊	fong1	fuɔŋ45		堤坊
+坊	fong1	fuɔŋ45		街坊
 放	fong3	fuɔŋ33		
 舫	fong2	fuɔŋ323		
-塞	slak1	ɬɐk45		塞車
+塞	slak7	ɬɐk45		塞車
 僧	zang1	ʦɐŋ45		
-黑	hak1	hɐk45		
+黑	hak7	hɐk45		
 恆	hang4	hɐŋ31		
-弘	wang4	wɐŋ31		又读fɐŋ³¹
-惑	wak6	wɐk52		
-或	wak6	wɐk52		
+弘	wang4	wɐŋ31		常用音
+弘	fang4	fɐŋ31		南部鎮區使用
+惑	wak9	wɐk52		
+或	wak9	wɐk52		
 肯	hang2	hɐŋ323		
-剋	hak1	hɐk45		
-刻	hak1	hɐk45		又读kʰɐk⁴⁵
-克	hak1	hɐk45		
-墨	mak6	mɐk52		
-默	mak6	mɐk52		
+剋	hak7	hɐk45		
+刻	hak7	hɐk45		文讀
+刻	kak7	kʰɐk45		白讀：刻度，時刻
+克	hak7	hɐk45		
+墨	mak9	mɐk52		
+默	mak9	mɐk52		
 楞	ling4	lɪŋ31		楞角
 稜	ling4	lɪŋ31		
-肋	lak6	lɐk52		
-勒	lak6	lɐk52		
+肋	lak9	lɐk52		
+勒	lak9	lɐk52		
 棱	ling4	lɪŋ31		
 增	zang1	ʦɐŋ45		
 憎	zang1	ʦɐŋ45		
 曾	zang1	ʦɐŋ45		曾孫
 曾	cang4	ʦʰɐŋ31		曾經
-則	zak1	ʦɐk45		
+則	zak7	ʦɐk45		
 亙	gang2	kɐŋ323		
-國	gak3	kɐk3		
+國	gak8	kɐk3		
 燈	dang1	tɐŋ45		
 登	dang1	tɐŋ45		
 凳	dang3	tɐŋ33		
-德	dak1	tɐk45		
-得	dak1	tɐk45		
+德	dak7	tɐk45		
+得	dak7	tɐk45		
 鐙	dang1	tɐŋ45		
 騰	tang4	tʰɐŋ31		
 藤	tang4	tʰɐŋ31		
 蹬	dang6	tɐŋ52		
 鄧	dang6	tɐŋ52		
-特	dak6	tɐk52		
+特	dak9	tɐk52		
 謄	tang4	tʰɐŋ31		
 滕	tang4	tʰɐŋ31		
 層	cang4	ʦʰɐŋ31		
 贈	zang6	ʦɐŋ52		
-賊	cak6	ʦʰɐk52		
+賊	cak9	ʦʰɐk52		
 朋	pang4	pʰɐŋ31		
 鵬	pang4	pʰɐŋ31		
-蔔	bak6	pɐk52		
+蔔	bak9	pɐk52		
 崩	bang1	pɐŋ45		
-北	bak1	pɐk45		
-側	zak1	ʦɐk45		
-仄	zak1	ʦɐk45		
+北	bak7	pɐk45		
+側	zak7	ʦɐk45		
+仄	zak7	ʦɐk45		
 徵	zing1	ʦɪŋ45		徵求
 癥	zing3	ʦɪŋ33		
 蒸	zing1	ʦɪŋ45		
-拯	zing2	ʦɪŋ323		又读ʦʰɪŋ³²³
+拯	zing2	ʦɪŋ323		
+拯	cing2	ʦʰɪŋ323		罕見
 證	zing3	ʦɪŋ33		
-職	zik1	ʦɪk45		
-域	wik6	wɪk52		又读wɐk⁵²
-臆	jat1	jɐt45		
+職	zik7	ʦɪk45		
+域	wik9	wɪk52		春城以北常用
+域	wak9	wɐk52		春城以南常用
+臆	jat7	jɐt45		
 膺	jing1	jɪŋ45		
 應	jing1	jɪŋ45		應該
-應	jing3	jɪŋ33		回應,白读ʔɪŋ³³
+應	jing3	jɪŋ33		文讀：回應
+應	ing3	ʔɪŋ33		白讀：應人
 鷹	jing1	jɪŋ45		
-億	jik1	jɪk45		
-憶	jik1	jɪk45		
-抑	jik1	jɪk45		
+億	jik7	jɪk45		
+憶	jik7	jɪk45		
+抑	jik7	jɪk45		
 蠅	jing4	jɪŋ31		
 孕	njan6	ȵɐn52		
-翌	jik6	jɪk52		
-翼	jik6	jɪk52		
-凝	ning4	nɪŋ31		又读ȵɪŋ³¹
-熄	slik1	ɬɪk45		
-息	slik1	ɬɪk45		
+翌	jik9	jɪk52		
+翼	jik9	jɪk52		
+凝	ning4	nɪŋ31		
+凝	njing4	ȵɪŋ31		
+熄	slik7	ɬɪk45		
+息	slik7	ɬɪk45		
 興	hing1	hɪŋ45		興旺
 興	hing3	hɪŋ33		助興
-識	sik1	sɪk45		認識
+識	sik7	sɪk45		認識
 升	sing1	sɪŋ45		
 昇	sing1	sɪŋ45		
 勝	sing1	sɪŋ45		勝任
 勝	sing3	sɪŋ33		勝利
-軾	sik1	sɪk45		
-飾	sik1	sɪk45		
-式	sik1	sɪk45		
-拭	sik1	sɪk45		
-嗇	slik1	ɬɪk45		
-色	sik1	sɪk45		
+軾	sik7	sɪk45		
+飾	sik7	sɪk45		
+式	sik7	sɪk45		
+拭	sik7	sɪk45		
+嗇	slik7	ɬɪk45		
+色	sik7	sɪk45		
 仍	njing4	ȵɪŋ31		
 扔	njing4	ȵɪŋ31		
-極	gik6	kɪk52		
-匿	nik1	nɪk45		
+極	gik9	kɪk52		
+匿	nik7	nɪk45		
 凌	ling4	lɪŋ31		
 陵	ling4	lɪŋ31		
 菱	ling4	lɪŋ31		
-力	lik6	lɪk52		
+力	lik9	lɪk52		
 綾	ling4	lɪŋ31		
 鯪	ling4	lɪŋ31		
-即	zik1	ʦɪk45		
-鯽	zak1	ʦɐk45		
-稷	zik1	ʦɪk45		
+即	zik7	ʦɪk45		
+鯽	zak7	ʦɐk45		
+稷	zik7	ʦɪk45		
 兢	ging1	kɪŋ45		
-棘	gik1	kɪk45		
+棘	gik7	kɪk45		
 矜	ging1	kɪŋ45		
 繩	sing4	sɪŋ31		
 乘	sing4	sɪŋ31		乘車
 剩	sing6	sɪŋ52		
-蝕	sik6	sɪk52		
-惻	cak1	ʦʰɐk45		
-測	cak1	ʦʰɐk45		
+蝕	sik9	sɪk52		
+惻	cak7	ʦʰɐk45		
+測	cak7	ʦʰɐk45		
 懲	cing4	ʦʰɪŋ31		
-直	zik6	ʦɪk52		
+直	zik9	ʦɪk52		
 丞	sing4	sɪŋ31		
 承	sing4	sɪŋ31		
-殖	zik6	ʦɪk52		
+殖	zik9	ʦɪk52		
 稱	cing1	ʦʰɪŋ45		稱呼
 稱	cing3	ʦʰɪŋ33		稱職
 秤	cing3	ʦʰɪŋ33		地秤
 秤	ping4	pʰɪŋ31		天秤
 憑	pang4	pʰɐŋ31		
 冰	bing1	pɪŋ45		
-逼	bik1	pɪk45		
+逼	bik7	pɪk45		
 圇	lan4	lɐn31		
-圾	slap1	ɬɐp45		
+圾	slap7	ɬɐp45		
 歹	daai2	tai323		
 圳	zan3	ʦɐn33		
 劍	gim3	kim33		
 享	heng2	hiɛŋ323		
-踩	caai2	ʦʰai323		白读ȵai³²³
+踩	caai2	ʦʰai323		文讀
+踩	njaai2	ȵai323		白讀
 踮	dim3	tim33		
 螂	long4	luɔŋ31		
 踴	jung2	jʊŋ323		
@@ -4290,7 +4527,8 @@ chara	jpp	ipa	alt_group	note
 糕	gou1	kou45		
 柿	si6	si52		
 糯	no6	nuɔ52		
-焙	bui6	pui52		又读pʰui³¹
+焙	bui6	pui52		
+焙	pui4	pʰui31		
 妳	nei5	nei312		
 妮	nei4	nei31		
 歪	waai1	wai45		
@@ -4299,17 +4537,19 @@ chara	jpp	ipa	alt_group	note
 汽	hei3	hei33		
 粑	baa1	pa45		
 桕	kau5	kʰɐu312		
-棕	zung1	ʦʊŋ45		
-撇	pit3	pʰit3		
-撒	slaat3	ɬat3		
+棕	zung3	ʦʊŋ33		
+撇	pit8	pʰit3		
+撒	slaat8	ɬat3		
 撐	cang3	ʦʰɐŋ33		
-砸	zaap6	ʦap52		
+囫	mat9	mɐt52		
+砸	zaap9	ʦap52		
 砲	paau3	pʰau33		
 饈	slau1	ɬɐu45		
 掙	zang1	ʦɐŋ45		掙脫
 掙	zang6	ʦɐŋ52		掙錢
 砍	ham2	hɐm323		
-聯	lun4	lun31		又读lin³¹
+聯	lun4	lun31		老派，蘇聯
+聯	lin4	lin31		新派常用
 棋	kei4	kʰei31		
 蹦	bang1	pɐŋ45		
 週	zau1	ʦɐu45		
@@ -4317,7 +4557,7 @@ chara	jpp	ipa	alt_group	note
 奶	naai5	nai312		
 剷	caan2	ʦʰan323		
 闆	baan2	pan323		
-剎	saat3	sat3		
+剎	saat8	sat3		
 磁	cei4	ʦʰei31		
 嘩	waa1	wa45		
 磚	zin1	ʦin45		
@@ -4342,28 +4582,28 @@ chara	jpp	ipa	alt_group	note
 淘	tou4	tʰou31		
 釉	jau6	jɐu52		
 擤	slang3	ɬɐŋ33		
-擦	caat3	ʦʰat3		
+擦	caat8	ʦʰat3		
 嚕	lou1	lou45		
 嚐	seng4	siɛŋ31		
-擱	gwok3	kʷɔk3		
+擱	gwok8	kʷɔk3		
 嚎	hou4	hou31		
 擂	lui4	lui31		
 桿	gwon1	kʷɔn45		
 胸	hung1	hʊŋ45		
 刨	paau4	pʰau31		
 胚	pui1	pʰui45		
-挖	waat3	wat3		
+挖	waat8	wat3		
 碗	wun2	wun323		
-碟	diap6	tiɐp52		
+碟	diap9	tiɐp52		
 碘	din2	tin323		
 碳	taan3	tʰan33		
 碰	pung3	pʰʊŋ33		
 熔	jung4	jʊŋ31		
-颳	gaat3	kat3		
+颳	gaat8	kat3		
 琉	lau4	lɐu31		
 嗖	sau1	sɐu45		
 榕	jung4	jʊŋ31		
-缽	but3	put3		
+缽	but8	put3		
 您	nei5	nei312		
 搧	sin3	sin33		
 搬	bun1	pun45		
@@ -4383,7 +4623,8 @@ chara	jpp	ipa	alt_group	note
 壟	lung5	lʊŋ312		
 肇	siu6	siu52		
 摹	mou4	mou31		
-摔	slat1	ɬɐt45		
+嘟	duk7	tʊk45		
+摔	slat7	ɬɐt45		
 腺	slin3	ɬin33		
 槓	gwong3	kʷɔŋ33		
 輛	leng5	liɛŋ312		
@@ -4392,48 +4633,54 @@ chara	jpp	ipa	alt_group	note
 惦	dim3	tim33		
 霉	mui4	mui31		
 瀟	sliu1	ɬiu45		
+瀕	ban1	pɐn45		
 籐	tang4	tʰɐŋ31		
 鋁	lui5	lui312		
-錶	biu1	piu45		
+錶	biu1	piu45		手錶，電錶
 崑	gan1	kɐn45		
 崙	lan4	lɐn31		
 群	kan4	kʰɐn31		
 怎	zam2	ʦɐm323		
-嗯	ng4	ŋ31		又读m³¹
+嗯	ng4	ŋ31		
+嗯	m4	m31		
 嗡	jung1	jʊŋ45		
 嗦	slo1	ɬuɔ45		
-嗶	bat1	pɐt45		
+嗶	bat7	pɐt45		
 嗎	maa1	ma45		助詞
 嗆	ceng1	ʦʰiɛŋ45		食急氣逆
 嗆	ceng3	ʦʰiɛŋ33		嗆鼻
 嗅	cau3	ʦʰɐu33		
-齣	cat1	ʦʰɐt45		
+齣	cat7	ʦʰɐt45		
 嗓	slong2	ɬuɔŋ323		
-獗	kit3	kʰit3		
-鱷	ngok6	ŋuɔk52		
-溯	sok3	suɔk3		
+獗	kit8	kʰit3		
+鱷	ngok9	ŋuɔk52		
+溯	sok8	suɔk3		
 烤	haau1	hau45		
 烯	hei1	hei45		
 烷	jin2	jin323		
 烹	pang1	pʰɐŋ45		
-塌	taap3	tʰap3		
+塌	taap8	tʰap3		
 膛	tong4	tʰuɔŋ31		
-篛	jek6	jiɛk52		
-辣	laat6	lat52		
+篛	jek9	jiɛk52		
+辣	laat9	lat52		
 匆	cung1	ʦʰʊŋ45		
 睬	cuoi2	ʦʰuɔi323		
 銲	hon6	huɔn52		
 睏	kan3	kʰɐn33		
 謊	fong1	fuɔŋ45		
 裡	lei5	lei312		
-儘	zan6	ʦɐn52		
+儘	zan6	ʦɐn52		儘管
+儘	zan6	ʦɐn52		儘量
 岔	caa3	ʦʰa33		
 滾	gaan2	kan323		
 岩	ngaam4	ŋam31		
 喲	jo1	juɔ45		
 喳	zaa1	ʦa45		
-喂	wai3	wɐi33		又读wɐi⁵²;wei⁵²
-喇	laa1	la45		
+喂	wei6	wei52		
+喂	wai6	wɐi52		
+喂	wai3	wɐi33		
+喇	laa1	la45		喇嘛
+喇	laa1	la45		喇叭
 臟	zong6	ʦuɔŋ52		
 罈	taam4	tʰam31		
 迤	ji5	ji312		斜行延伸
@@ -4444,13 +4691,14 @@ chara	jpp	ipa	alt_group	note
 啦	laa1	la45		
 啊	aa1	ʔa45		
 啃	hang2	hɐŋ323		
-啟	kaai2	kʰai323		又读kɐi³²³
-矽	zik6	ʦɪk52		
+啟	kaai2	kʰai323		老派，人名
+啟	kai2	kʰɐi323		
+矽	zik9	ʦɪk52		
 鈾	jau4	jɐu31		
 孢	baau1	pau45		
 蹧	zou1	ʦou45		
 屜	tai3	tʰɐi33		
-忑	tik1	tʰɪk45		
+忑	tik7	tʰɪk45		
 忐	taam2	tʰam323		
 唷	jo1	juɔ45		
 唔	m4	m31		
@@ -4473,7 +4721,7 @@ chara	jpp	ipa	alt_group	note
 勾	ngau1	ŋɐu45		勾劃
 哞	mau4	mɐu31		
 瞄	miu4	miu31		
-瞌	hap1	hɐp45		
+瞌	hap7	hɐp45		
 瞧	ciu4	ʦʰiu31		
 靛	din6	tin52		
 嬤	maa1	ma45		
@@ -4481,11 +4729,12 @@ chara	jpp	ipa	alt_group	note
 稿	gou2	kou323		
 另	ling6	lɪŋ52		
 叭	baa1	pa45		
-茉	mut6	mut52		
+茉	mut9	mut52		
 叼	diu1	tiu45		
 覷	cui3	ʦʰui33		
 茼	tung4	tʰʊŋ31		
-螞	maa5	ma312		
+螞	maa5	ma312		螞蟻
+螞	maa5	ma312		螞蚱
 艙	cong1	ʦʰuɔŋ45		
 你	nei5	nei312		
 佣	jung6	jʊŋ52		
@@ -4503,8 +4752,8 @@ chara	jpp	ipa	alt_group	note
 嫦	seng4	siɛŋ31		
 嫻	haan4	han31		
 倆	neng5	niɛŋ312		
-橛	git3	kit3		木橛子
-橛	kit6	kʰit52		兩橛
+橛	git8	kit3		木橛子
+橛	kit9	kʰit52		兩橛
 倘	tong2	tʰuɔŋ323		
 們	mun4	mun31		
 濾	lui6	lui52		
@@ -4524,7 +4773,7 @@ chara	jpp	ipa	alt_group	note
 腮	sluoi1	ɬuɔi45		
 簽	cim1	ʦʰim45		
 嚷	njeng4	ȵiɛŋ31		
-媳	slik1	ɬɪk45		
+媳	slik7	ɬɪk45		
 賠	pui4	pʰui31		
 窗	cong1	ʦʰuɔŋ45		
 賬	zeng3	ʦiɛŋ33		
@@ -4533,24 +4782,25 @@ chara	jpp	ipa	alt_group	note
 窩	wo1	wuɔ45		
 俐	lei6	lei52		
 玫	mui4	mui31		
-鍘	zaap6	ʦap52		
+鍘	zaap9	ʦap52		
 綁	bong2	puɔŋ323		
 綑	kan2	kʰɐn323		
 埕	cing4	ʦʰɪŋ31		
-埔	bou6	pou52		又读pʰou³³
-殼	hok3	huɔk3		
+埔	bou6	pou52		
+埔	pou3	pʰou33		
+殼	hok8	huɔk3		
 埡	aa3	ʔa33		
-埠	fau6	fɐu52		商埠，外埠
-埠	bou6	pou52		船埠，埠頭
+埠	fau6	fɐu52		文讀：商埠，外埠
+埠	bou6	pou52		白讀：船埠，埠頭
 抬	tuoi4	tʰuɔi31		
 礁	ziu1	ʦiu45		
-啪	pak1	pʰɐk45		
-呃	ak1	ʔɐk45		
+啪	pak7	pʰɐk45		
+呃	ak7	ʔɐk45		
 呆	nguoi4	ŋuɔi31		
 錨	maau4	mau31		
 婷	ting4	tʰɪŋ31		
 婿	slai3	ɬɐi33		
-袱	fuk6	fʊk52		
+袱	fuk9	fʊk52		
 漩	slin4	ɬin31		
 卡	kaa3	kʰa33		
 鷥	si1	si45		
@@ -4563,34 +4813,35 @@ chara	jpp	ipa	alt_group	note
 晌	heng2	hiɛŋ323		
 晒	saai3	sai33		
 壩	baa3	pa33		
-晰	slik1	ɬɪk45		
+晰	slik7	ɬɪk45		
 晾	long6	luɔŋ52		
 拿	naa4	na31		
 拷	haau1	hau45		
 秘	bei3	pei33		
-拆	cak1	ʦʰɐk45		
+拆	cak7	ʦʰɐk45		
 爺	je4	jɛ31		
 葡	pou4	pʰou31		
 嬸	sam2	sɐm323		
 蟑	zeng1	ʦiɛŋ45		
 錳	mang5	mɐŋ312		
-垃	lap6	lɐp52		
+垃	lap9	lɐp52		
 毽	gin6	kin52		
 垮	kaa1	kʰa45		
 菠	bo1	puɔ45		
 菫	gan2	kɐn323		
 哎	aai1	ʔai45		
 菇	gu1	ku45		
-潑	put3	pʰut3		
-戳	cek3	ʦʰiɛk3		
+潑	put8	pʰut3		
+戳	cek8	ʦʰiɛk3		
 鵪	am1	ʔɐm45		
 裙	kan4	kʰɐn31		
 皂	zou6	ʦou52		
 皓	hou6	hou52		
 炸	zaa3	ʦa33		
 甦	slou1	ɬou45		
-甩	lat1	lɐt45		
-褪	tui3	tʰui33		褪色
+甩	lat7	lɐt45		
+褪	tui3	tʰui33		文讀：褪色
+褪	tan3	tʰɐn33		白讀：褪衫
 褪	tan3	tʰɐn33		褪落來
 耗	hou3	hou33		
 狠	han2	hɐn323		
@@ -4606,13 +4857,13 @@ chara	jpp	ipa	alt_group	note
 痘	dau6	tɐu52		
 硼	pang4	pʰɐŋ31		
 找	zaau2	ʦau323		
-扼	ak1	ʔɐk45		
+扼	ak7	ʔɐk45		
 扯	ce2	ʦʰɛ323		
-托	tok3	tʰuɔk3		
+托	tok8	tʰuɔk3		
 硓	lou5	lou312		
 蚜	ngaa4	ŋa31		
 氧	jeng5	jiɛŋ312		
-氯	luk6	lʊk52		
+氯	luk9	lʊk52		
 氫	hing1	hɪŋ45		
 煉	lin6	lin52		
 煲	bou1	pou45		
@@ -4622,12 +4873,13 @@ chara	jpp	ipa	alt_group	note
 恣	zei1	ʦei45		恣睢
 呱	gaa1	ka45		頂呱呱
 扒	paa4	pʰa31		扒飯
-咳	kat1	kʰɐt45		咳嗽
+咳	kat7	kʰɐt45		咳嗽
 暈	wan4	wɐn31		頭暈
 令	ling6	lɪŋ52		命令
 靦	min2	min323		靦腆
 潦	liu4	liu31		潦倒
 伽	gaa1	ka45		瑜伽
+檔	dong2	tuɔŋ323		
 檔	dong2	tuɔŋ323		
 擋	dong2	tuɔŋ323		阻擋
 打	daa2	ta323		
@@ -4637,16 +4889,19 @@ chara	jpp	ipa	alt_group	note
 仇	sau4	sɐu31		仇人
 檻	kaam5	kʰam312		門檻
 奄	jim2	jim323		奄奄一息
-饃	mok3	muɔk3		
+饃	mok8	muɔk3		
 鈀	paa4	pʰa31		
 伢	ngaa4	ŋa31		
 佘	se4	sɛ31		
 裴	fei2	fei323		
 徛	ji2	ji323		
 祁	kei4	kʰei31		
-澇	lou6	lou52		
+澇	lou6	lou52		白讀：浸大~
 鷂	jiu6	jiu52		
-撳	gam6	kɐm52		又读kiɐm⁵²
+腌	jip8	jip3		白讀
+撳	gam6	kɐm52		
+撳	giam6	kiɐm52		
+犍	gin6	kin52		
 犍	gin6	kin52		
 抿	man5	mɐn312		
 燐	lan4	lɐn31		
@@ -4655,10 +4910,10 @@ chara	jpp	ipa	alt_group	note
 虻	mong4	muɔŋ31		
 蠓	mung4	mʊŋ31		
 衆	zung3	ʦʊŋ33		
-氨	won1	wɔn45		
+氨	on1	uɔn45		
 泵	bam1	pɐm45		
-鉑	pak1	pʰɐk45		
-搐	cuk1	ʦʰʊk45		
+鉑	pak7	pʰɐk45		
+搐	cuk7	ʦʰʊk45		
 傣	daai2	tai323		
 氮	daam6	tam52		
 錕	kan1	kʰɐn45		
