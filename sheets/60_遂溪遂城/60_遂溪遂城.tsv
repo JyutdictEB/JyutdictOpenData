@@ -286,7 +286,8 @@ chara	jpp	ipa	alt_group	note
 辱	njuk9	ȵʊk2	1	
 辱	juk9	jʊk2	1	
 曲	kuk7	kʰʊk5		
-獄	juk9	jʊk2		
+獄	njuk9	ȵʊk2	1	
+獄	juk9	jʊk2	1	
 玉	njuk9	ȵʊk2	1	
 玉	juk9	jʊk2	1	
 旭	juk7	jʊk5		
@@ -928,7 +929,8 @@ chara	jpp	ipa	alt_group	note
 莒	gei2	kei25		
 舉	gei2	kei25		
 櫸	gei2	kei25		
-去	hoi3	hɔi33		
+去	hoi3	hɔi33	1	
+去	hooi3	hoi33	1	
 禦	ji4	ji22		
 語	ji5	ji13		語文
 語	ji4	ji22		公語之故，且告之悔
@@ -1323,8 +1325,8 @@ chara	jpp	ipa	alt_group	note
 買	maai5	mai13		
 拐	gwaai2	kʷai25		
 債	zaai3	ʦai33		
-掛	gwaa3	kʷa33	1	
-掛	kwaa3	kʷʰa33	1	
+掛	gwaa3	kʷa33		文讀
+掛	kwaa3	kʷʰa33		白讀，口語常用
 懈	haai4	hai22		
 卦	gwaa3	kʷa33		
 邂	haai5	hai13		
@@ -1578,8 +1580,8 @@ chara	jpp	ipa	alt_group	note
 塞	sak7	sɐk5	1	塞車
 塞	coi3	ʦʰɔi33		塞外
 塞	tak7	tʰɐk5		訓讀：阻礙、阻塞；「塞埞」
-賽	sloi3	ɬɔi33	1	
-賽	soi3	sɔi33	1	
+賽	sloi3	ɬɔi33		推導音
+賽	soi3	sɔi33		習讀音
 概	koi3	kʰɔi33		
 慨	koi3	kʰɔi33		
 礙	ngoi4	ŋɔi22		
@@ -2779,8 +2781,8 @@ chara	jpp	ipa	alt_group	note
 濯	zok9	ʦɔk2		
 縐	zau3	ʦɐu33		
 稍	saau2	sau25		
-覺	gaau3	kau33	1	睡覺
-覺	giaau3	kɪ̯au33	1	睡覺
+覺	gaau3	kau33		文讀。睡覺
+覺	giau3	kɪ̯ɐu33		白讀，睡覺
 覺	kok8	kʰɔk3		直覺
 較	gaau3	kau33		
 酵	haau1	hau55		
@@ -3157,8 +3159,7 @@ chara	jpp	ipa	alt_group	note
 捨	se2	sɛ25		
 舍	se3	sɛ33		宿舍
 舍	se2	sɛ25		舍生取義
-惹	nje5	ȵɛ13	1	
-惹	je5	jɛ13	1	
+惹	je5	jɛ13		
 寡	gwaa2	kʷa25		
 假	gaa2	ka25		假如
 假	gaa3	ka33	2	假期
@@ -3334,7 +3335,8 @@ chara	jpp	ipa	alt_group	note
 壑	hok8	hɔk3		
 霍	kok8	kʰɔk3		
 郝	kok8	kʰɔk3		
-穫	vok9	ʋɔk2		
+穫	vaak9	ʋak2	1	
+穫	vok9	ʋɔk2	1	
 涸	kok8	kʰɔk3		
 鶴	hok9	hɔk2		
 堊	ok8	ʔɔk3		
@@ -3418,7 +3420,8 @@ chara	jpp	ipa	alt_group	note
 商	siong1	sɪ̯o̞ŋ55		
 傷	siong1	sɪ̯o̞ŋ55		
 湯	tong1	tʰɔŋ55		
-攘	njong5	ȵɪ̯o̞ŋ13		
+攘	jong5	jɪ̯o̞ŋ13	1	
+攘	njong5	ȵɪ̯o̞ŋ13	1	
 鑲	sliong1	ɬɪ̯o̞ŋ55	1	
 鑲	siong1	sɪ̯o̞ŋ55	1	
 疆	giong1	kɪ̯o̞ŋ55		
@@ -3482,8 +3485,10 @@ chara	jpp	ipa	alt_group	note
 上	siong5	sɪ̯o̞ŋ13		上課
 上	siong4	sɪ̯o̞ŋ22		上面
 賞	siong2	sɪ̯o̞ŋ25		
-壤	njong4	ȵɪ̯o̞ŋ22	1	土壤
-壤	jong4	jɪ̯o̞ŋ22	1	土壤
+壤	njong4	ȵɪ̯o̞ŋ22	1	推導音
+壤	njong5	ȵɪ̯o̞ŋ13	1	推導音
+壤	jong4	jɪ̯o̞ŋ22	2	習讀音
+壤	jong5	jɪ̯o̞ŋ13	2	習讀音
 逛	gwaang4	kʷaŋ22		
 繈	kiong4	kʰɪ̯o̞ŋ22		
 繈	kiong5	kʰɪ̯o̞ŋ13		
@@ -3542,13 +3547,17 @@ chara	jpp	ipa	alt_group	note
 溺	nik9	nɪk2		
 溺	niu4	niu22		
 箬	jok9	jɪ̯o̞k2		
-弱	niok9	nɪ̯o̞k2		
+弱	ngiok9	ŋɪ̯o̞k2		
 腳	giok8	kɪ̯o̞k3		
 卻	kiok8	kʰɪ̯o̞k3		
 瘧	niok9	nɪ̯o̞k2		
+瘧	ngiok9	ŋɪ̯o̞k2		推導音
 虐	niok9	nɪ̯o̞k2		
+虐	ngiok9	ŋɪ̯o̞k2		習讀音
 謔	niok9	nɪ̯o̞k2		
-躍	jok9	jɪ̯o̞k2		
+謔	ngiok9	ŋɪ̯o̞k2		推導音
+躍	jok9	jɪ̯o̞k2	1	
+躍	jok8	jɪ̯o̞k3	1	
 藥	jok9	jɪ̯o̞k2		
 鑰	jok9	jɪ̯o̞k2		
 獰	ning4	nɪŋ22		
@@ -5173,7 +5182,7 @@ chara	jpp	ipa	alt_group	note
 薅	hou1	hou55		
 壕	hou4	hou22		
 爊	ngou4	ŋou22		
-麅	paau4	pʰau22		
+麅	paau4	pʰau22		推導音
 鉋	paau4	pʰau22		「刨」的古字
 鐃	naau4	nau22		
 笊	zaau3	ʦau33		
@@ -5636,8 +5645,8 @@ chara	jpp	ipa	alt_group	note
 諢	vang4	ʋɐŋ22		
 嵇	kai1	kʰɐi55		
 覬	gei3	kei33		
-偈	gai2	kɐi25		訓讀？傾偈：聊天
-偈	giik9	kik2		
+偈	gai2	kɐi25		或爲借字；〔傾偈〕聊天
+偈	giik9	kik2		偈 ，疾也
 笳	gaa1	ka55		
 瘕	haa1	ha55		
 絳	gong3	kɔŋ33		
@@ -5867,179 +5876,177 @@ chara	jpp	ipa	alt_group	note
 㒼	maang4	maŋ22		亞㒼：勉強；差強人意
 𨂵	cap9	ʦʰɐp2		踩
 𫄺	cing4	ʦʰɪŋ22		
-餸	slung3	ɬʊŋ33	1	
-餸	sung3	sʊŋ33	1	
+餸	slung3	ɬʊŋ33	1	推導音
+餸	sung3	sʊŋ33	1	推導音
 䣺	giing1	kiŋ55		
 鯁	kang2	kʰɐŋ25		噎
 鯁	gang2	kɐŋ25		
 厾	duk7	tʊk5		捅、戳
 䊦	ek8	ʔi̯ɛk3		
 揢	kaa1	kʰa55		掐，扼
-揢	kik7	kʰɪk5		揢門：鎖門
+揢	kik7	kʰɪk5		替字，〔～門〕：鎖門
 娺	zok9	ʦɔk2		文讀，推導音
-娺	zwak9	ʦʷɐk2		白讀；〔肥～〕：肥胖貌
+娺	zwak9	ʦʷɐk2		白讀，〔肥～〕：肥胖貌
 迾	laak9	lak2		文讀
 迾	lwak9	lʷɐk2		白讀，用作量詞「排、列、行」，或借自遂城黎話
 擡	toi4	tʰɔi22		
-縻	mai4	mɐi22		
-餈	ci4	ʦʰi22		
+縻	mei4	mei22		推導音
+餈	ci4	ʦʰi22		推導音
 滓	zi2	ʦi25		
-皁	zou4	ʦou22		
-鏊	ngou4	ŋou22		
+皁	zou4	ʦou22		推導音
+鏊	ngou4	ŋou22		推導音
 么	jiu1	jiu55		
-蓴	sang4	sɐŋ22		蓴菜
-蓴	tiing4	tʰiŋ22		蒲穗謂之蓴
-穰	njong4	ȵɪ̯o̞ŋ22	1	
-穰	jong4	jɪ̯o̞ŋ22	1	
-榷	kok8	kʰɔk3		
-鋥	caang3	ʦʰaŋ33		
-掰	baai1	pai55		
-嗄	saa1	sa55		嗓音嘶啞
+蓴	sang4	sɐŋ22		推導音，蓴菜
+蓴	tiing4	tʰiŋ22		推導音，蒲穗謂之蓴
+穰	njong4	ȵɪ̯o̞ŋ22		推導音
+穰	nong4	nɔŋ22		瓜、果内部可食的部分。通「瓤」
+榷	kok8	kʰɔk3		推導音
+鋥	caang3	ʦʰaŋ33		推導音
+掰	baai1	pai55		推導音
+嗄	saa1	sa55		推導音,嗓音嘶啞
 嗄	aa2	ʔa25		表疑問或反詰的語氣
 桉	ong1	ʔɔŋ55		
 銨	ong1	ʔɔŋ55		
-犴	ngong4	ŋɔŋ22		动物名；監獄；狴犴
-犴	hong4	hɔŋ22		駝鹿
+犴	ngong4	ŋɔŋ22		推導音,动物名；監獄；狴犴
+犴	hong4	hɔŋ22		推導音,駝鹿
 嗷	ngou4	ŋou22		
 鰲	ngou4	ŋou22		
-鏖	ou1	ʔou55	1	鏖兵, 鏖戰
-鏖	ngou4	ŋou22	1	鏖兵, 鏖戰
-媼	ou2	ʔou25		
-驁	ngou4	ŋou22		
-捭	baai2	pai25		
-瘢	baang1	paŋ55		
+鏖	ou1	ʔou55	1	推導音，鏖兵, 鏖戰
+鏖	ngou4	ŋou22	1	推導音，鏖兵, 鏖戰
+媼	ou2	ʔou25		推導音
+驁	ngou4	ŋou22		推導音
+捭	baai2	pai25		推導音
+瘢	baang1	paŋ55		推導音
 梆	bong1	pɔŋ55		
 孛	buuk9	puk2		孛然大怒；孛兒只斤
-孛	bui4	pui22		星名。即彗星
-賁	bei3	pei33		賁臨
-賁	bang1	pɐŋ55		賁門, 虎賁
-賁	fang4	fɐŋ22		賁，大也。故謂為賁鼓
+孛	bui4	pui22		推導音；星名。即彗星
+賁	bei3	pei33		推導音；賁臨
+賁	bang1	pɐŋ55		推導音；賁門, 虎賁
+賁	fang4	fɐŋ22		推導音；賁，大也。故謂為賁鼓
 苯	buung2	puŋ25		
 嘣	bang1	pɐŋ55		
-荸	buuk9	puk2		
-毖	bei3	pei33		
-篳	bak7	pɐk5		
-襞	bik7	pɪk5		
+荸	buuk9	puk2		推導音
+毖	bei3	pei33		推導音
+篳	bak7	pɐk5		推導音
+襞	bik7	pɪk5		推導音
 鯿	biing2	piŋ25		文讀
 鯿	beng2	pi̯ɛŋ25		白讀
-卞	biing4	piŋ22		
-弁	biing4	piŋ22		弁言, 武弁, 馬弁
-弁	puung4	pʰuŋ22		弁桓；表示「樂、歡樂」
-驃	piu3	pʰiu33		
+卞	biing4	piŋ22		推導音
+弁	biing4	piŋ22		推導音；弁言, 武弁, 馬弁
+弁	puung4	pʰuŋ22		推導音；弁桓；表示「樂、歡樂」
+驃	piu3	pʰiu33		推導音
 蹩	biik9	pik2		
-擯	bang3	pɐŋ33		
-亳	bok8	pɔk3		
+擯	bang3	pɐŋ33		推導音
+亳	bok8	pɔk3		推導音
 粲	caang3	ʦʰaŋ33		
 漕	cou4	ʦʰou22		
 螬	cou4	ʦʰou22		
 嚓	cak7	ʦʰɐk5		語氣詞：喀嚓
-碴	caa4	ʦʰa22		鬍子拉碴
-碴	zaa1	ʦa55		冰碴
+碴	caa4	ʦʰa22		推導音；鬍子拉碴
+碴	zaa1	ʦa55		推導音；冰碴
 衩	caa1	ʦʰa55		
-儕	caai4	ʦʰai22		
-蠆	caai3	ʦʰai33		
-孱	saang4	saŋ22		口水潺
-孱	caang3	ʦʰaŋ33		孱頭
+儕	caai4	ʦʰai22		推導音
+蠆	caai3	ʦʰai33		推導音
+孱	saang4	saŋ22		黏液
+孱	caang3	ʦʰaŋ33		推導音；孱頭
 廛	ciing4	ʦʰiŋ22		
 巉	caam4	ʦʰam22		
-昶	cong2	ʦʰɔŋ25		
-氅	cong2	ʦʰɔŋ25		
+昶	cong2	ʦʰɔŋ25		推導音
+氅	cong2	ʦʰɔŋ25		推導音
 抻	cang1	ʦʰɐŋ55		
-郴	sam1	sɐm55	1	
-郴	cam1	ʦʰɐm55	1	
-嗔	cang1	ʦʰɐŋ55		
-諶	sam4	sɐm22		
-磣	cam2	ʦʰɐm25		
-讖	caam3	ʦʰam33	1	一語成讖
-讖	cam3	ʦʰɐm33	1	一語成讖
-檉	cing1	ʦʰɪŋ55		
+郴	sam1	sɐm55	1	推導音
+郴	cam1	ʦʰɐm55	1	推導音
+嗔	cang1	ʦʰɐŋ55		推導音
+諶	sam4	sɐm22		推導音
+磣	cam2	ʦʰɐm25		推導音
+讖	cam3	ʦʰɐm33		推導音；一語成讖
+檉	cing1	ʦʰɪŋ55		推導音
 琤	zaang1	ʦaŋ55	1	
 琤	zang1	ʦɐŋ55	1	
 哧	ci1	ʦʰi55		
-笞	ci1	ʦʰi55		
-茌	ci4	ʦʰi22		
-墀	ci4	ʦʰi22		
-踟	ci4	ʦʰi22		
+笞	ci1	ʦʰi55		推導音
+茌	ci4	ʦʰi22		推導音
+墀	ci4	ʦʰi22		推導音
+踟	ci4	ʦʰi22		推導音
 呎	ciak8	ʦʰɪ̯ɐk3		英呎
-褫	ci2	ʦʰi25		
-啻	ci3	ʦʰi33		
-瞅	cau2	ʦʰɐu25		
-滁	cui4	ʦʰui22		
-躕	ci4	ʦʰi22	1	
-躕	cui4	ʦʰui22	1	
-踹	caai2	ʦʰai25		文讀
-踹	njaai2	ȵai25	2	白讀
-踹	jaai2	jai25	2	白讀
-釧	ciing3	ʦʰiŋ33		
+褫	ci2	ʦʰi25		推導音
+啻	ci3	ʦʰi33		推導音
+瞅	cau2	ʦʰɐu25		推導音
+滁	cui4	ʦʰui22		推導音
+躕	ci4	ʦʰi22	1	推導音
+躕	cui4	ʦʰui22	1	推導音
+踹	caai2	ʦʰai25		推導音
+釧	ciing3	ʦʰiŋ33		推導音
 陲	sui4	sui22		
-鶿	ci4	ʦʰi22		
-琮	cung4	ʦʰʊŋ22		
-輳	cau3	ʦʰɐu33		
-腠	cau3	ʦʰɐu33		
-徂	cou4	ʦʰou22		
-捽	zak7	ʦɐk5		
-攛	ciing3	ʦʰiŋ33		
-躥	ciing1	ʦʰiŋ55		
-爨	ciing3	ʦʰiŋ33		
+鶿	ci4	ʦʰi22		推導音
+琮	cung4	ʦʰʊŋ22		推導音
+輳	cau3	ʦʰɐu33		推導音
+腠	cau3	ʦʰɐu33		推導音
+徂	cou4	ʦʰou22		推導音
+捽	zak7	ʦɐk5		推導音
+攛	ciing3	ʦʰiŋ33		推導音
+躥	ciing1	ʦʰiŋ55		推導音
+爨	ciing3	ʦʰiŋ33		推導音
 瘁	cui3	ʦʰui33		心力交瘁
 吋	ciing3	ʦʰiŋ33		
-噠	daak8	tak3		象馬蹄、機槍聲
+噠	daak9	tak2		機槍聲
 嗒	diap7	tɪ̯ɐp5		同「䑜」，用舌頭輕舐品嘗
-嗒	taap8	tʰap3		嗒然若失, 嗒喪
+嗒	taap8	tʰap3		推導音；嗒然若失, 嗒喪
 䑜	diap7	tɪ̯ɐp5		用舌頭輕舐品嘗；䑜酒
-褡	daap8	tap3		
-怛	daak8	tak3		
-躂	taak8	tʰak3		
-靼	daak8	tak3		
-瘩	daap8	tap3		
-甙	doi4	tɔi22		
-迨	doi4	tɔi22		
-埭	doi4	tɔi22		
-簞	daang1	taŋ55		
+褡	daap8	tap3		推導音
+怛	daak8	tak3		推導音
+躂	taak8	tʰak3		推導音
+靼	daak8	tak3		推導音
+瘩	daap8	tap3		推導音
+甙	doi4	tɔi22		推導音
+迨	doi4	tɔi22		推導音
+埭	doi4	tɔi22		推導音
+簞	daang1	taŋ55		推導音
 疸	taang2	tʰaŋ25		
 啖	daam4	tam22		
 襠	dong1	tɔŋ55		
-碭	dong4	tɔŋ22		
+碭	dong4	tɔŋ22		推導音
 噔	dang1	tɐŋ55		
-磴	dang3	tɐŋ33		
-砥	dai2	tɐi25		
-骶	dai2	tɐi25		
-棣	dai4	tɐi22		
-嗲	de2	tɛ25		製嗲：撒嬌
-嗲	de4	tɛ22		動詞完成體助詞
+磴	dang3	tɐŋ33		推導音
+砥	dai2	tɐi25		推導音
+骶	dai2	tɐi25		推導音
+棣	dai4	tɐi22		推導音
+嗲	de2	tɛ25		〔制～〕：撒嬌
+嗲	de4	tɛ22	2	動詞完成體助詞
+嗲	dei4	tei22	2	動詞完成體助詞
 滇	diing1	tiŋ55		
-鈿	diing4	tiŋ22		
-鈿	tiing4	tʰiŋ22		
+鈿	diing4	tiŋ22	1	推導音
+鈿	tiing4	tʰiŋ22	1	推導音
 碉	diu1	tiu55		
-堞	dip9	tip2		
-蹀	dip9	tip2		
+堞	dip9	tip2		推導音
+蹀	dip9	tip2		推導音
 啶	ding4	tɪŋ22		
-鋌	ting5	tʰɪŋ13		「铤，疾走貌。」
-鋌	ding4	tɪŋ22		未經冶煉鑄造的銅鐵
-碇	ding3	tɪŋ33		
+鋌	ting5	tʰɪŋ13		推導音；铤，疾走貌
+鋌	ding4	tɪŋ22		推導音；未經冶煉鑄造的銅鐵
+碇	ding3	tɪŋ33		推導音
 氡	dung1	tʊŋ55		
-峒	tung4	tʰʊŋ22		崆峒山
+峒	tung4	tʰʊŋ22		推導音；崆峒山
 峒	dung4	tʊŋ22		地名用字；南方少數民族的泛稱
-恫	tung1	tʰʊŋ55		傷痛、哀痛
+恫	tung1	tʰʊŋ55		推導音；傷痛、哀痛
 恫	dung4	tʊŋ22		恫吓
 蔸	dau1	tɐu55		
 篼	dau1	tɐu55		
-闍	dou1	tou55		城門上的平臺
-闍	se4	sɛ22		阿闍梨
+闍	dou1	tou55		推導音；城門上的平臺
+闍	se4	sɛ22		推導音；阿闍梨
 黷	duk9	tʊk2		
 煅	diing4	tiŋ22		
 惇	dang1	tɐŋ55		
 躉	dang2	tɐŋ25		
 哆	do1	tɔ55		哆嗦
-哆	ce2	ʦʰɛ25		張口的樣子
-閼	aak8	ʔak3		阻塞、壅塞
-閼	jiing1	jiŋ55		阏氏
-閼	ji3	ji33		閼與
+哆	ci2	ʦʰi25		推導音；張口的樣子
+閼	aak8	ʔak3		推導音；阻塞、壅塞
+閼	jiing1	jiŋ55		推導音；阏氏
+閼	ji3	ji33		推導音；閼與
 萼	ngok9	ŋɔk2		
-鶚	ngok9	ŋɔk2		
+鶚	ngok9	ŋɔk2		推導音
 摁	ong3	ʔɔŋ33		
-鮞	nji4	ȵi22	1	
-鮞	ji4	ji22	1	
+鮞	nji4	ȵi22	1	推導音
+鮞	ji4	ji22	1	推導音
 洱	lei5	lei13	1	
 洱	nji5	ȵi13	1	
 閥	faak9	fak2		
@@ -6049,9 +6056,9 @@ chara	jpp	ipa	alt_group	note
 燔	faang4	faŋ22		
 蘩	faang4	faŋ22		
 匚	fong1	fɔŋ55		
-蜚	fei1	fei55		
-蜚	fei2	fei25		
-腓	fei4	fei22		
+蜚	fei1	fei55		流言蜚語
+蜚	fei2	fei25		蜚蠊，即蟑螂
+腓	fei1	fei55		習讀音
 酚	fang1	fɐŋ55		
 汾	fang4	fɐŋ22		
 趺	fu1	fu55		
@@ -6066,90 +6073,83 @@ chara	jpp	ipa	alt_group	note
 旮	kaa1	kʰa55		山旮旯
 个	go3	kɔ33		
 箇	go3	kɔ33		
-槢	zap9	ʦɐp2		
+槢	zap9	ʦɐp2		推導音
 餜	go2	kɔ25		
-踒	vo1	ʋɔ55		
+踒	vo1	ʋɔ55		推導音，文讀
 踒	no2	nɔ25		訓讀。崴到四肢、閃到腰等
-樝	zaa1	ʦa55		
-笡	ce3	ʦʰɛ33		方言，歪斜：嘴笡；字寫笡
-麤	cou1	ʦʰou55		
-䀇	gu2	ku25		
-稆	lui5	lui13		
-舁	ji4	ji22		
-殕	fau2	fɐu25		物件腐壞而生白膜
-殕	baak9	pak2	2	斃也，僵也
-殕	bak9	pɐk2	2	斃也，僵也
+樝	zaa1	ʦa55		同「楂」
+笡	ce3	ʦʰɛ33		方言，｛歪斜｝義；〔字寫笡〕字寫歪
+麤	cu1	ʦʰu55		黎話借詞，表示｛大幅向前運動貌｝
+䀇	gu2	ku25		推導音
+稆	lui5	lui13		推導音
+舁	ji4	ji22		推導音
+殕	fau2	fɐu25		推導音；物件腐壞而生白膜；物件腐壞而生白膜
+殕	baak9	pak2	2	推導音；斃也，僵也
+殕	bak9	pɐk2	2	推導音；斃也，僵也
 殕	ak7	ʔɐk5		殪殕
-擩	njui5	ȵui13	1	
-擩	jui5	jui13	1	
+擩	njui5	ȵui13	1	推導音
+擩	jui5	jui13	1	推導音
 懛	daai1	tai55		〔懛剴〕失意的樣子，古同「呆」
 棌	coi2	ʦʰɔi25		
 槪	koi3	kʰɔi33		
 漑	koi3	kʰɔi33		
-磑	ngoi4	ŋɔi22		「磑磑」：形容高；形容堅硬
-磑	goi1	kɔi55		磑磑，堅也
-磑	vai3	ʋɐi33		動詞，磨，使東西粉碎
+磑	ngoi4	ŋɔi22		推導音；〔磑磑〕形容高；形容堅硬
+磑	vai3	ʋɐi33		推導音；動詞，磨，使東西粉碎
 簰	paai4	pʰai22		
-鐾	bai3	pɐi33	1	
-鐾	bei4	pei22	1	
+鐾	bei4	pei22		推導音
 犂	lai4	lɐi22		
 栖	cai1	ʦʰɐi55		
-栖	slai1	ɬɐi55	2	栖栖，形容不安定的樣子
-栖	sai1	sɐi55	2	栖栖，形容不安定的樣子
-壻	slai3	ɬɐi33	1	
-壻	sai3	sɐi33	1	
+栖	slai1	ɬɐi55	2	推導音；栖栖，形容不安定的樣子
+栖	sai1	sɐi55	2	推導音；栖栖，形容不安定的樣子
+壻	slai3	ɬɐi33	1	推導音
+壻	sai3	sɐi33	1	推導音
 鷄	gai1	kɐi55		
 柺	gwaai2	kʷai25		
-䉲	nei4	nei22		
+䉲	nei4	nei22		推導音
 眵	ci1	ʦʰi55		
-袐	bak7	pɐk5	1	
-袐	biik7	pik5	1	
-棃	lei4	lei22		
+袐	biik7	pik5		推導音
+棃	lei4	lei22		同「梨」
 貍	lei4	lei22		
 蟢	hei2	hei25		
 旣	gei3	kei33		
-疿	fai3	fɐi33	1	
-疿	fei3	fei33	1	
+疿	fai3	fɐi33	1	推導音，同「痱」
+疿	fei3	fei33	1	推導音，同「痱」
 騲	cou2	ʦʰou25		
 櫂	zaau4	ʦau22		
 齩	ngaau5	ŋau13		
 靿	aau3	ʔau33		
 噍	ziu4	ʦiu22		文讀
-噍	ziaau4	ʦɪ̯au22	2	白讀：用牙齒啃咬、咀嚼
-噍	ziau4	ʦɪ̯ɐu22	2	白讀：用牙齒啃咬、咀嚼
+噍	ziau4	ʦɪ̯ɐu22		白讀：用牙齒啃咬、咀嚼
 噍	ziaau4	ʦɪ̯au22	3	白讀
 噍	ziau4	ʦɪ̯ɐu22	3	白讀
-尥	liu4	liu22		
-㪗	tau2	tʰɐu25		
+尥	liu4	liu22		推導音
+㪗	tau2	tʰɐu25		或爲借字，表示｛沖煮飲品｝，例如〔～牛奶〕
 呷	haap8	hap3		喝、飲
 垓	goi1	kɔi55		
 玕	gong1	kɔŋ55		
 苷	gaam1	kam55		
 酐	gong1	kɔŋ55		
-旰	gong3	kɔŋ33		
-旰	hong4	hɔŋ22		旰旰：盛大的樣子
+旰	gong3	kɔŋ33		推導音；晚，天色晚
+旰	hong4	hɔŋ22		推導音；〔旰旰〕盛大的樣子
 紺	gaam3	kam33		
-灨	gong3	kɔŋ33		
+灨	gung3	kʊŋ33		推導音
 戇	ngong3	ŋɔŋ33		
 睾	gou1	kou55		
-杲	gou2	kou25		
-縞	gou2	kou25		
-槁	gou2	kou25		
-誥	gou3	kou33		
+杲	gou2	kou25		推導音
+縞	gou2	kou25		推導音
+槁	gou2	kou25		推導音
+誥	gou3	kou33		推導音
 鋯	gou3	kou33		土丘，土崗：圪垛
-圪	ngak9	ŋɐk2		牆高貌
-圪	gaak8	kak3		
-疙	ngak9	ŋɐk2		
-鬲	lik9	lɪk2		一種古代的炊具
-鬲	gaak8	kak3		人體的經穴；人名用字
+圪	ngak9	ŋɐk2		推導音；牆高貌
+疙	ngak9	ŋɐk2		推導音
+鬲	lik9	lɪk2		推導音；一種古代的炊具
+鬲	gaak8	kak3		推導音；人體的經穴。人名用字
 嗝	gaak8	kak3		
 膈	gaak8	kak3		
 鎘	gaak8	kak3		
 賡	gang1	kɐŋ55		
 龔	gung1	kʊŋ55		
 珙	gung2	kʊŋ25		
-佝	kei1	kʰei55	1	佝偻
-佝	kui1	kʰui55	1	佝偻
 佝	kau1	kʰɐu55		腰佝：駝背
 笱	gau2	kɐu25		
 軲	ku1	kʰu55		
@@ -6161,7 +6161,7 @@ chara	jpp	ipa	alt_group	note
 臌	gu2	ku25		
 梏	guk7	kʊk5		
 痼	gu3	ku33		
-鴰	kuuk8	kʰuk3		
+鴰	kuuk8	kʰuk3		推導音
 摜	gwaang3	kʷaŋ33		
 盥	guung3	kuŋ33		
 咣	kwaang1	kʷʰaŋ55		擬聲詞，形容物體碰撞聲
@@ -6172,23 +6172,22 @@ chara	jpp	ipa	alt_group	note
 膕	gok8	kɔk3		
 氦	hoi4	hɔi22		
 晗	ham4	hɐm22		
-菡	ham5	hɐm13	1	
-菡	ham4	hɐm22	1	
-瘊	hau4	hɐu22		
-鬏	zau1	ʦɐu55	1	
-鬏	cau1	ʦʰɐu55	1	
-灠	laam2	lam25		
-揞	am2	ʔɐm25		
-溻	taap8	tʰap3		
-箚	zaap8	ʦap3		
-㷹	zaau3	ʦau33		
+菡	ham5	hɐm13	1	推導音
+菡	ham4	hɐm22	1	推導音
+瘊	hau4	hɐu22		推導音
+鬏	zau1	ʦɐu55		推導音
+灠	laam2	lam25		推導音
+揞	am2	ʔɐm25		推導音
+溻	taap8	tʰap3		推導音
+箚	zaap8	ʦap3		推導音
+㷹	zaau3	ʦau33		推導音
 碱	gaang2	kaŋ25		
-鵮	diam1	tɪ̯ɐm55		
-掭	tim3	tʰim33		
-吢	cam3	ʦʰɐm33		
-兂	zaam1	ʦam55		
-㬤	hap7	hɐp5	1	
-㬤	jap7	jɐp5	1	
+鵮	diam1	tɪ̯ɐm55		或爲同義換讀，表｛鳥啄物｝
+掭	tim3	tʰim33		推導音
+吢	cam3	ʦʰɐm33		推導音
+兂	zaam1	ʦam55		推導音
+㬤	hap7	hɐp5	1	推導音；去急切；或從音「泣」
+㬤	jap7	jɐp5	1	推導音；去急切；或從音「泣」
 癣	sliing2	ɬiŋ25	1	
 癣	siing2	siŋ25	1	
 孼	njiik9	ȵik2	1	
@@ -6200,24 +6199,23 @@ chara	jpp	ipa	alt_group	note
 筧	gaang2	kaŋ25		
 䥛	giik8	kik3		
 硏	jiing4	jiŋ22		
-嬎	faang3	faŋ33		
-㨉	mang5	mɐŋ13		
-㷠	lang4	lɐŋ22		
+嬎	faang3	faŋ33		推導音
+㨉	meng2	mi̯ɛŋ25		或爲借字；〔～屎窟〕擦屁股
+㷠	lang4	lɐŋ22		推導音
 鎭	zang3	ʦɐŋ33		
 虱	sak7	sɐk5		
 眞	zang1	ʦɐŋ55		
 愼	sang4	sɐŋ22		
 崘	lang4	lɐŋ22		
-撙	zang2	ʦɐŋ25	1	節省
-撙	ziing2	ʦiŋ25	1	節省
+撙	ziing2	ʦiŋ25		推導音；節省
 崐	kwang1	kʷʰɐŋ55		
-磉	slong2	ɬɔŋ25	1	
-磉	song2	sɔŋ25	1	
-閌	kong3	kʰɔŋ33		
+磉	slong2	ɬɔŋ25	1	推導音
+磉	song2	sɔŋ25	1	推導音
+閌	kong3	kʰɔŋ33		推導音
 蠚	hok8	hɔk3		蟲行毒亦作蠚
 奬	ziong2	ʦɪ̯o̞ŋ25		
 墻	ciong4	ʦʰɪ̯o̞ŋ22		
-㪕	ciok8	ʦʰɪ̯o̞k3		奪取物
+㪕	ciok8	ʦʰɪ̯o̞k3		推導音；奪取物
 尙	siong4	sɪ̯o̞ŋ22		
 䭚	cong4	ʦʰɔŋ22		
 卽	zik7	ʦɪk5		
@@ -6243,14 +6241,14 @@ chara	jpp	ipa	alt_group	note
 嗌	aai3	ʔai33		
 靉	oi3	ʔɔi33		
 僾	oi3	ʔɔi33		
-譺	nji4	ȵi22	1	
-譺	ji4	ji22	1	
-啽	am1	ʔɐm55		夢寐之聲
-啽	ngam4	ŋɐm22		自言自語，「啽啽沉沉」
+譺	nji5	ȵi13	1	推導音
+譺	ji5	ji13	1	推導音
+啽	am1	ʔɐm55		閉口不言
+啽	ngam4	ŋɐm22		〔～囈〕說夢話
 䳺	am1	ʔɐm55		
 唵	am2	ʔɐm25		
-豻	hong4	hɔŋ22		駝鹿
-豻	ngong4	ŋɔŋ22		獄豻
+豻	hong4	hɔŋ22		推導音；駝鹿
+豻	ngong4	ŋɔŋ22		推導音；獄豻
 闇	am3	ʔɐm33		
 䭹	ngong4	ŋɔŋ22		
 璈	ngou4	ŋou22		
@@ -6260,7 +6258,7 @@ chara	jpp	ipa	alt_group	note
 𦪈	ngou4	ŋou22		
 翶	ngou4	ŋou22		
 鷔	ngou4	ŋou22		
-奡	ngou4	ŋou22		
+奡	ngou4	ŋou22		傲慢。通「傲」
 擙	ou3	ʔou33		
 𩼈	ou3	ʔou33		
 羓	baa1	pa55		
@@ -6270,8 +6268,8 @@ chara	jpp	ipa	alt_group	note
 弝	baa3	pa33		
 灞	baa3	pa33		
 粨	baak8	pak3		
-粺	baai4	pai22		
-斒	baang1	paŋ55		斒斕(文彩鮮明貌)
+粺	baai4	pai22		推導音
+斒	baang1	paŋ55		斒斕（文彩鮮明貌）
 癍	baang1	paŋ55		
 昄	baang2	paŋ25		
 鞤	bong1	pɔŋ55		
@@ -6280,30 +6278,29 @@ chara	jpp	ipa	alt_group	note
 勹	baau1	pau55		
 宀	miing4	miŋ22		
 勽	pou5	pʰou13		音抱。義同
-趵	paau3	pʰau33		趵突
-趵	bok8	pɔk3		用腳踩踏
-鑤	paau4	pʰau22		
-邶	bui3	pui33	1	
-邶	pui3	pʰui33	1	
+趵	paau3	pʰau33		推導音；趵突
+趵	bok8	pɔk3		推導音；用腳踩踏
+鑤	paau4	pʰau22		同「刨」
+邶	bui3	pui33		推導音
 梖	bui3	pui33		
 捹	fing4	fɪŋ22		甩，搖晃
 沆	hong4	hɔŋ22		
 顥	hou4	hou22		
 閡	hak9	hɐk2		
-菏	ho4	hɔ22		
-菏	go1	kɔ55		
-頜	hap9	hɐp2		
-翮	hak9	hɐk2		
-珩	hang4	hɐŋ22		
-蘅	hang4	hɐŋ22		
-泓	hung4	hʊŋ22		
-齁	hau1	hɐu55		
-骺	hau4	hɐu22		
-篌	hau4	hɐu22		
-滹	fu1	fu55		
-砉	vaak9	ʋak2		砉然
-砉	hwak7	hʷɐk5	2	象聲詞，形容迅速動作的聲音
-砉	fak7	fɐk5	2	象聲詞，形容迅速動作的聲音
+菏	ho4	hɔ22		菏澤，地名
+菏	go1	kɔ55		推導音；居何切，音歌。澤名
+頜	hap9	hɐp2		推導音
+翮	hak9	hɐk2		推導音
+珩	hang4	hɐŋ22		推導音
+蘅	hang4	hɐŋ22		推導音
+泓	hung4	hʊŋ22		推導音
+齁	hau1	hɐu55		推導音
+骺	hau4	hɐu22		推導音
+篌	hau4	hɐu22		推導音
+滹	fu1	fu55		推導音
+砉	vaak9	ʋak2		推導音；砉然
+砉	hwak7	hʷɐk5	2	推導音；象聲詞，形容迅速動作的聲音
+砉	fak7	fɐk5	2	推導音；象聲詞，形容迅速動作的聲音
 驊	vaa4	ʋa22		
 獾	fuung1	fuŋ55		
 洹	vuung4	ʋuŋ22		
@@ -6313,8 +6310,9 @@ chara	jpp	ipa	alt_group	note
 篁	vong4	ʋɔŋ22		
 幌	fong2	fɔŋ25		
 薈	vui4	ʋui22		
-燴	vui4	ʋui22		
-蠖	vok9	ʋɔk2		
+燴	vui4	ʋui22		推導音
+燴	kui3	kʰui33		習讀
+蠖	vok9	ʋɔk2		？
 璣	gei1	kei55		
 咭	gak7	kɐk5		
 躋	zai1	ʦɐi55		
@@ -6323,8 +6321,8 @@ chara	jpp	ipa	alt_group	note
 蒺	zak9	ʦɐk2		
 楫	zip8	ʦip3		
 伎	gei4	kei22		
-伎	kei4	kʰei22		伎伎(行步舒緩的樣子)
-勣	zik7	ʦɪk5		
+伎	kei4	kʰei22		推導音；伎伎(行步舒緩的樣子)
+勣	zik7	ʦɪk5		推導音；同「績」。功績；事業
 薊	gai3	kɐi33		
 霽	zai3	ʦɐi33		
 驥	kei3	kʰei33		
@@ -6336,120 +6334,124 @@ chara	jpp	ipa	alt_group	note
 縑	gim1	kim55		
 犟	kiong5	kʰɪ̯o̞ŋ13	1	
 犟	giong4	kɪ̯o̞ŋ22	1	
-伻	paang1	pʰaŋ55	1	
-伻	ping1	pʰɪŋ55	1	
+伻	ping1	pʰɪŋ55	1	推導音
+伻	ping4	pʰɪŋ22	1	推導音
 挷	bong1	pɔŋ55		
-菶	bung2	pʊŋ25		
-琫	bung2	pʊŋ25	1	
-琫	pung2	pʰʊŋ25	1	
+菶	bung2	pʊŋ25		推導音
+琫	bung2	pʊŋ25		推導音
 偪	bik7	pɪk5		
-楅	bik7	pɪk5	1	楅衡；古代盛列弓箭的器具
-楅	fuk7	fʊk5	1	楅衡；古代盛列弓箭的器具
-鎞	bai1	pɐi55		釵
-鎞	pei1	pʰei55		箭鏃形的刀。古代醫生用來治療眼疾的手術用具
-鎞	pai1	pʰɐi55		螺絲鎞
-粃	bei2	pei25	1	
-粃	pei4	pʰei22	1	
+楅	bik7	pɪk5	1	推導音；〔楅衡〕古代盛列弓箭的器具
+楅	fuk7	fʊk5	1	推導音；〔楅衡〕古代盛列弓箭的器具
+鎞	bai1	pɐi55		推導音；舊時婦女插在頭髮上的一種首飾，即釵
+鎞	pei1	pʰei55		推導音；箭鏃形的刀
+鎞	pai1	pʰɐi55		或爲借字；〔螺絲鎞〕螺絲刀
+粃	bei2	pei25		推導音
 佖	biik7	pik5		
 詖	bei3	pei33		
-苾	bak9	pɐk2		
-苾	biik9	pik2		
+苾	bak9	pɐk2		推導音
+苾	biik9	pik2		推導音
 怭	biik7	pik5		
 蓽	bak7	pɐk5		
 狴	bai4	pɐi22		
-萆	bei1	pei55		
-萆	bai3	pɐi33		通「蔽」
-庳	bei1	pei55		有庳古國名；低下；短小；眾水聚集的地方
-庳	pei5	pʰei13		宮室卑庳，無觀臺榭
-貱	be3	pɛ33		以物輾轉給人；貱過來：拿過來
-贔	bei4	pei22		
+萆	bei1	pei55		推導音；一種草。蒿類
+萆	bai3	pɐi33		推導音；蓑衣，即雨衣。動詞「隐蔽」。通「蔽」
+庳	bei1	pei55		推導音；有庳，古國名。低下。短小。眾水聚集的地方
+庳	pei5	pʰei13		推導音；庳中，伏舍。一曰屋卑
+貱	be3	pɛ33		或爲借字；以物輾轉給人。〔～過來〕拿過來
+贔	bai3	pɐi33	1	推導音
+贔	bei4	pei22	1	推導音
 閟	bei3	pei33		
 蹕	bak7	pɐk5		
 㮿	bak7	pɐk5		
-駜	bak9	pɐk2	1	
-駜	biik7	pik5	1	
-觱	bak7	pɐk5	1	
-觱	biik7	pik5	1	
-嬖	pei3	pʰei33		
+駜	bak9	pɐk2	1	推導音
+駜	biik7	pik5	1	推導音
+觱	bak7	pɐk5	1	推導音
+觱	biik7	pik5	1	推導音
+嬖	bai3	pɐi33	1	推導音
+嬖	pei3	pʰei33	1	推導音
 鞞	bing2	pɪŋ25		
 韠	bak7	pɐk5		
 躄	bik7	pɪk5		
-躃	bik7	pɪk5		
+躃	bik7	pɪk5		推導音；同「躄」
 鷩	biik8	pik3		
 籩	biing1	piŋ55		
-煸	biing1	piŋ55	1	
-煸	piing1	pʰiŋ55	1	
+煸	biing1	piŋ55	1	推導音
+煸	piing1	pʰiŋ55	1	推導音
 箯	biing1	piŋ55		
 鯾	biing1	piŋ55		
 窆	biing2	piŋ25		
 惼	biing2	piŋ25		
-褊	biing2	piŋ25		
+褊	biing2	piŋ25		推導音
+褊	piing4	pʰiŋ22		推導音；褊褼，衣貌
 忭	biing4	piŋ22		
 昪	biing4	piŋ22		
 徧	piing3	pʰiŋ33		
 艑	biing4	piŋ22		
 緶	piing4	pʰiŋ22		用針縫合編織物
-緶	biing1	piŋ55		通「辮」
-髟	biu1	piu55		
-猋	biu1	piu55		
-摽	biu1	piu55		拋落、丟棄；擊
-摽	piu5	pʰiu13	2	落下
-摽	piu3	pʰiu33	2	落下
+緶	biing1	piŋ55		指長條狀的編織物。通“辮”
+髟	biu1	piu55		推導音
+猋	biu1	piu55		推導音；犬急奔，同「飆」。迅急前往
+摽	biu1	piu55		推導音；揮之使去。拋棄。撃也
+摽	piu5	pʰiu13		推導音；落下
+摽	piu3	pʰiu33		推導音；彼此手臂互相鉤連在一起。將物體捆綁勒緊在一處。互相勾結、依附在一起
 滮	biu1	piu55		
-麃	biu1	piu55		
-麃	paau4	pʰau22		鹿類動物名稱
+麃	biu1	piu55		推導音；〔～～〕勇武的樣子。古通「穮」，除草
+麃	paau4	pʰau22		推導音；麋鹿。鹿類動物名稱
 熛	biu1	piu55		
 儦	biu1	piu55		
 瀌	biu1	piu55		
-儐	bang3	pɐŋ33		儐相, 儐從, 儐接
+儐	bang3	pɐŋ33		導引、接待賓客。擺設、陳列。排斥。通「擯」
 儐	bang1	pɐŋ55		尊敬
 璸	bang1	pɐŋ55		
-豳	bang1	pɐŋ55		
-髕	bang3	pɐŋ33		
-仌	bing1	pɪŋ55		
-氷	bing1	pɪŋ55		
-掤	bing1	pɪŋ55		
-邴	bing2	pɪŋ25		
-怲	bing2	pɪŋ25		
-昺	bing2	pɪŋ25		
-疒	cong4	ʦʰɔŋ22		
-疒	nik9	nɪk2		
-幷	bing4	pɪŋ22		
-幷	bing3	pɪŋ33		
-癶	buuk9	puk2	1	
-癶	buuk8	puk3	1	
-袚	fak7	fɐk5	1	古稱少數民族的服裝；繫在衣服前面的大巾
-袚	buuk8	puk3	1	古稱少數民族的服裝；繫在衣服前面的大巾
-襏	buuk9	puk2		
-碆	bo1	pɔ55		
-浡	buuk9	puk2		
-餺	bok8	pɔk3		
-鎛	bok8	pɔk3		
-駮	bok8	pɔk3		
-壆	bok8	pɔk3		土堅
-壆	kok8	kʰɔk3		器物的裂縫
+豳	bang1	pɐŋ55		推導音
+髕	bang3	pɐŋ33		推導音
+仌	bing1	pɪŋ55		推導音
+氷	bing1	pɪŋ55		推導音
+掤	bing1	pɪŋ55		推導音
+邴	bing2	pɪŋ25		推導音
+怲	bing2	pɪŋ25		推導音
+昺	bing2	pɪŋ25		推導音
+疒	cong4	ʦʰɔŋ22		推導音；人有病痛而倚靠休養的樣子
+疒	nik9	nɪk2		推導音；倚，靠著
+幷	bing4	pɪŋ22		推導音
+幷	bing3	pɪŋ33		推導音
+癶	buuk8	puk3		推導音
+袚	buuk8	puk3		推導音；古稱少數民族的服裝。繫在衣服前面的大巾
+袚	fak7	fɐk5		推導音；通「祓」，古時一種除災求福的祭祀，亦泛指掃除；同「帗」，五彩帛製成的舞具
+襏	buuk9	puk2	1	推導音；襏襫，蓑雨衣也
+襏	buuk8	puk3	1	推導音；襏襫，蓑雨衣也
+碆	bo1	pɔ55		推導音
+浡	buuk9	puk2		推導音
+餺	bok8	pɔk3		推導音
+鎛	bok8	pɔk3		推導音
+駮	bok8	pɔk3		推導音，同「駁」
+壆	bok8	pɔk3		堤壩
+壆	gok8	kɔk3		推導音；訖岳切。器物的裂縫
 襮	bok8	pɔk3		
-蘗	paak8	pʰak3		
+蘗	paak8	pʰak3	1	推導音
+蘗	baak8	pak3	1	推導音
 晡	bou1	pou55		
 吥	bak7	pɐk5		
-抪	bou3	pou33		
-蔀	bou4	pou22		
-餔	bou1	pou55		
-埰	coi2	ʦʰɔi25		
-驂	caam1	ʦʰam55		
-憯	caam2	ʦʰam25		
-鶬	cong1	ʦʰɔŋ55		鶬鴰
-鶬	ciong1	ʦʰɪ̯o̞ŋ55		金飾貌
+抪	bou3	pou33		推導音；抪，擊也
+抪	pou1	pʰou55		推導音；散佈，鋪展
+蔀	bou4	pou22		推導音
+餔	bou1	pou55		推導音
+埰	coi2	ʦʰɔi25		推導音
+驂	caam1	ʦʰam55		推導音
+憯	caam2	ʦʰam25		推導音
+鶬	cong1	ʦʰɔŋ55		推導音；〔鶬鶊〕也作「倉庚」。鳥名。即黃鸝
+鶬	ciong1	ʦʰɪ̯o̞ŋ55		推導音；〔鶬鶬〕也作「鏘鏘」,金屬撞擊聲；金飾貌
 艚	cou4	ʦʰou22		
 艸	cou2	ʦʰou25		
-肏	caau3	ʦʰau33		
+肏	caau3	ʦʰau33		推導音
 筴	caak8	ʦʰak3		同「策」
 筴	gaap8	kap3		指筷子
-𥰡	caak8	ʦʰak3		
-梣	cam4	ʦʰɐm22		
-䉕	cang4	ʦʰɐŋ22		
+𥰡	caak8	ʦʰak3		推導音
+梣	cam4	ʦʰɐm22		推導音
+䉕	cang4	ʦʰɐŋ22		推導音
 扠	caa1	ʦʰa55		
-扱	kap7	kʰɐp5		
+扱	kap7	kʰɐp5		推導音；斂取；蓋
+扱	caap8	ʦʰap3		推導音；把尖物擠入他物中，同「插」
 嗏	caa1	ʦʰa55		
 鍤	caap8	ʦʰap3		
 艖	caa1	ʦʰa55		
@@ -6464,24 +6466,28 @@ chara	jpp	ipa	alt_group	note
 燼	zang4	ʦɐŋ22		
 靳	gang3	kɐŋ33		
 縉	zang3	ʦɐŋ33		
-噤	gam3	kɐm33	1	
-噤	kam1	kʰɐm55	1	
+噤	gam3	kɐm33		
 璟	ging2	kɪŋ25		
 脛	ging3	kɪŋ33		
-痙	ging4	kɪŋ22		
-熲	king2	kʰɪŋ25		
+痙	ging3	kɪŋ33		推導音
+痙	ging1	kɪŋ55		習讀音。痙攣
+熲	king2	kʰɪŋ25	1	推導音
+熲	ging2	kɪŋ25	1	推導音
 狙	zui1	ʦui55		
-齟	zui2	ʦui25		
-踽	gei2	kei25		
-倨	gei3	kei33		
-蠲	giing1	kiŋ55		
-鄄	giing3	kiŋ33		
-珏	kok8	kʰɔk3		
+齟	zui2	ʦui25		推導音
+踽	gei2	kei25		推導音
+倨	gei3	kei33		推導音
+蠲	giing1	kiŋ55		推導音
+鄄	giing3	kiŋ33		推導音
+珏	gok8	kɔk3		推導音
 桷	gok8	kɔk3		
 蹶	kiik8	kʰik3		
-矍	kok8	kʰɔk3		
-攫	kok8	kʰɔk3		
-筠	kwang1	kʷʰɐŋ55		地名用字
+矍	kok8	kʰɔk3	1	推導音
+矍	fok8	fɔk3	1	推導音
+攫	kok8	kʰɔk3	1	推導音
+攫	fok8	fɔk3	1	推導音
+筠	kwang1	kʷʰɐŋ55	1	推導音；地名用字
+筠	gwang1	kʷɐŋ55	1	推導音；地名用字
 筠	vang4	ʋɐŋ22		竹子
 儁	zang3	ʦɐŋ33		
 闓	hoi2	hɔi25		
@@ -6981,7 +6987,8 @@ chara	jpp	ipa	alt_group	note
 酰	sliing1	ɬiŋ55	1	
 酰	siing1	siŋ55	1	
 舷	hiing4	hiŋ22		
-癇	haang4	haŋ22		
+癇	haang4	haŋ22		推導音，本讀
+癇	gaang2	kaŋ25		習讀，癲癇
 蜆	hiing2	hiŋ25		
 驤	sliong1	ɬɪ̯o̞ŋ55	1	
 驤	siong1	sɪ̯o̞ŋ55	1	
@@ -8828,12 +8835,12 @@ chara	jpp	ipa	alt_group	note
 确	hok9	hɔk2		磽确，石地。與墝埆同
 囷	kwang1	kʷʰɐŋ55		
 蚺	jim4	jim22		
-瀼	niong4	nɪ̯o̞ŋ22	1	
 瀼	njong4	ȵɪ̯o̞ŋ22	1	
-鬤	niong4	nɪ̯o̞ŋ22	1	
+瀼	nong4	nɔŋ22	1	
 鬤	njong4	ȵɪ̯o̞ŋ22	1	
-懹	niong4	nɪ̯o̞ŋ22	1	
+鬤	nong4	nɔŋ22	1	
 懹	njong4	ȵɪ̯o̞ŋ22	1	
+懹	nong4	nɔŋ22	1	
 蕘	jiu4	jiu22		
 遶	jiu4	jiu22		
 鵀	njam4	ȵɐm22	1	
@@ -9123,18 +9130,15 @@ chara	jpp	ipa	alt_group	note
 咍	hoi1	hɔi55		
 邰	toi4	tʰɔi22		
 薹	toi4	tʰɔi22		
-駘	toi4	tʰɔi22		駑駘
-駘	toi5	tʰɔi13		駘盪
-炱	toi4	tʰɔi22		
-跆	toi4	tʰɔi22		
-壜	taam4	tʰam22		
-鐔	cam4	ʦʰɐm22		
-鐔	taam4	tʰam22		
-菼	taam2	tʰam25		
-嗿	taam2	tʰam25		
-憳	taam2	tʰam25		
-醓	taam2	tʰam25	1	
-醓	taam5	tʰam13	1	
+駘	toi4	tʰɔi22		推導音
+炱	toi4	tʰɔi22		推導音
+跆	toi4	tʰɔi22		推導音
+壜	taam4	tʰam22		推導音
+鐔	taam4	tʰam22		推導音
+菼	taam2	tʰam25		推導音
+嗿	taam1	tʰam55		推導音
+憳	taam2	tʰam25		推導音
+醓	taam2	tʰam25		推導音
 劏	tong1	tʰɔŋ55		
 傏	tong4	tʰɔŋ22		
 瑭	tong4	tʰɔŋ22		
@@ -9155,8 +9159,7 @@ chara	jpp	ipa	alt_group	note
 醄	tou4	tʰou22		
 鼗	tou4	tʰou22		
 䬞	tou4	tʰou22		
-慝	nik7	nɪk5	1	
-慝	tik7	tʰɪk5	1	
+慝	tak7	tʰɐk5		推導音，他德切
 螣	tang4	tʰɐŋ22		
 苐	dai4	tɐi22		
 綈	dai4	tɐi22		
