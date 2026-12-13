@@ -3102,8 +3102,8 @@ chara	jpp	ipa	alt_group	note
 奢	ce1	ʦʰɛ55		文讀
 若	jok9	jɪ̯o̞k2	1	
 若	njok9	ȵɪ̯o̞k2	1	
-若	nje5	ȵɛ13	2	般若
-若	je5	jɛ13	2	般若
+若	nje5	ȵɛ13	2	推導音。般若
+若	je5	jɛ13	2	推導音。般若
 加	gaa1	ka55		
 瓜	gwaa1	kʷa55		
 嘉	gaa1	ka55		
@@ -4811,7 +4811,7 @@ chara	jpp	ipa	alt_group	note
 烹	paang1	pʰaŋ55		
 塌	taap8	tʰap3		
 膛	tong4	tʰɔŋ22		
-篛	niok9	nɪ̯o̞k2		
+篛	ngiok9	ŋɪ̯o̞k2		推導音
 辣	laak9	lak2		文讀
 辣	laak8	lak3		白讀
 匆	cung1	ʦʰʊŋ55		
@@ -5898,7 +5898,8 @@ chara	jpp	ipa	alt_group	note
 么	jiu1	jiu55		
 蓴	sang4	sɐŋ22		推導音，蓴菜
 蓴	tiing4	tʰiŋ22		推導音，蒲穗謂之蓴
-穰	njong4	ȵɪ̯o̞ŋ22		推導音
+穰	njong4	ȵɪ̯o̞ŋ22	1	推導音
+穰	jong4	jɪ̯o̞ŋ22	1	推導音
 穰	nong4	nɔŋ22		瓜、果内部可食的部分。通「瓤」
 榷	kok8	kʰɔk3		推導音
 鋥	caang3	ʦʰaŋ33		推導音
@@ -6834,12 +6835,13 @@ chara	jpp	ipa	alt_group	note
 炔	kiik8	kʰik3		
 闋	kiik8	kʰik3		
 逡	cang1	ʦʰɐŋ55		
-禳	njong4	ȵɪ̯o̞ŋ22	1	
-禳	jong4	jɪ̯o̞ŋ22	1	
+禳	njong4	ȵɪ̯o̞ŋ22	1	推導音
+禳	jong4	jɪ̯o̞ŋ22	1	推導音
 嬈	jiu4	jiu22		
-荏	jam5	jɐm13		
-濡	ji4	ji22		
-偌	jok9	jɪ̯o̞k2		
+荏	jam5	jɐm13	1	推導音
+荏	njam5	ȵɐm13	1	推導音
+濡	ji4	ji22		推導音
+偌	jok9	jɪ̯o̞k2		推導音
 仨	slaam1	ɬam55	1	
 仨	saam1	sam55	1	
 颯	saap8	sap3		
@@ -8830,17 +8832,17 @@ chara	jpp	ipa	alt_group	note
 畎	hiing2	hiŋ25		
 綣	hiing3	hiŋ33	1	
 綣	giing2	kiŋ25	1	
-埆	kok8	kʰɔk3		
-慤	kok8	kʰɔk3		
+埆	kok8	kʰɔk3		推導音
+慤	kok8	kʰɔk3		推導音
 确	hok9	hɔk2		磽确，石地。與墝埆同
-囷	kwang1	kʷʰɐŋ55		
+囷	kwang1	kʷʰɐŋ55		推導音
 蚺	jim4	jim22		
-瀼	njong4	ȵɪ̯o̞ŋ22	1	
-瀼	nong4	nɔŋ22	1	
-鬤	njong4	ȵɪ̯o̞ŋ22	1	
-鬤	nong4	nɔŋ22	1	
-懹	njong4	ȵɪ̯o̞ŋ22	1	
-懹	nong4	nɔŋ22	1	
+瀼	njong4	ȵɪ̯o̞ŋ22	1	推導音
+瀼	jong4	jɪ̯o̞ŋ22	1	推導音
+鬤	njong4	ȵɪ̯o̞ŋ22	1	推導音
+鬤	jong4	jɪ̯o̞ŋ22	1	推導音
+懹	njong4	ȵɪ̯o̞ŋ22	1	推導音
+懹	jong4	jɪ̯o̞ŋ22	1	推導音
 蕘	jiu4	jiu22		
 遶	jiu4	jiu22		
 鵀	njam4	ȵɐm22	1	
@@ -8890,7 +8892,7 @@ chara	jpp	ipa	alt_group	note
 鄀	njok9	ȵɪ̯o̞k2	1	
 鄀	jok9	jɪ̯o̞k2	1	
 焫	naak8	nak3		
-蒻	niok9	nɪ̯o̞k2		
+蒻	ngiok9	ŋɪ̯o̞k2		推導音
 爇	njiik9	ȵik2	1	
 爇	jiik9	jik2	1	
 洒	slai2	ɬɐi25	1	同「洗」字
