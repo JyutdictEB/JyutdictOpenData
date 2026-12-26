@@ -102,7 +102,7 @@ chara	jpp	ipa	alt_group	note
 甕	ung1	ʔʊŋ55		
 諷	fung2	fʊŋ25		
 鳳	fung4	fʊŋ22		
-啄	diok8	tɪ̯o̞k3		
+啄	diook8	tɪ̯o̞k3		
 竺	zuk7	ʦʊk5		
 禿	tuk7	tʰʊk5		
 犢	duk9	tʊk2		
@@ -298,7 +298,7 @@ chara	jpp	ipa	alt_group	note
 樁	zong1	ʦɔŋ55		
 撞	zong4	ʦɔŋ22		
 幢	zong4	ʦɔŋ22		
-雙	siong1	sɪ̯o̞ŋ55	1	
+雙	sioong1	sɪ̯o̞ŋ55	1	
 雙	song1	sɔŋ55	1	
 江	gong1	kɔŋ55		
 肛	gong1	kɔŋ55		
@@ -318,9 +318,9 @@ chara	jpp	ipa	alt_group	note
 蚌	pong5	pʰɔŋ13	1	
 巷	hong5	hɔŋ13	1	
 巷	hong4	hɔŋ22	1	
-桌	ciok8	ʦʰɪ̯o̞k3		
-琢	diok8	tɪ̯o̞k3		
-卓	ciok8	ʦʰɪ̯o̞k3		
+桌	ciook8	ʦʰɪ̯o̞k3		
+琢	diook8	tɪ̯o̞k3		
+卓	ciook8	ʦʰɪ̯o̞k3		
 擢	zok9	ʦɔk2		
 濁	zuk9	ʦʊk2		
 捉	zok8	ʦɔk3		
@@ -858,8 +858,8 @@ chara	jpp	ipa	alt_group	note
 儲	ci5	ʦʰi13		
 屠	tou4	tʰou22		
 著	zi3	ʦi33		顯著
-著	ziok8	ʦɪ̯o̞k3		著衫
-著	ziok9	ʦɪ̯o̞k2		著涼
+著	ziook8	ʦɪ̯o̞k3		著衫
+著	ziook9	ʦɪ̯o̞k2		著涼
 初	co1	ʦʰɔ55		
 鋤	co4	ʦʰɔ22		
 疏	so1	sɔ55		
@@ -877,7 +877,7 @@ chara	jpp	ipa	alt_group	note
 車	ce1	ʦʰɛ55		汽車
 據	gei1	kei55		拮据
 據	gei3	kei33		
-墟	hoi1	hɔi55		
+墟	hooi1	ho̞i55		
 魚	nji4	ȵi22	1	
 魚	ji4	ji22	1	
 漁	nji4	ȵi22	1	
@@ -929,8 +929,7 @@ chara	jpp	ipa	alt_group	note
 莒	gei2	kei25		
 舉	gei2	kei25		
 櫸	gei2	kei25		
-去	hoi3	hɔi33	1	
-去	hooi3	hoi33	1	
+去	hooi3	ho̞i33		
 禦	ji4	ji22		
 語	ji5	ji13		語文
 語	ji4	ji22		公語之故，且告之悔
@@ -2268,7 +2267,7 @@ chara	jpp	ipa	alt_group	note
 歇	hiik8	hik3		
 粵	jiik9	jik2		
 曰	jiik9	jik2	1	
-曰	jok8	jɪ̯o̞k3	1	
+曰	jok8	jɔk3	1	
 越	jiik9	jik2		
 髮	faak8	fak3		
 發	faak8	fak3		
@@ -2875,7 +2874,7 @@ chara	jpp	ipa	alt_group	note
 照	ziu3	ʦiu33		
 劭	siu4	siu22		
 邵	siu4	siu22		
-約	jok8	jɪ̯o̞k3		
+約	jook8	jɪ̯o̞k3		
 曜	jiu4	jiu22		
 耀	jiu4	jiu22		
 妙	miu4	miu22		
@@ -3004,7 +3003,7 @@ chara	jpp	ipa	alt_group	note
 鍋	vo1	ʋɔ55		
 歌	go1	kɔ55		
 戈	go1	kɔ55		
-戕	ciong4	ʦʰɪ̯o̞ŋ22		
+戕	cioong4	ʦʰɪ̯o̞ŋ22		
 迦	gaa1	ka55		
 軻	ko1	kʰɔ55		
 課	fo3	fɔ33		
@@ -3102,8 +3101,8 @@ chara	jpp	ipa	alt_group	note
 沙	saa1	sa55		
 遮	ze1	ʦɛ55		
 奢	ce1	ʦʰɛ55		文讀
-若	jok9	jɪ̯o̞k2	1	
-若	njok9	ȵɪ̯o̞k2	1	
+若	jook9	jɪ̯o̞k2	1	
+若	njook9	ȵɪ̯o̞k2	1	
 若	nje5	ȵɛ13	2	推導音。般若
 若	je5	jɛ13	2	推導音。般若
 加	gaa1	ka55		
@@ -3356,100 +3355,100 @@ chara	jpp	ipa	alt_group	note
 粕	paak8	pʰak3	1	
 粕	pok8	pʰɔk3	1	
 膊	bok8	pɔk3		
-娘	niong4	nɪ̯o̞ŋ22		文讀
-娘	niong1	nɪ̯o̞ŋ55		白讀
-糧	liong4	lɪ̯o̞ŋ22		
-量	liong4	lɪ̯o̞ŋ22		
+娘	nioong4	nɪ̯o̞ŋ22		文讀
+娘	nioong1	nɪ̯o̞ŋ55		白讀
+糧	lioong4	lɪ̯o̞ŋ22		
+量	lioong4	lɪ̯o̞ŋ22		
 蜋	long4	lɔŋ22		
-粱	liong4	lɪ̯o̞ŋ22		
-良	liong4	lɪ̯o̞ŋ22		
-涼	liong4	lɪ̯o̞ŋ22		
-梁	liong4	lɪ̯o̞ŋ22		
-蔣	ziong2	ʦɪ̯o̞ŋ25		
-將	ziong1	ʦɪ̯o̞ŋ55		將來
-將	ziong3	ʦɪ̯o̞ŋ33		將領
-漿	ziong1	ʦɪ̯o̞ŋ55		
-搶	ciong2	ʦʰɪ̯o̞ŋ25		
-鏘	ciong1	ʦʰɪ̯o̞ŋ55		
-槍	ciong1	ʦʰɪ̯o̞ŋ55		
-牆	ciong4	ʦʰɪ̯o̞ŋ22		
-薔	ciong4	ʦʰɪ̯o̞ŋ22		
-襄	sliong1	ɬɪ̯o̞ŋ55	1	
-襄	siong1	sɪ̯o̞ŋ55	1	
-湘	sliong1	ɬɪ̯o̞ŋ55	1	
-湘	siong1	sɪ̯o̞ŋ55	1	
-相	sliong1	ɬɪ̯o̞ŋ55	1	互相
-相	siong1	sɪ̯o̞ŋ55	1	互相
-相	sliong3	ɬɪ̯o̞ŋ33	2	相貌
-相	siong3	sɪ̯o̞ŋ33	2	相貌
-廂	sliong1	ɬɪ̯o̞ŋ55	1	
-廂	siong1	sɪ̯o̞ŋ55	1	
-箱	sliong1	ɬɪ̯o̞ŋ55	1	
-箱	siong1	sɪ̯o̞ŋ55	1	
-翔	ciong4	ʦʰɪ̯o̞ŋ22		
-祥	ciong4	ʦʰɪ̯o̞ŋ22		
-張	ziong1	ʦɪ̯o̞ŋ55		
-漲	ziong3	ʦɪ̯o̞ŋ33	1	
-漲	ziong2	ʦɪ̯o̞ŋ25	1	
-長	ciong4	ʦʰɪ̯o̞ŋ22		長久
-長	ziong2	ʦɪ̯o̞ŋ25		長大
-腸	ciong4	ʦʰɪ̯o̞ŋ22		
-場	ciong4	ʦʰɪ̯o̞ŋ22		
+粱	lioong4	lɪ̯o̞ŋ22		
+良	lioong4	lɪ̯o̞ŋ22		
+涼	lioong4	lɪ̯o̞ŋ22		
+梁	lioong4	lɪ̯o̞ŋ22		
+蔣	zioong2	ʦɪ̯o̞ŋ25		
+將	zioong1	ʦɪ̯o̞ŋ55		將來
+將	zioong3	ʦɪ̯o̞ŋ33		將領
+漿	zioong1	ʦɪ̯o̞ŋ55		
+搶	cioong2	ʦʰɪ̯o̞ŋ25		
+鏘	cioong1	ʦʰɪ̯o̞ŋ55		
+槍	cioong1	ʦʰɪ̯o̞ŋ55		
+牆	cioong4	ʦʰɪ̯o̞ŋ22		
+薔	cioong4	ʦʰɪ̯o̞ŋ22		
+襄	slioong1	ɬɪ̯o̞ŋ55	1	
+襄	sioong1	sɪ̯o̞ŋ55	1	
+湘	slioong1	ɬɪ̯o̞ŋ55	1	
+湘	sioong1	sɪ̯o̞ŋ55	1	
+相	slioong1	ɬɪ̯o̞ŋ55	1	互相
+相	sioong1	sɪ̯o̞ŋ55	1	互相
+相	slioong3	ɬɪ̯o̞ŋ33	2	相貌
+相	sioong3	sɪ̯o̞ŋ33	2	相貌
+廂	slioong1	ɬɪ̯o̞ŋ55	1	
+廂	sioong1	sɪ̯o̞ŋ55	1	
+箱	slioong1	ɬɪ̯o̞ŋ55	1	
+箱	sioong1	sɪ̯o̞ŋ55	1	
+翔	cioong4	ʦʰɪ̯o̞ŋ22		
+祥	cioong4	ʦʰɪ̯o̞ŋ22		
+張	zioong1	ʦɪ̯o̞ŋ55		
+漲	zioong3	ʦɪ̯o̞ŋ33	1	
+漲	zioong2	ʦɪ̯o̞ŋ25	1	
+長	cioong4	ʦʰɪ̯o̞ŋ22		長久
+長	zioong2	ʦɪ̯o̞ŋ25		長大
+腸	cioong4	ʦʰɪ̯o̞ŋ22		
+場	cioong4	ʦʰɪ̯o̞ŋ22		
 妝	zong1	ʦɔŋ55		
 莊	zong1	ʦɔŋ55		
 裝	zong1	ʦɔŋ55		
 創	cong3	ʦʰɔŋ33		
 瘡	cong1	ʦʰɔŋ55		
 床	cong4	ʦʰɔŋ22		
-霜	siong1	sɪ̯o̞ŋ55	1	
+霜	sioong1	sɪ̯o̞ŋ55	1	
 霜	song1	sɔŋ55	1	
-障	ziong3	ʦɪ̯o̞ŋ33		
-璋	ziong1	ʦɪ̯o̞ŋ55		
-樟	ziong1	ʦɪ̯o̞ŋ55		
-章	ziong1	ʦɪ̯o̞ŋ55		
-漳	ziong1	ʦɪ̯o̞ŋ55		
-彰	ziong1	ʦɪ̯o̞ŋ55		
-猖	ciong1	ʦʰɪ̯o̞ŋ55		
-倡	ciong1	ʦʰɪ̯o̞ŋ55		
-昌	ciong1	ʦʰɪ̯o̞ŋ55		
-菖	ciong1	ʦʰɪ̯o̞ŋ55		
-嘗	siong4	sɪ̯o̞ŋ22		
-常	siong4	sɪ̯o̞ŋ22		
-償	siong4	sɪ̯o̞ŋ22		
-徜	siong4	sɪ̯o̞ŋ22		
-尚	siong4	sɪ̯o̞ŋ22		
-裳	siong4	sɪ̯o̞ŋ22		
-商	siong1	sɪ̯o̞ŋ55		
-傷	siong1	sɪ̯o̞ŋ55		
+障	zioong3	ʦɪ̯o̞ŋ33		
+璋	zioong1	ʦɪ̯o̞ŋ55		
+樟	zioong1	ʦɪ̯o̞ŋ55		
+章	zioong1	ʦɪ̯o̞ŋ55		
+漳	zioong1	ʦɪ̯o̞ŋ55		
+彰	zioong1	ʦɪ̯o̞ŋ55		
+猖	cioong1	ʦʰɪ̯o̞ŋ55		
+倡	cioong1	ʦʰɪ̯o̞ŋ55		
+昌	cioong1	ʦʰɪ̯o̞ŋ55		
+菖	cioong1	ʦʰɪ̯o̞ŋ55		
+嘗	sioong4	sɪ̯o̞ŋ22		
+常	sioong4	sɪ̯o̞ŋ22		
+償	sioong4	sɪ̯o̞ŋ22		
+徜	sioong4	sɪ̯o̞ŋ22		
+尚	sioong4	sɪ̯o̞ŋ22		
+裳	sioong4	sɪ̯o̞ŋ22		
+商	sioong1	sɪ̯o̞ŋ55		
+傷	sioong1	sɪ̯o̞ŋ55		
 湯	tong1	tʰɔŋ55		
-攘	jong5	jɪ̯o̞ŋ13	1	
-攘	njong5	ȵɪ̯o̞ŋ13	1	
-鑲	sliong1	ɬɪ̯o̞ŋ55	1	
-鑲	siong1	sɪ̯o̞ŋ55	1	
-疆	giong1	kɪ̯o̞ŋ55		
-薑	giong1	kɪ̯o̞ŋ55		
-韁	giong1	kɪ̯o̞ŋ55		
-僵	giong1	kɪ̯o̞ŋ55		
+攘	joong5	jɪ̯o̞ŋ13	1	
+攘	njoong5	ȵɪ̯o̞ŋ13	1	
+鑲	slioong1	ɬɪ̯o̞ŋ55	1	
+鑲	sioong1	sɪ̯o̞ŋ55	1	
+疆	gioong1	kɪ̯o̞ŋ55		
+薑	gioong1	kɪ̯o̞ŋ55		
+韁	gioong1	kɪ̯o̞ŋ55		
+僵	gioong1	kɪ̯o̞ŋ55		
 框	kwaang1	kʷʰaŋ55		
 筐	kwaang1	kʷʰaŋ55		
-羌	giong1	kɪ̯o̞ŋ55		
+羌	gioong1	kɪ̯o̞ŋ55		
 眶	kwaang1	kʷʰaŋ55		
-鄉	hiong1	hɪ̯o̞ŋ55		
-香	hiong1	hɪ̯o̞ŋ55		
-鴦	jong1	jɪ̯o̞ŋ55		
-央	jong1	jɪ̯o̞ŋ55		
-殃	jong1	jɪ̯o̞ŋ55		
-秧	jong1	jɪ̯o̞ŋ55		
+鄉	hioong1	hɪ̯o̞ŋ55		
+香	hioong1	hɪ̯o̞ŋ55		
+鴦	joong1	jɪ̯o̞ŋ55		
+央	joong1	jɪ̯o̞ŋ55		
+殃	joong1	jɪ̯o̞ŋ55		
+秧	joong1	jɪ̯o̞ŋ55		
 王	vong4	ʋɔŋ22		
-揚	jong4	jɪ̯o̞ŋ22		
-詳	ciong4	ʦʰɪ̯o̞ŋ22		
-洋	jong4	jɪ̯o̞ŋ22		
-羊	jong4	jɪ̯o̞ŋ22		
-陽	jong4	jɪ̯o̞ŋ22		
-烊	jong4	jɪ̯o̞ŋ22		
-徉	jong4	jɪ̯o̞ŋ22		
-楊	jong4	jɪ̯o̞ŋ22		
-瘍	jong4	jɪ̯o̞ŋ22		
+揚	joong4	jɪ̯o̞ŋ22		
+詳	cioong4	ʦʰɪ̯o̞ŋ22		
+洋	joong4	jɪ̯o̞ŋ22		
+羊	joong4	jɪ̯o̞ŋ22		
+陽	joong4	jɪ̯o̞ŋ22		
+烊	joong4	jɪ̯o̞ŋ22		
+徉	joong4	jɪ̯o̞ŋ22		
+楊	joong4	jɪ̯o̞ŋ22		
+瘍	joong4	jɪ̯o̞ŋ22		
 肪	fong1	fɔŋ55		
 方	fong1	fɔŋ55		
 防	fong4	fɔŋ22		
@@ -3462,112 +3461,112 @@ chara	jpp	ipa	alt_group	note
 芒	mong1	mɔŋ55		芒果
 妨	fong4	fɔŋ22		
 芳	fong1	fɔŋ55		
-強	kiong4	kʰɪ̯o̞ŋ22		強壯
-強	kiong5	kʰɪ̯o̞ŋ13		勉強
+強	kioong4	kʰɪ̯o̞ŋ22		強壯
+強	kioong5	kʰɪ̯o̞ŋ13		勉強
 狂	kong4	kʰɔŋ22		
-兩	liong5	lɪ̯o̞ŋ13		
-兩	liong2	lɪ̯o̞ŋ25		
-獎	ziong2	ʦɪ̯o̞ŋ25		
-槳	ziong2	ʦɪ̯o̞ŋ25		
-想	sliong2	ɬɪ̯o̞ŋ25	1	
-想	siong2	sɪ̯o̞ŋ25	1	
-橡	ziong4	ʦɪ̯o̞ŋ22		
-像	ziong4	ʦɪ̯o̞ŋ22		
-象	ziong4	ʦɪ̯o̞ŋ22		
-仗	ziong4	ʦɪ̯o̞ŋ22		仗義
-仗	ziong3	ʦɪ̯o̞ŋ33		打仗
-杖	ziong4	ʦɪ̯o̞ŋ22		
-丈	ziong4	ʦɪ̯o̞ŋ22		文讀
-丈	ciong5	ʦʰɪ̯o̞ŋ13		白讀，用於親屬稱謂
+兩	lioong5	lɪ̯o̞ŋ13		
+兩	lioong2	lɪ̯o̞ŋ25		
+獎	zioong2	ʦɪ̯o̞ŋ25		
+槳	zioong2	ʦɪ̯o̞ŋ25		
+想	slioong2	ɬɪ̯o̞ŋ25	1	
+想	sioong2	sɪ̯o̞ŋ25	1	
+橡	zioong4	ʦɪ̯o̞ŋ22		
+像	zioong4	ʦɪ̯o̞ŋ22		
+象	zioong4	ʦɪ̯o̞ŋ22		
+仗	zioong4	ʦɪ̯o̞ŋ22		仗義
+仗	zioong3	ʦɪ̯o̞ŋ33		打仗
+杖	zioong4	ʦɪ̯o̞ŋ22		
+丈	zioong4	ʦɪ̯o̞ŋ22		文讀
+丈	cioong5	ʦʰɪ̯o̞ŋ13		白讀，用於親屬稱謂
 愴	cong3	ʦʰɔŋ33		
 爽	song2	sɔŋ25		
-掌	ziong2	ʦɪ̯o̞ŋ25		
+掌	zioong2	ʦɪ̯o̞ŋ25		
 敞	cong2	ʦʰɔŋ25		
 廠	cong2	ʦʰɔŋ25		
-上	siong5	sɪ̯o̞ŋ13		上課
-上	siong4	sɪ̯o̞ŋ22		上面
-賞	siong2	sɪ̯o̞ŋ25		
-壤	njong4	ȵɪ̯o̞ŋ22	1	推導音
-壤	njong5	ȵɪ̯o̞ŋ13	1	推導音
-壤	jong4	jɪ̯o̞ŋ22	2	習讀音
-壤	jong5	jɪ̯o̞ŋ13	2	習讀音
+上	sioong5	sɪ̯o̞ŋ13		上課
+上	sioong4	sɪ̯o̞ŋ22		上面
+賞	sioong2	sɪ̯o̞ŋ25		
+壤	njoong4	ȵɪ̯o̞ŋ22	1	推導音
+壤	njoong5	ȵɪ̯o̞ŋ13	1	推導音
+壤	joong4	jɪ̯o̞ŋ22	2	習讀音
+壤	joong5	jɪ̯o̞ŋ13	2	習讀音
 逛	gwaang4	kʷaŋ22		
-繈	kiong4	kʰɪ̯o̞ŋ22		
-繈	kiong5	kʰɪ̯o̞ŋ13		
+繈	kioong4	kʰɪ̯o̞ŋ22		
+繈	kioong5	kʰɪ̯o̞ŋ13		
 獷	gong2	kɔŋ25		
-仰	jong5	jɪ̯o̞ŋ13		
-嚮	hiong3	hɪ̯o̞ŋ33		
-響	hiong2	hɪ̯o̞ŋ25		
-饗	hiong2	hɪ̯o̞ŋ25		
+仰	joong5	jɪ̯o̞ŋ13		
+嚮	hioong3	hɪ̯o̞ŋ33		
+響	hioong2	hɪ̯o̞ŋ25		
+饗	hioong2	hɪ̯o̞ŋ25		
 枉	vong2	ʋɔŋ25		
 往	vong5	ʋɔŋ13		
-癢	jong5	jɪ̯o̞ŋ13		
-養	jong5	jɪ̯o̞ŋ13		
+癢	joong5	jɪ̯o̞ŋ13		
+養	joong5	jɪ̯o̞ŋ13		
 放	fong3	fɔŋ33		
 惘	mong5	mɔŋ13		
 網	mong5	mɔŋ13		
 仿	fong2	fɔŋ25		
 紡	fong2	fɔŋ25		
-釀	niong4	nɪ̯o̞ŋ22		
-亮	liong4	lɪ̯o̞ŋ22		
-掠	liok9	lɪ̯o̞k2		
-諒	liong4	lɪ̯o̞ŋ22		
-醬	ziong3	ʦɪ̯o̞ŋ33		
-匠	ziong3	ʦɪ̯o̞ŋ33		
-帳	ziong3	ʦɪ̯o̞ŋ33		
-脹	ziong3	ʦɪ̯o̞ŋ33		
-悵	ciong3	ʦʰɪ̯o̞ŋ33		
-暢	ciong3	ʦʰɪ̯o̞ŋ33		
+釀	nioong4	nɪ̯o̞ŋ22		
+亮	lioong4	lɪ̯o̞ŋ22		
+掠	liook9	lɪ̯o̞k2		
+諒	lioong4	lɪ̯o̞ŋ22		
+醬	zioong3	ʦɪ̯o̞ŋ33		
+匠	zioong3	ʦɪ̯o̞ŋ33		
+帳	zioong3	ʦɪ̯o̞ŋ33		
+脹	zioong3	ʦɪ̯o̞ŋ33		
+悵	cioong3	ʦʰɪ̯o̞ŋ33		
+暢	cioong3	ʦʰɪ̯o̞ŋ33		
 壯	zong3	ʦɔŋ33		
 狀	zong4	ʦɔŋ22		
-唱	ciong3	ʦʰɪ̯o̞ŋ33		
-向	hiong3	hɪ̯o̞ŋ33		
-讓	njong4	ȵɪ̯o̞ŋ22	1	
-讓	jong4	jɪ̯o̞ŋ22	1	
+唱	cioong3	ʦʰɪ̯o̞ŋ33		
+向	hioong3	hɪ̯o̞ŋ33		
+讓	njoong4	ȵɪ̯o̞ŋ22	1	
+讓	joong4	jɪ̯o̞ŋ22	1	
 況	kong3	kʰɔŋ33		
 旺	vong4	ʋɔŋ22		
-漾	jong4	jɪ̯o̞ŋ22		
+漾	joong4	jɪ̯o̞ŋ22		
 妄	mong5	mɔŋ13		
 忘	mong4	mɔŋ22		
 訪	fong2	fɔŋ25		
-略	liok9	lɪ̯o̞k2		
-雀	ziok8	ʦɪ̯o̞k3	1	
-雀	ciok8	ʦʰɪ̯o̞k3	1	
-爵	ziok8	ʦɪ̯o̞k3		
-鵲	ziok8	ʦɪ̯o̞k3		
-嚼	ziok8	ʦɪ̯o̞k3		
+略	liook9	lɪ̯o̞k2		
+雀	ziook8	ʦɪ̯o̞k3	1	
+雀	ciook8	ʦʰɪ̯o̞k3	1	
+爵	ziook8	ʦɪ̯o̞k3		
+鵲	ziook8	ʦɪ̯o̞k3		
+嚼	ziook8	ʦɪ̯o̞k3		
 嚼	ziaau4	ʦɪ̯au22	2	白讀
 嚼	ziau4	ʦɪ̯ɐu22	2	白讀
 嚼	njaai3	ȵai33		訓讀：咀嚼
-削	sliok8	ɬɪ̯o̞k3	1	
-削	siok8	sɪ̯o̞k3	1	
-酌	ziok8	ʦɪ̯o̞k3		
-灼	ziok8	ʦɪ̯o̞k3		
-勺	ziok8	ʦɪ̯o̞k3		
-綽	ciok8	ʦʰɪ̯o̞k3		
-爍	siok8	sɪ̯o̞k3		
+削	sliook8	ɬɪ̯o̞k3	1	
+削	siook8	sɪ̯o̞k3	1	
+酌	ziook8	ʦɪ̯o̞k3		
+灼	ziook8	ʦɪ̯o̞k3		
+勺	ziook8	ʦɪ̯o̞k3		
+綽	ciook8	ʦʰɪ̯o̞k3		
+爍	siook8	sɪ̯o̞k3		
 溺	nik9	nɪk2		
 溺	niu4	niu22		
-箬	jok9	jɪ̯o̞k2		
-弱	ngiok9	ŋɪ̯o̞k2		
-腳	giok8	kɪ̯o̞k3		
-卻	kiok8	kʰɪ̯o̞k3		
-瘧	niok9	nɪ̯o̞k2		
-瘧	ngiok9	ŋɪ̯o̞k2		推導音
-虐	niok9	nɪ̯o̞k2		
-虐	ngiok9	ŋɪ̯o̞k2		習讀音
-謔	niok9	nɪ̯o̞k2		
-謔	ngiok9	ŋɪ̯o̞k2		推導音
-躍	jok9	jɪ̯o̞k2	1	
-躍	jok8	jɪ̯o̞k3	1	
-藥	jok9	jɪ̯o̞k2		
-鑰	jok9	jɪ̯o̞k2		
+箬	jook9	jɪ̯o̞k2		
+弱	ngiook9	ŋɪ̯o̞k2		
+腳	giook8	kɪ̯o̞k3		
+卻	kiook8	kʰɪ̯o̞k3		
+瘧	niook9	nɪ̯o̞k2		
+瘧	ngiook9	ŋɪ̯o̞k2		推導音
+虐	niook9	nɪ̯o̞k2		
+虐	ngiook9	ŋɪ̯o̞k2		習讀音
+謔	niook9	nɪ̯o̞k2		
+謔	ngiook9	ŋɪ̯o̞k2		推導音
+躍	jook9	jɪ̯o̞k2	1	
+躍	jook8	jɪ̯o̞k3	1	
+藥	jook9	jɪ̯o̞k2		
+鑰	jook9	jɪ̯o̞k2		
 獰	ning4	nɪŋ22		
 趟	tong3	tʰɔŋ33		
 瞠	caang1	ʦʰaŋ55		
 盯	ding1	tɪŋ55		
 澄	cing4	ʦʰɪŋ22		
-鎗	ciong1	ʦʰɪ̯o̞ŋ55		
+鎗	cioong1	ʦʰɪ̯o̞ŋ55		
 崢	zang1	ʦɐŋ55		
 牲	sang1	sɐŋ55		
 笙	sang1	sɐŋ55		
@@ -4642,7 +4641,7 @@ chara	jpp	ipa	alt_group	note
 歹	daai2	tai25		
 圳	zang3	ʦɐŋ33		
 劍	gim3	kim33		
-享	hiong2	hɪ̯o̞ŋ25		
+享	hioong2	hɪ̯o̞ŋ25		
 踩	caai2	ʦʰai25		文讀
 踩	njaai2	ȵai25		白讀
 踮	dim3	tim33		
@@ -4718,7 +4717,7 @@ chara	jpp	ipa	alt_group	note
 擤	sang3	sɐŋ33	1	
 擦	caak8	ʦʰak3		
 嚕	lou1	lou55		
-嚐	siong4	sɪ̯o̞ŋ22		
+嚐	sioong4	sɪ̯o̞ŋ22		
 擱	gok8	kɔk3		
 嚎	hou4	hou22		
 擂	lui4	lui22		
@@ -4768,7 +4767,7 @@ chara	jpp	ipa	alt_group	note
 腺	sliing3	ɬiŋ33	1	
 腺	siing3	siŋ33	1	
 槓	gong3	kɔŋ33		
-輛	liong2	lɪ̯o̞ŋ25		
+輛	lioong2	lɪ̯o̞ŋ25		
 騙	piing3	pʰiŋ33		
 筷	faai3	fai33		
 惦	dim3	tim33		
@@ -4796,8 +4795,8 @@ chara	jpp	ipa	alt_group	note
 嗶	biik7	pik5	1	擬聲字
 嗎	maa1	ma55		助詞
 嗎	maa5	ma13		嗎啡
-嗆	ciong1	ʦʰɪ̯o̞ŋ55		食急氣逆
-嗆	ciong3	ʦʰɪ̯o̞ŋ33		嗆鼻
+嗆	cioong1	ʦʰɪ̯o̞ŋ55		食急氣逆
+嗆	cioong3	ʦʰɪ̯o̞ŋ33		嗆鼻
 嗅	cau3	ʦʰɐu33		
 齣	cak7	ʦʰɐk5		
 嗓	song2	sɔŋ25		
@@ -4815,7 +4814,7 @@ chara	jpp	ipa	alt_group	note
 烹	paang1	pʰaŋ55		
 塌	taap8	tʰap3		
 膛	tong4	tʰɔŋ22		
-篛	ngiok9	ŋɪ̯o̞k2		推導音
+篛	ngiook9	ŋɪ̯o̞k2		推導音
 辣	laak9	lak2		文讀
 辣	laak8	lak3		白讀
 匆	cung1	ʦʰʊŋ55		
@@ -4897,7 +4896,7 @@ chara	jpp	ipa	alt_group	note
 螞	maa5	ma13		
 艙	cong1	ʦʰɔŋ55		
 你	nei5	nei13		
-樣	jong4	jɪ̯o̞ŋ22		
+樣	joong4	jɪ̯o̞ŋ22		
 僞	ngai4	ŋɐi22		
 票	piu3	pʰiu33		
 祂	taa1	tʰa55		
@@ -4910,9 +4909,9 @@ chara	jpp	ipa	alt_group	note
 癒	ji4	ji22		
 蠕	ji4	ji22		
 蠔	hou4	hou22		
-嫦	siong4	sɪ̯o̞ŋ22		
+嫦	sioong4	sɪ̯o̞ŋ22		
 嫻	haang4	haŋ22		
-倆	liong5	lɪ̯o̞ŋ13		
+倆	lioong5	lɪ̯o̞ŋ13		
 橛	kiik8	kʰik3		木橛子
 橛	kek7	kʰi̯ɛk5		量詞
 倘	tong2	tʰɔŋ25		
@@ -4937,14 +4936,14 @@ chara	jpp	ipa	alt_group	note
 腮	sloi1	ɬɔi55	1	
 腮	soi1	sɔi55	1	
 簽	cim1	ʦʰim55		
-嚷	jong4	jɪ̯o̞ŋ22		
-嚷	jong5	jɪ̯o̞ŋ13		
+嚷	joong4	jɪ̯o̞ŋ22		
+嚷	joong5	jɪ̯o̞ŋ13		
 媳	slik7	ɬɪk5	1	
 媳	sik7	sɪk5	1	
 賠	pui4	pʰui22		
-窗	cioong1	ʦʰioŋ55	1	
+窗	ciooong1	ʦʰiɔoŋ55	1	
 窗	cong1	ʦʰɔŋ55	1	
-賬	ziong3	ʦɪ̯o̞ŋ33		
+賬	zioong3	ʦɪ̯o̞ŋ33		
 賺	zaang4	ʦaŋ22		
 做	zou4	ʦou22	1	
 做	zou3	ʦou33	1	
@@ -4985,7 +4984,7 @@ chara	jpp	ipa	alt_group	note
 吊	diu3	tiu33		
 吆	jiu1	jiu55		文讀
 吆	iau1	ʔɪ̯ɐu55		白讀
-晌	hiong2	hɪ̯o̞ŋ25		
+晌	hioong2	hɪ̯o̞ŋ25		
 曬	saai3	sai33		
 壩	baa3	pa33		
 晰	slik7	ɬɪk5	1	
@@ -4998,7 +4997,7 @@ chara	jpp	ipa	alt_group	note
 爺	je4	jɛ22		
 葡	pou4	pʰou22		
 嬸	sam2	sɐm25		
-蟑	ziong1	ʦɪ̯o̞ŋ55		
+蟑	zioong1	ʦɪ̯o̞ŋ55		
 錳	maang5	maŋ13	1	
 錳	mang5	mɐŋ13	1	
 垃	laap9	lap2		
@@ -5010,7 +5009,7 @@ chara	jpp	ipa	alt_group	note
 哎	aai1	ʔai55		
 菇	gu1	ku55		
 潑	puuk8	pʰuk3		
-戳	ciok8	ʦʰɪ̯o̞k3	1	
+戳	ciook8	ʦʰɪ̯o̞k3	1	
 戳	cok8	ʦʰɔk3	1	
 鵪	am1	ʔɐm55		
 裙	kwang4	kʷʰɐŋ22		
@@ -5038,7 +5037,7 @@ chara	jpp	ipa	alt_group	note
 托	tok8	tʰɔk3		
 硓	lou5	lou13		
 蚜	ngaa4	ŋa22		
-氧	jong5	jɪ̯o̞ŋ13		
+氧	joong5	jɪ̯o̞ŋ13		
 氯	luk9	lʊk2		
 氫	hing1	hɪŋ55		
 煉	liing4	liŋ22		
@@ -5046,7 +5045,7 @@ chara	jpp	ipa	alt_group	note
 煮	zi2	ʦi25		
 饃	mo4	mɔ22	1	
 饃	mok9	mɔk2	1	
-剁	diok8	tɪ̯o̞k3		
+剁	diook8	tɪ̯o̞k3		
 垛	do2	tɔ25		
 腡	lo4	lɔ22		
 瘰	lo2	lɔ25		
@@ -5440,19 +5439,19 @@ chara	jpp	ipa	alt_group	note
 糠	hong1	hɔŋ55		
 囥	kong3	kʰɔŋ33		
 鄂	ngok9	ŋɔk2		
-鯗	sliong2	ɬɪ̯o̞ŋ25	1	
-鯗	siong2	sɪ̯o̞ŋ25	1	
+鯗	slioong2	ɬɪ̯o̞ŋ25	1	
+鯗	sioong2	sɪ̯o̞ŋ25	1	
 牀	cong4	ʦʰɔŋ22		
-孀	siong1	sɪ̯o̞ŋ55		
-瘴	ziong3	ʦɪ̯o̞ŋ33		
-焯	ciok8	ʦʰɪ̯o̞k3	1	
+孀	sioong1	sɪ̯o̞ŋ55		
+瘴	zioong3	ʦɪ̯o̞ŋ33		
+焯	ciook8	ʦʰɪ̯o̞k3	1	
 焯	cok8	ʦʰɔk3	1	
-餉	hiong2	hɪ̯o̞ŋ25		
-芍	ziok8	ʦɪ̯o̞k3		
+餉	hioong2	hɪ̯o̞ŋ25		
+芍	ziook8	ʦɪ̯o̞k3		
 瓤	nong4	nɔŋ22		
-礓	giong1	kɪ̯o̞ŋ55		
+礓	gioong1	kɪ̯o̞ŋ55		
 鉻	gok8	kɔk3		
-恙	jong4	jɪ̯o̞ŋ22		
+恙	joong4	jɪ̯o̞ŋ22		
 桄	gong1	kɔŋ55		
 藿	kok8	kʰɔk3		
 劐	vok9	ʋɔk2		
@@ -5465,7 +5464,7 @@ chara	jpp	ipa	alt_group	note
 籰	vok9	ʋɔk2		
 肨	pong3	pʰɔŋ33		
 攮	nong5	nɔŋ13		
-涿	diok8	tɪ̯o̞k3		
+涿	diook8	tɪ̯o̞k3		
 噇	cong4	ʦʰɔŋ22		
 豇	gong1	kɔŋ55		
 耩	gong2	kɔŋ25		
@@ -5544,7 +5543,7 @@ chara	jpp	ipa	alt_group	note
 焊	hong4	hɔŋ22	1	
 鉢	buuk8	puk3		
 黢	cak7	ʦʰɐk5		
-繮	giong1	kɪ̯o̞ŋ55		
+繮	gioong1	kɪ̯o̞ŋ55		
 喫	hiak8	hɪ̯ɐk3		
 璦	oi3	ʔɔi33		
 曖	oi2	ʔɔi25		
@@ -5570,8 +5569,8 @@ chara	jpp	ipa	alt_group	note
 舶	paak8	pʰak3	1	
 舶	bok9	pɔk2	1	
 逋	bou1	pou55		
-娼	ciong1	ʦʰɪ̯o̞ŋ55		
-鯧	ciong1	ʦʰɪ̯o̞ŋ55		
+娼	cioong1	ʦʰɪ̯o̞ŋ55		
+鯧	cioong1	ʦʰɪ̯o̞ŋ55		
 搐	cuk7	ʦʰʊk5		
 黜	cak7	ʦʰɐk5		
 捶	cui4	ʦʰui22		
@@ -5687,7 +5686,7 @@ chara	jpp	ipa	alt_group	note
 鋰	lei5	lei13		
 醴	lai5	lɐi13		
 鰱	liing4	liŋ22		
-踉	liong4	lɪ̯o̞ŋ22		
+踉	lioong4	lɪ̯o̞ŋ22		
 獠	liu4	liu22		
 鐐	liu4	liu22		
 鬣	liik9	lik2		
@@ -5826,8 +5825,8 @@ chara	jpp	ipa	alt_group	note
 胭	jiing1	jiŋ55		
 湮	jiing1	jiŋ55		
 饜	jim3	jim33		
-泱	jong1	jɪ̯o̞ŋ55		
-鞅	jong1	jɪ̯o̞ŋ55		
+泱	joong1	jɪ̯o̞ŋ55		
+鞅	joong1	jɪ̯o̞ŋ55		
 爻	ngaau4	ŋau22		
 彝	ji4	ji22		
 弈	jik9	jɪk2		
@@ -5903,8 +5902,8 @@ chara	jpp	ipa	alt_group	note
 么	jiu1	jiu55		
 蓴	sang4	sɐŋ22		推導音，蓴菜
 蓴	tiing4	tʰiŋ22		推導音，蒲穗謂之蓴
-穰	njong4	ȵɪ̯o̞ŋ22	1	推導音
-穰	jong4	jɪ̯o̞ŋ22	1	推導音
+穰	njoong4	ȵɪ̯o̞ŋ22	1	推導音
+穰	joong4	jɪ̯o̞ŋ22	1	推導音
 穰	nong4	nɔŋ22		瓜、果内部可食的部分。通「瓤」
 榷	kok8	kʰɔk3		推導音
 鋥	caang3	ʦʰaŋ33		推導音
@@ -6219,10 +6218,10 @@ chara	jpp	ipa	alt_group	note
 磉	song2	sɔŋ25	1	推導音
 閌	kong3	kʰɔŋ33		推導音
 蠚	hok8	hɔk3		蟲行毒亦作蠚
-奬	ziong2	ʦɪ̯o̞ŋ25		
-墻	ciong4	ʦʰɪ̯o̞ŋ22		
-㪕	ciok8	ʦʰɪ̯o̞k3		推導音；奪取物
-尙	siong4	sɪ̯o̞ŋ22		
+奬	zioong2	ʦɪ̯o̞ŋ25		
+墻	cioong4	ʦʰɪ̯o̞ŋ22		
+㪕	ciook8	ʦʰɪ̯o̞k3		推導音；奪取物
+尙	sioong4	sɪ̯o̞ŋ22		
 䭚	cong4	ʦʰɔŋ22		
 卽	zik7	ʦɪk5		
 値	zik9	ʦɪk2		
@@ -6338,8 +6337,8 @@ chara	jpp	ipa	alt_group	note
 岬	gaap8	kap3		
 鉀	gaap8	kap3		
 縑	gim1	kim55		
-犟	kiong5	kʰɪ̯o̞ŋ13	1	
-犟	giong4	kɪ̯o̞ŋ22	1	
+犟	kioong5	kʰɪ̯o̞ŋ13	1	
+犟	gioong4	kɪ̯o̞ŋ22	1	
 伻	ping1	pʰɪŋ55	1	推導音
 伻	ping4	pʰɪŋ22	1	推導音
 挷	bong1	pɔŋ55		
@@ -6446,7 +6445,7 @@ chara	jpp	ipa	alt_group	note
 驂	caam1	ʦʰam55		推導音
 憯	caam2	ʦʰam25		推導音
 鶬	cong1	ʦʰɔŋ55		推導音；〔鶬鶊〕也作「倉庚」。鳥名。即黃鸝
-鶬	ciong1	ʦʰɪ̯o̞ŋ55		推導音；〔鶬鶬〕也作「鏘鏘」,金屬撞擊聲；金飾貌
+鶬	cioong1	ʦʰɪ̯o̞ŋ55		推導音；〔鶬鶬〕也作「鏘鏘」,金屬撞擊聲；金飾貌
 艚	cou4	ʦʰou22		
 艸	cou2	ʦʰou25		
 肏	caau3	ʦʰau33		推導音
@@ -6553,7 +6552,7 @@ chara	jpp	ipa	alt_group	note
 癘	lai4	lɐi22		
 櫟	lik7	lɪk5	1	
 櫟	lik9	lɪk2	1	
-櫟	jok9	jɪ̯o̞k2		櫟陽
+櫟	jook9	jɪ̯o̞k2		櫟陽
 儷	lai4	lɐi22		
 癧	lik9	lɪk2		
 蒞	lei4	lei22		
@@ -6588,17 +6587,16 @@ chara	jpp	ipa	alt_group	note
 嘽	taang1	tʰaŋ55		嘽嘽；嘽緩
 嵼	caang2	ʦʰaŋ25		
 䠨	cim3	ʦʰim33		
-倀	ciong1	ʦʰɪ̯o̞ŋ55		
-閶	ciong1	ʦʰɪ̯o̞ŋ55		
-䱽	ciong1	ʦʰɪ̯o̞ŋ55	1	
-䱽	cong1	ʦʰɔŋ55	1	
-裮	ciong1	ʦʰɪ̯o̞ŋ55		
-萇	ciong4	ʦʰɪ̯o̞ŋ22		
-鱨	siong4	sɪ̯o̞ŋ22		
+倀	cioong1	ʦʰɪ̯o̞ŋ55		
+閶	cioong1	ʦʰɪ̯o̞ŋ55		
+䱽	cong1	ʦʰɔŋ55		
+裮	cioong1	ʦʰɪ̯o̞ŋ55		
+萇	cioong4	ʦʰɪ̯o̞ŋ22		
+鱨	sioong4	sɪ̯o̞ŋ22		
 厂	hong3	hɔŋ33		山邊可住人之岩洞；部首
 𢠵	cong2	ʦʰɔŋ25		
-鬯	ciong3	ʦʰɪ̯o̞ŋ33		
-韔	ciong3	ʦʰɪ̯o̞ŋ33		
+鬯	cioong3	ʦʰɪ̯o̞ŋ33		
+韔	cioong3	ʦʰɪ̯o̞ŋ33		
 弨	ciu1	ʦʰiu55		
 鼂	ciu4	ʦʰiu22		姓。同「晁」
 鼂	ziu1	ʦiu55		通「 朝 」，早晨
@@ -6676,7 +6674,7 @@ chara	jpp	ipa	alt_group	note
 䚎	zong1	ʦɔŋ55	1	
 䚎	cong1	ʦʰɔŋ55	1	
 莨	long4	lɔŋ22		莨尾
-莨	liong4	lɪ̯o̞ŋ22		薯莨
+莨	lioong4	lɪ̯o̞ŋ22		薯莨
 蓼	liu5	liu13		植物名。蓼科蓼属，一年生草本
 蓼	luk9	lʊk2		長大的樣子
 撂	liu1	liu55		
@@ -6803,11 +6801,11 @@ chara	jpp	ipa	alt_group	note
 扦	ciing1	ʦʰiŋ55		
 鈐	kim4	kʰim22		
 箝	kiam4	kʰɪ̯ɐm22		
-戧	ciong3	ʦʰɪ̯o̞ŋ33		支撑；在器物圖案上填金
-戧	ciong1	ʦʰɪ̯o̞ŋ55		(1)逆、不順 (2)意見牴觸、不合
-嬙	ciong4	ʦʰɪ̯o̞ŋ22		
-羥	kiong5	kʰɪ̯o̞ŋ13		
-蹌	ciong3	ʦʰɪ̯o̞ŋ33		踉蹌
+戧	cioong3	ʦʰɪ̯o̞ŋ33		支撑；在器物圖案上填金
+戧	cioong1	ʦʰɪ̯o̞ŋ55		(1)逆、不順 (2)意見牴觸、不合
+嬙	cioong4	ʦʰɪ̯o̞ŋ22		
+羥	kioong5	kʰɪ̯o̞ŋ13		
+蹌	cioong3	ʦʰɪ̯o̞ŋ33		踉蹌
 橇	hiu1	hiu55		
 嶠	kiu4	kʰiu22		
 嶠	giu4	kiu22		
@@ -6840,13 +6838,13 @@ chara	jpp	ipa	alt_group	note
 炔	kiik8	kʰik3		
 闋	kiik8	kʰik3		
 逡	cang1	ʦʰɐŋ55		
-禳	njong4	ȵɪ̯o̞ŋ22	1	推導音
-禳	jong4	jɪ̯o̞ŋ22	1	推導音
+禳	njoong4	ȵɪ̯o̞ŋ22	1	推導音
+禳	joong4	jɪ̯o̞ŋ22	1	推導音
 嬈	jiu4	jiu22		
 荏	jam5	jɐm13	1	推導音
 荏	njam5	ȵɐm13	1	推導音
 濡	ji4	ji22		推導音
-偌	jok9	jɪ̯o̞k2		推導音
+偌	jook9	jɪ̯o̞k2		推導音
 仨	slaam1	ɬam55	1	
 仨	saam1	sam55	1	
 颯	saap8	sap3		
@@ -6868,7 +6866,7 @@ chara	jpp	ipa	alt_group	note
 鄯	siing4	siŋ22		
 嬗	siing4	siŋ22		
 鱔	siing5	siŋ13		
-殤	siong1	sɪ̯o̞ŋ55		
+殤	sioong1	sɪ̯o̞ŋ55		
 筲	saau1	sau55		
 艄	saau1	sau55		
 猞	se3	sɛ33		
@@ -6887,8 +6885,8 @@ chara	jpp	ipa	alt_group	note
 澍	si4	si22		
 吮	sang5	sɐŋ13	1	
 吮	siing5	siŋ13	1	
-妁	ziok8	ʦɪ̯o̞k3		
-鑠	siok8	sɪ̯o̞k3		
+妁	ziook8	ʦɪ̯o̞k3		
+鑠	siook8	sɪ̯o̞k3		
 螄	si1	si55		
 鍶	si1	si55		
 汜	ci5	ʦʰi13		
@@ -6997,8 +6995,8 @@ chara	jpp	ipa	alt_group	note
 癇	haang4	haŋ22		推導音，本讀
 癇	gaang2	kaŋ25		習讀，癲癇
 蜆	hiing2	hiŋ25		
-驤	sliong1	ɬɪ̯o̞ŋ55	1	
-驤	siong1	sɪ̯o̞ŋ55	1	
+驤	slioong1	ɬɪ̯o̞ŋ55	1	
+驤	sioong1	sɪ̯o̞ŋ55	1	
 梟	hiu1	hiu55		
 嘵	hiu1	hiu55		
 鴞	hiu1	hiu55		
@@ -7036,7 +7034,7 @@ chara	jpp	ipa	alt_group	note
 洫	kik7	kʰɪk5		
 蓿	sang3	sɐŋ33	1	
 蓿	sluk7	ɬʊk5	1	
-噱	kiok8	kʰɪ̯o̞k3		
+噱	kiook8	kʰɪ̯o̞k3		
 蕁	cam4	ʦʰɐm22		
 峋	slang4	ɬɐŋ22	1	
 峋	suk7	sʊk5	1	
@@ -7057,10 +7055,10 @@ chara	jpp	ipa	alt_group	note
 唁	jiing4	jiŋ22		
 灩	jim4	jim22		
 贗	ngaang4	ŋaŋ22		
-暘	jong4	jɪ̯o̞ŋ22		
-煬	jong4	jɪ̯o̞ŋ22		
-佯	jong4	jɪ̯o̞ŋ22		
-怏	jong3	jɪ̯o̞ŋ33		
+暘	joong4	jɪ̯o̞ŋ22		
+煬	joong4	jɪ̯o̞ŋ22		
+佯	joong4	jɪ̯o̞ŋ22		
+怏	joong3	jɪ̯o̞ŋ33		
 徭	jiu4	jiu22		
 繇	jiu4	jiu22		勞役，通「徭」
 繇	zau4	ʦɐu22		古代占卜的文辭
@@ -7134,8 +7132,8 @@ chara	jpp	ipa	alt_group	note
 旃	ziing1	ʦiŋ55		
 譫	zim1	ʦim55		
 霑	zim1	ʦim55		
-嶂	ziong3	ʦɪ̯o̞ŋ33		
-幛	ziong3	ʦɪ̯o̞ŋ33		
+嶂	zioong3	ʦɪ̯o̞ŋ33		
+幛	zioong3	ʦɪ̯o̞ŋ33		
 鍺	ze2	ʦɛ25		
 柘	ze3	ʦɛ33		
 鷓	ze3	ʦɛ33		
@@ -7159,16 +7157,16 @@ chara	jpp	ipa	alt_group	note
 顓	ziing1	ʦiŋ55		
 囀	ziing2	ʦiŋ25		
 饌	zaang4	ʦaŋ22		
-斫	ziok8	ʦɪ̯o̞k3		
+斫	ziook8	ʦɪ̯o̞k3		
 貲	zi1	ʦi55		
 淄	zi1	ʦi55		
 齜	zi1	ʦi55		
 鏃	zuk9	ʦʊk2		
 祚	zou4	ʦou22		
 唑	zo4	ʦɔ22		
-着	ziok9	ʦɪ̯o̞k2		着火
-着	ziok8	ʦɪ̯o̞k3		着衫
-獐	ziong1	ʦɪ̯o̞ŋ55		
+着	ziook9	ʦɪ̯o̞k2		着火
+着	ziook8	ʦɪ̯o̞k3		着衫
+獐	zioong1	ʦɪ̯o̞ŋ55		
 羣	kwang4	kʷʰɐŋ22		
 傖	cong1	ʦʰɔŋ55		
 瀣	haai4	hai22		
@@ -7206,7 +7204,7 @@ chara	jpp	ipa	alt_group	note
 哌	paai3	pʰai33		
 巰	kau4	kʰɐu22		
 酞	taai3	tʰai33		
-熵	siong1	sɪ̯o̞ŋ55		
+熵	sioong1	sɪ̯o̞ŋ55		
 醣	tong4	tʰɔŋ22		
 吡	bei2	pei25	1	
 吡	pei2	pʰei25	1	
@@ -7230,7 +7228,7 @@ chara	jpp	ipa	alt_group	note
 謖	suk7	sʊk5	1	
 謖	sluk7	ɬʊk5	1	
 坌	bang4	pɐŋ22		
-圩	hoi1	hɔi55		同「墟」
+圩	hooi1	ho̞i55		同「墟」
 圩	vai4	ʋɐi22		築圩防水；圩防
 垸	jiing4	jiŋ22		垸子
 垸	vuung4	ʋuŋ22		用漆摻合骨灰塗抹器物
@@ -7242,7 +7240,7 @@ chara	jpp	ipa	alt_group	note
 艿	njing4	ȵɪŋ22	3	亂草;雜草
 艿	jing4	jɪŋ22	3	亂草;雜草
 藶	lik9	lɪk2		
-薌	hiong1	hɪ̯o̞ŋ55		
+薌	hioong1	hɪ̯o̞ŋ55		
 菘	slung1	ɬʊŋ55	1	
 菘	sung1	sʊŋ55	1	
 菪	dong4	tɔŋ22		
@@ -7304,13 +7302,13 @@ chara	jpp	ipa	alt_group	note
 玳	doi4	tɔi22		
 珧	jiu4	jiu22		
 棹	zaau4	ʦau22		船桨
-棹	ciok8	ʦʰɪ̯o̞k3		可放置東西的家具，同「桌」
+棹	ciook8	ʦʰɪ̯o̞k3		可放置東西的家具，同「桌」
 棰	cui4	ʦʰui22		
 榘	gei2	kei25		
 槭	cik7	ʦʰɪk5	1	
 槭	cuk7	ʦʰʊk5	1	
 槭	saak8	sak3		樹葉凋零的樣子：蕭槭
-檣	ciong4	ʦʰɪ̯o̞ŋ22		
+檣	cioong4	ʦʰɪ̯o̞ŋ22		
 楂	zaa1	ʦa55		
 櫞	jiing4	jiŋ22		
 珥	nji5	ȵi13	1	
@@ -7421,7 +7419,7 @@ chara	jpp	ipa	alt_group	note
 冚	kam2	kʰɐm25		方言，盖
 墈	ham3	hɐm33		
 詈	lei4	lei22		
-魎	liong5	lɪ̯o̞ŋ13		
+魎	lioong5	lɪ̯o̞ŋ13		
 泠	ling4	lɪŋ22		
 艫	lou4	lou22		
 孌	liing2	liŋ25		
@@ -7467,8 +7465,8 @@ chara	jpp	ipa	alt_group	note
 犉	sang4	sɐŋ22		推導音
 踳	cang2	ʦʰɐŋ25	1	推導音
 踳	ciing2	ʦʰiŋ25	1	推導音
-踔	ciok8	ʦʰɪ̯o̞k3		推導音
-辵	ciok8	ʦʰɪ̯o̞k3		推導音
+踔	ciook8	ʦʰɪ̯o̞k3		推導音
+辵	ciook8	ʦʰɪ̯o̞k3		推導音
 歠	ziik8	ʦik3		文讀，推導音
 歠	cwe1	ʦʰʷɛ55		白讀，或爲借字，同「啜」，｛大吃一餐｝之意，借自遂城黎話
 骴	ci1	ʦʰi55		
@@ -7586,7 +7584,7 @@ chara	jpp	ipa	alt_group	note
 彫	diu1	tiu55		
 琱	diu1	tiu55		
 扚	dik7	tɪk5		提拿
-扚	jok9	jɪ̯o̞k2		手指節紋
+扚	jook9	jɪ̯o̞k2		手指節紋
 扚	diu2	tiu25		疾擊
 扚	lik9	lɪk2		按壓
 窵	diu3	tiu33		
@@ -7966,7 +7964,7 @@ chara	jpp	ipa	alt_group	note
 殛	gik7	kɪk5		
 戢	cap7	ʦʰɐp5		
 踖	zik7	ʦɪk5		践踏
-踖	ciok8	ʦʰɪ̯o̞k3		馬跑得很快的樣子
+踖	ciook8	ʦʰɪ̯o̞k3		馬跑得很快的樣子
 鶺	ziak8	ʦɪ̯ɐk3		
 濈	cap7	ʦʰɐp5		
 蹐	ziak8	ʦɪ̯ɐk3		
@@ -8029,12 +8027,12 @@ chara	jpp	ipa	alt_group	note
 楗	giing4	kiŋ22	1	
 楗	giing3	kiŋ33	1	
 諓	ziing4	ʦiŋ22		
-螿	ziong1	ʦɪ̯o̞ŋ55		
-橿	giong1	kɪ̯o̞ŋ55		
-殭	giong1	kɪ̯o̞ŋ55		
-䗵	giong1	kɪ̯o̞ŋ55		
+螿	zioong1	ʦɪ̯o̞ŋ55		
+橿	gioong1	kɪ̯o̞ŋ55		
+殭	gioong1	kɪ̯o̞ŋ55		
+䗵	gioong1	kɪ̯o̞ŋ55		
 洚	gong3	kɔŋ33		
-糨	giong4	kɪ̯o̞ŋ22		
+糨	gioong4	kɪ̯o̞ŋ22		
 艽	kau4	kʰɐu22		
 胶	gaau1	kau55		
 膲	ziu1	ʦiu55		
@@ -8060,7 +8058,7 @@ chara	jpp	ipa	alt_group	note
 噭	giu3	kiu33		
 𥡱	ziu3	ʦiu33		
 藠	kiu2	kʰiu25		
-皭	ziok9	ʦɪ̯o̞k2		
+皭	ziook9	ʦɪ̯o̞k2		
 皭	ziu3	ʦiu33		
 喈	gaai1	kai55		
 湝	gaai1	kai55		
@@ -8146,7 +8144,7 @@ chara	jpp	ipa	alt_group	note
 罥	giing3	kiŋ33		
 獧	giing3	kiŋ33		
 羂	giing3	kiŋ33		
-屩	giok8	kɪ̯o̞k3		
+屩	giook8	kɪ̯o̞k3		
 亅	kiik8	kʰik3		
 夬	gwaai3	kʷai33		
 玦	kiik8	kʰik3		
@@ -8161,7 +8159,7 @@ chara	jpp	ipa	alt_group	note
 鴂	kiik8	kʰik3		
 蟨	kiik8	kʰik3		
 觼	kiik8	kʰik3		
-爝	ziok8	ʦɪ̯o̞k3		
+爝	ziook8	ʦɪ̯o̞k3		
 躩	kok8	kʰɔk3		
 皸	gwang1	kʷɐŋ55		
 麕	kwang2	kʷʰɐŋ25		
@@ -8337,9 +8335,9 @@ chara	jpp	ipa	alt_group	note
 歛	lim5	lim13		
 摙	liing5	liŋ13		
 䕞	long4	lɔŋ22		
-樑	liong4	lɪ̯o̞ŋ22		
+樑	lioong4	lɪ̯o̞ŋ22		
 冫	bing1	pɪŋ55		
-両	liong5	lɪ̯o̞ŋ13		
+両	lioong5	lɪ̯o̞ŋ13		
 靚	liang3	lɪ̯ɐŋ33		
 靚	zing4	ʦɪŋ22		
 膋	liu4	liu22		
@@ -8590,7 +8588,7 @@ chara	jpp	ipa	alt_group	note
 𪙛	nik7	nɪk5	1	
 淰	nam4	nɐm22		
 蹨	niing5	niŋ13		
-孃	niong4	nɪ̯o̞ŋ22		
+孃	nioong4	nɪ̯o̞ŋ22		
 裊	niu5	niu13		
 嬲	nau1	nɐu55		
 臬	nip9	nip2		
@@ -8755,14 +8753,14 @@ chara	jpp	ipa	alt_group	note
 槧	cim3	ʦʰim33		
 蒨	siing4	siŋ22		
 慊	him3	him33		
-瑲	ciong1	ʦʰɪ̯o̞ŋ55		
-斨	ciong1	ʦʰɪ̯o̞ŋ55		
-蜣	giong1	kɪ̯o̞ŋ55		
-蔃	kiong5	kʰɪ̯o̞ŋ13		
-樯	ciong4	ʦʰɪ̯o̞ŋ22		
-鏹	kiong5	kʰɪ̯o̞ŋ13		
+瑲	cioong1	ʦʰɪ̯o̞ŋ55		
+斨	cioong1	ʦʰɪ̯o̞ŋ55		
+蜣	gioong1	kɪ̯o̞ŋ55		
+蔃	kioong5	kʰɪ̯o̞ŋ13		
+樯	cioong4	ʦʰɪ̯o̞ŋ22		
+鏹	kioong5	kʰɪ̯o̞ŋ13		
 磽	haau1	hau55		
-蹻	giok8	kɪ̯o̞k3		草鞋, 通屩，鞋也，麻或草所成，作屐用
+蹻	giook8	kɪ̯o̞k3		草鞋, 通屩，鞋也，麻或草所成，作屐用
 蹻	giu2	kiu25		「蹻蹻」、「蹻勇」
 蹻	hiu1	hiu55		抬起腳來。通「蹺」
 荍	kiu4	kʰiu22		
@@ -8843,12 +8841,12 @@ chara	jpp	ipa	alt_group	note
 确	hok9	hɔk2		磽确，石地。與墝埆同
 囷	kwang1	kʷʰɐŋ55		推導音
 蚺	jim4	jim22		
-瀼	njong4	ȵɪ̯o̞ŋ22	1	推導音
-瀼	jong4	jɪ̯o̞ŋ22	1	推導音
-鬤	njong4	ȵɪ̯o̞ŋ22	1	推導音
-鬤	jong4	jɪ̯o̞ŋ22	1	推導音
-懹	njong4	ȵɪ̯o̞ŋ22	1	推導音
-懹	jong4	jɪ̯o̞ŋ22	1	推導音
+瀼	njoong4	ȵɪ̯o̞ŋ22	1	推導音
+瀼	joong4	jɪ̯o̞ŋ22	1	推導音
+鬤	njoong4	ȵɪ̯o̞ŋ22	1	推導音
+鬤	joong4	jɪ̯o̞ŋ22	1	推導音
+懹	njoong4	ȵɪ̯o̞ŋ22	1	推導音
+懹	joong4	jɪ̯o̞ŋ22	1	推導音
 蕘	jiu4	jiu22		
 遶	jiu4	jiu22		
 鵀	njam4	ȵɐm22	1	
@@ -8895,10 +8893,10 @@ chara	jpp	ipa	alt_group	note
 蜹	jui4	jui22	1	
 𠷀	njang5	ȵɐŋ13	1	
 𠷀	jang5	jɐŋ13	1	
-鄀	njok9	ȵɪ̯o̞k2	1	
-鄀	jok9	jɪ̯o̞k2	1	
+鄀	njook9	ȵɪ̯o̞k2	1	
+鄀	jook9	jɪ̯o̞k2	1	
 焫	naak8	nak3		
-蒻	ngiok9	ŋɪ̯o̞k2		推導音
+蒻	ngiook9	ŋɪ̯o̞k2		推導音
 爇	njiik9	ȵik2	1	
 爇	jiik9	jik2	1	
 洒	slai2	ɬɐi25	1	同「洗」字
@@ -8960,8 +8958,8 @@ chara	jpp	ipa	alt_group	note
 𥔱	siing3	siŋ33		
 謆	siing3	siŋ33		
 鱓	siing5	siŋ13		鱔的異體
-謪	siong1	sɪ̯o̞ŋ55		
-觴	siong1	sɪ̯o̞ŋ55		
+謪	sioong1	sɪ̯o̞ŋ55		
+觴	sioong1	sɪ̯o̞ŋ55		
 莦	saau1	sau55		惡草貌
 莦	sliu1	ɬiu55	2	草根也
 莦	siu1	siu55	2	草根也
@@ -8970,7 +8968,7 @@ chara	jpp	ipa	alt_group	note
 蛸	sliu1	ɬiu55	2	螵蛸
 蛸	siu1	siu55	2	螵蛸
 髾	saau1	sau55		
-杓	siok8	sɪ̯o̞k3		
+杓	siook8	sɪ̯o̞k3		
 卲	siu4	siu22		
 睄	saau3	sau33		
 弽	sip8	sip3		
@@ -9029,11 +9027,11 @@ chara	jpp	ipa	alt_group	note
 沭	sak9	sɐk2		
 縗	cui1	ʦʰui55		
 𣘚	sak7	sɐk5		
-驦	siong1	sɪ̯o̞ŋ55	1	
+驦	sioong1	sɪ̯o̞ŋ55	1	
 驦	song1	sɔŋ55	1	
-礵	siong1	sɪ̯o̞ŋ55	1	
+礵	sioong1	sɪ̯o̞ŋ55	1	
 礵	song1	sɔŋ55	1	
-鸘	siong1	sɪ̯o̞ŋ55	1	
+鸘	sioong1	sɪ̯o̞ŋ55	1	
 鸘	song1	sɔŋ55	1	
 帨	sui3	sui33		
 蕣	sang3	sɐŋ33		
@@ -9439,13 +9437,13 @@ chara	jpp	ipa	alt_group	note
 僩	haang5	haŋ13		
 鋧	hiing4	hiŋ22		
 𨵬	haang4	haŋ22		
-緗	sliong1	ɬɪ̯o̞ŋ55	1	
-緗	siong1	sɪ̯o̞ŋ55	1	
-纕	sliong1	ɬɪ̯o̞ŋ55	1	
-纕	siong1	sɪ̯o̞ŋ55	1	
-蠁	hiong2	hɪ̯o̞ŋ25		
-珦	hiong3	hɪ̯o̞ŋ33		
-曏	hiong3	hɪ̯o̞ŋ33		
+緗	slioong1	ɬɪ̯o̞ŋ55	1	
+緗	sioong1	sɪ̯o̞ŋ55	1	
+纕	slioong1	ɬɪ̯o̞ŋ55	1	
+纕	sioong1	sɪ̯o̞ŋ55	1	
+蠁	hioong2	hɪ̯o̞ŋ25		
+珦	hioong3	hɪ̯o̞ŋ33		
+曏	hioong3	hɪ̯o̞ŋ33		
 虓	haau1	hau55		
 綃	sliu1	ɬiu55	1	
 綃	siu1	siu55	1	
@@ -9618,14 +9616,14 @@ chara	jpp	ipa	alt_group	note
 鷃	aang3	ʔaŋ33		
 醼	jiing3	jiŋ33		
 讌	jiing3	jiŋ33		
-抰	jong1	jɪ̯o̞ŋ55		
-䄃	jong1	jɪ̯o̞ŋ55		
-颺	jong4	jɪ̯o̞ŋ22		
+抰	joong1	jɪ̯o̞ŋ55		
+䄃	joong1	jɪ̯o̞ŋ55		
+颺	joong4	jɪ̯o̞ŋ22		
 卬	ngong4	ŋɔŋ22		我也；通昂，高也，卬貴
-卬	jong5	jɪ̯o̞ŋ13		同「仰」
-痒	jong4	jɪ̯o̞ŋ22		
-瀁	jong4	jɪ̯o̞ŋ22		古文「漾」字
-瀁	jong5	jɪ̯o̞ŋ13		沆瀁
+卬	joong5	jɪ̯o̞ŋ13		同「仰」
+痒	joong4	jɪ̯o̞ŋ22		
+瀁	joong4	jɪ̯o̞ŋ22		古文「漾」字
+瀁	joong5	jɪ̯o̞ŋ13		沆瀁
 殀	jiu1	jiu55		
 葽	jiu1	jiu55		
 喓	jiu1	jiu55		
@@ -9638,7 +9636,7 @@ chara	jpp	ipa	alt_group	note
 蘨	jiu4	jiu22		
 窅	jiu2	jiu25		
 鷕	jiu2	jiu25		
-葯	jok9	jɪ̯o̞k2		
+葯	jook9	jɪ̯o̞k2		
 詏	aau3	ʔau33		
 鋣	je4	jɛ22		
 嘢	nje5	ȵɛ13	1	
@@ -9833,20 +9831,20 @@ chara	jpp	ipa	alt_group	note
 戉	jiik9	jik2		
 刖	njiik9	ȵik2	1	
 刖	jiik9	jik2	1	
-汋	ziok8	ʦɪ̯o̞k3		通酌，盜取
-汋	jok9	jɪ̯o̞k2		水湧出
+汋	ziook8	ʦɪ̯o̞k3		通酌，盜取
+汋	jook9	jɪ̯o̞k2		水湧出
 抈	njiik9	ȵik2	1	
 抈	jiik9	jik2	1	
-礿	jok9	jɪ̯o̞k2		
+礿	jook9	jɪ̯o̞k2		
 玥	njiik9	ȵik2	1	
 玥	jiik9	jik2	1	
 軏	njiik9	ȵik2	1	
 軏	jiik9	jik2	1	
 跀	njiik9	ȵik2	1	
 跀	jiik9	jik2	1	
-龠	jok9	jɪ̯o̞k2		
-瀹	jok9	jɪ̯o̞k2		
-籥	jok9	jɪ̯o̞k2		
+龠	jook9	jɪ̯o̞k2		
+瀹	jook9	jɪ̯o̞k2		
+籥	jook9	jɪ̯o̞k2		
 鸑	ngok9	ŋɔk2		
 熅	vang1	ʋɐŋ55		鬱煙也
 熅	vang3	ʋɐŋ33		以火伸物
@@ -9917,10 +9915,10 @@ chara	jpp	ipa	alt_group	note
 皽	ziing2	ʦiŋ25		
 輚	zaang4	ʦaŋ22		
 虥	zaang4	ʦaŋ22		
-鄣	ziong1	ʦɪ̯o̞ŋ55		
-麞	ziong1	ʦɪ̯o̞ŋ55		
-慞	ziong1	ʦɪ̯o̞ŋ55		
-嫜	ziong1	ʦɪ̯o̞ŋ55		
+鄣	zioong1	ʦɪ̯o̞ŋ55		
+麞	zioong1	ʦɪ̯o̞ŋ55		
+慞	zioong1	ʦɪ̯o̞ŋ55		
+嫜	zioong1	ʦɪ̯o̞ŋ55		
 旐	ziu4	ʦiu22	1	
 旐	siu4	siu22	1	
 嗻	ze1	ʦɛ55		
@@ -10025,15 +10023,15 @@ chara	jpp	ipa	alt_group	note
 迍	tiing4	tʰiŋ22		【迍迍】行動遲緩貌
 窀	zang1	ʦɐŋ55		
 啍	tang1	tʰɐŋ55		沉重緩慢的樣子
-倬	ciok8	ʦʰɪ̯o̞k3		
+倬	ciook8	ʦʰɪ̯o̞k3		
 蝃	dai3	tɐi33		螮的異體
 蝃	ziik8	ʦik3		
-斲	diok8	tɪ̯o̞k3		
-㧻	diok8	tɪ̯o̞k3		
-椓	diok8	tɪ̯o̞k3		
-禚	ziok8	ʦɪ̯o̞k3		
+斲	diook8	tɪ̯o̞k3		
+㧻	diook8	tɪ̯o̞k3		
+椓	diook8	tɪ̯o̞k3		
+禚	ziook8	ʦɪ̯o̞k3		
 篧	kok8	kʰɔk3		
-謶	ziok8	ʦɪ̯o̞k3		
+謶	ziook8	ʦɪ̯o̞k3		
 鷟	zok9	ʦɔk2		
 孖	maa1	ma55		
 緇	zi1	ʦi55		
@@ -10102,15 +10100,15 @@ chara	jpp	ipa	alt_group	note
 龖	dap9	tɐp2		推導音，達合切
 龘	dap9	tɐp2		推導音，音沓，同「龖」，龍騰飛的樣子
 浖	liik9	lik2		
-婥	ciok8	ʦʰɪ̯o̞k3		
-仉	ziong2	ʦɪ̯o̞ŋ25		
+婥	ciook8	ʦʰɪ̯o̞k3		
+仉	zioong2	ʦɪ̯o̞ŋ25		
 魈	sliu1	ɬiu55	1	
 魈	siu1	siu55	1	
 湽	zi1	ʦi55		
 鍿	zi1	ʦi55		
 輺	zi1	ʦi55		
 櫼	zim1	ʦim55		
-𩞃	siong2	sɪ̯o̞ŋ25		
+𩞃	sioong2	sɪ̯o̞ŋ25		
 鼔	gu2	ku25		
 徼	giu3	kiu33		邊界。巡察。「邊徼」，「游徼」
 徼	hiu2	hiu25		徼倖，亦作僥倖
@@ -10192,7 +10190,7 @@ chara	jpp	ipa	alt_group	note
 劌	gwai3	kʷɐi33		
 羋	mei5	mei13		
 劁	ciu4	ʦʰiu22		
-扙	ziong4	ʦɪ̯o̞ŋ22		
+扙	zioong4	ʦɪ̯o̞ŋ22		
 伲	nai4	nɐi22		
 亻	njang4	ȵɐŋ22	1	
 亻	jang4	jɐŋ22	1	
@@ -10237,7 +10235,7 @@ chara	jpp	ipa	alt_group	note
 垡	faak9	fak2		
 墼	gik7	kɪk5		
 壢	lik9	lɪk2		
-諑	diok8	tɪ̯o̞k3		
+諑	diook8	tɪ̯o̞k3		
 坶	muk9	mʊk2		〔坶野〕即「牧野」，古地名
 坶	mou5	mou13		〔壚坶〕壤土，由適當比例的砂粒、粉砂粒和黏粒所組成的土壤
 堖	nou5	nou13		
@@ -10252,7 +10250,7 @@ chara	jpp	ipa	alt_group	note
 艹	cou2	ʦʰou25		
 巹	gang2	kɐŋ25		
 芏	dou4	tou22		
-墚	liong4	lɪ̯o̞ŋ22		
+墚	lioong4	lɪ̯o̞ŋ22		
 芘	bei3	pei33		
 蓯	cung1	ʦʰʊŋ55	1	
 蓯	slung1	ɬʊŋ55	1	
@@ -10287,8 +10285,8 @@ chara	jpp	ipa	alt_group	note
 薜	bok9	pɔk2		一種藥草。山麻，生於山中
 薷	nji4	ȵi22	1	
 薷	ji4	ji22	1	
-葙	sliong1	ɬɪ̯o̞ŋ55	1	
-葙	siong1	sɪ̯o̞ŋ55	1	
+葙	slioong1	ɬɪ̯o̞ŋ55	1	
+葙	sioong1	sɪ̯o̞ŋ55	1	
 蘖	nip9	nip2		
 蘖	jip9	jip2		
 蔿	vai2	ʋɐi25		
@@ -10409,7 +10407,7 @@ chara	jpp	ipa	alt_group	note
 糹	si1	si55		
 紿	doi4	tɔi22		
 綞	do2	tɔ25		
-緔	siong5	sɪ̯o̞ŋ13		
+緔	sioong5	sɪ̯o̞ŋ13		
 驏	zaang2	ʦaŋ25		
 緦	si1	si55		
 繯	vaang4	ʋaŋ22		
@@ -10431,7 +10429,7 @@ chara	jpp	ipa	alt_group	note
 槔	gou1	kou55		
 榍	sliik8	ɬik3	1	
 榍	siik8	sik3	1	
-椋	liong4	lɪ̯o̞ŋ22		
+椋	lioong4	lɪ̯o̞ŋ22		
 樘	tong4	tʰɔŋ22		
 樾	jiik9	jik2		
 櫧	zi1	ʦi55		
@@ -10449,8 +10447,8 @@ chara	jpp	ipa	alt_group	note
 甏	paang1	pʰaŋ55		
 暾	tang1	tʰɐŋ55		
 賫	zai1	ʦɐi55		
-强	kiong4	kʰɪ̯o̞ŋ22		强大
-强	kiong5	kʰɪ̯o̞ŋ13		勉强
+强	kioong4	kʰɪ̯o̞ŋ22		强大
+强	kioong5	kʰɪ̯o̞ŋ13		勉强
 枘	njui4	ȵui22	1	
 枘	jui4	jui22	1	
 犋	gei4	kei22		
@@ -10479,7 +10477,7 @@ chara	jpp	ipa	alt_group	note
 炻	siak9	sɪ̯ɐk2		
 烀	fu1	fu55		
 焐	ng4	ŋ̍22		
-熗	ciong3	ʦʰɪ̯o̞ŋ33		
+熗	cioong3	ʦʰɪ̯o̞ŋ33		
 灬	fo2	fɔ25		古同「火」
 灬	biu1	piu55		烈火
 户	fu4	fu22	1	文讀/白讀
@@ -10544,7 +10542,7 @@ chara	jpp	ipa	alt_group	note
 鐓	dui4	tui22	1	
 鑹	ciing3	ʦʰiŋ33		
 鑔	caa2	ʦʰa25		
-錆	ciong1	ʦʰɪ̯o̞ŋ55		
+錆	cioong1	ʦʰɪ̯o̞ŋ55		
 穭	lui5	lui13		
 鴝	kei4	kʰei22		
 鵓	buuk9	puk2		
@@ -10567,7 +10565,7 @@ chara	jpp	ipa	alt_group	note
 袼	gok8	kɔk3		
 裉	kang3	kʰɐŋ33		
 裰	ziik8	ʦik3		
-繦	kiong5	kʰɪ̯o̞ŋ13		
+繦	kioong5	kʰɪ̯o̞ŋ13		
 耖	caau3	ʦʰau33		
 耠	hap9	hɐp2		
 耮	lou4	lou22		
@@ -10582,13 +10580,13 @@ chara	jpp	ipa	alt_group	note
 蚋	jui4	jui22	1	
 蚝	hou4	hou22		
 衤	ji1	ji55		同「衣」。用作偏旁
-蛘	jong5	jɪ̯o̞ŋ13		同「癢」
-蛘	jong4	jɪ̯o̞ŋ22		米象，米穀中的小黑甲蟲
+蛘	joong5	jɪ̯o̞ŋ13		同「癢」
+蛘	joong4	jɪ̯o̞ŋ22		米象，米穀中的小黑甲蟲
 蛑	mau4	mɐu22		
 蝽	cang1	ʦʰɐŋ55		
 蝻	naam4	nam22		
 蝰	kwai1	kʷʰɐi55		
-蟓	ziong4	ʦɪ̯o̞ŋ22		
+蟓	zioong4	ʦɪ̯o̞ŋ22		
 蟮	siing4	siŋ22	1	
 蟮	siing5	siŋ13	1	
 蠊	lim4	lim22		
@@ -10685,7 +10683,7 @@ chara	jpp	ipa	alt_group	note
 毁	fai2	fɐi25		
 蹽	liu4	liu22		
 庉	tiing4	tʰiŋ22		
-錩	ciong1	ʦʰɪ̯o̞ŋ55		
+錩	cioong1	ʦʰɪ̯o̞ŋ55		
 啒	gwak7	kʷɐk5		
 䠻	kung3	kʰʊŋ33		
 䩼	fung4	fʊŋ22		
@@ -10698,11 +10696,11 @@ chara	jpp	ipa	alt_group	note
 𡿩	liik9	lik2		水流貎
 麫	miing4	miŋ22		
 𨶿	dang1	tɐŋ55		
-䤀	jok9	jɪ̯o̞k2		
-婼	ciok8	ʦʰɪ̯o̞k3		不順從
-婼	jok9	jɪ̯o̞k2		婼羌: 中國漢代西域國名
-楉	jok9	jɪ̯o̞k2		
-渃	jok9	jɪ̯o̞k2		渃水；渃溪
+䤀	jook9	jɪ̯o̞k2		
+婼	ciook8	ʦʰɪ̯o̞k3		不順從
+婼	jook9	jɪ̯o̞k2		婼羌: 中國漢代西域國名
+楉	jook9	jɪ̯o̞k2		
+渃	jook9	jɪ̯o̞k2		渃水；渃溪
 渃	je4	jɛ22		渃城
 靐	bang4	pɐŋ22		
 䨻	baang4	paŋ22		
@@ -10744,7 +10742,7 @@ chara	jpp	ipa	alt_group	note
 皛	kiu5	kʰiu13		明也，顯也
 𠦄	vai2	ʋɐi25		
 㽓	sang1	sɐŋ55		
-䖃	jok9	jɪ̯o̞k2		
+䖃	jook9	jɪ̯o̞k2		
 䆐	gok8	kɔk3		同「國」
 㠭	ziing2	ʦiŋ25		
 䲜	jip9	jip2		
