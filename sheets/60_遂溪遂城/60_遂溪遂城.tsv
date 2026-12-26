@@ -1411,7 +1411,8 @@ chara	jpp	ipa	alt_group	note
 弊	bai4	pɐi22		
 幣	bai4	pɐi22		
 輟	ziik8	ʦik3		
-啜	ziik8	ʦik3		
+啜	ziik8	ʦik3		文讀
+啜	cwe1	ʦʰʷɛ55		白讀，或爲借字，｛大吃一餐｝之意，借自遂城黎話
 綴	zui3	ʦui33		
 滯	zai3	ʦɐi33		文讀：「滯留」
 滯	zai4	ʦɐi22		白讀，表示「飽了，膩了」；鬱滯
@@ -2271,10 +2272,8 @@ chara	jpp	ipa	alt_group	note
 越	jiik9	jik2		
 髮	faak8	fak3		
 發	faak8	fak3		
-罰	faak9	fak2	1	
-罰	fak9	fɐk2	1	
-拔	baak9	pak2	1	
-拔	bak9	pɐk2	1	
+罰	faak9	fak2		
+拔	baak9	pak2		
 筏	faak9	fak2		
 伐	faak9	fak2		
 襪	mak9	mɐk2		
@@ -2558,8 +2557,10 @@ chara	jpp	ipa	alt_group	note
 編	biing1	piŋ55	1	
 胼	ping4	pʰɪŋ22		
 眠	miing4	miŋ22		
-典	diing2	tiŋ25		
-腆	tiing2	tʰiŋ25		
+典	diing2	tiŋ25	1	推導音/習讀音
+典	dim2	tim25	1	推導音/習讀音
+腆	tiing2	tʰiŋ25	1	推導音
+腆	tim2	tʰim25	1	推導音
 靦	miing5	miŋ13		
 繭	gaang2	kaŋ25		
 犬	hiing2	hiŋ25		
@@ -2678,7 +2679,8 @@ chara	jpp	ipa	alt_group	note
 禱	dou2	tou25		
 套	tou3	tʰou33		
 討	tou2	tʰou25		
-道	dou4	tou22		
+道	dou4	tou22		道理
+道	dou3	tou33		難道。知道
 稻	dou4	tou22		
 腦	nou5	nou13		
 惱	nou5	nou13		
@@ -4410,7 +4412,8 @@ chara	jpp	ipa	alt_group	note
 攬	laam2	lam25		
 覽	laam2	lam25		
 欖	laam2	lam25		
-橄	gaam2	kam25		
+橄	gaam2	kam25		文讀
+橄	gaa1	ka55		白讀，～欖
 敢	gaam2	kam25		
 喊	haam3	ham33		
 暫	zaam4	ʦam22		
@@ -4477,15 +4480,15 @@ chara	jpp	ipa	alt_group	note
 眨	zaam2	ʦam25		
 插	caap8	ʦʰap3		
 夾	gaap8	kap3		夾硬；夾萬
-夾	giap9	kɪ̯ɐp2		文讀：夾仔
-夾	kiap9	kʰɪ̯ɐp2		白讀，表示空間很窄
+夾	giap9	kɪ̯ɐp2		〔～仔〕夾子；〔～菜食〕夾菜食
 掐	haap8	hap3		
-掐	de4	tɛ22		訓讀
+掐	de4	tɛ22		訓讀，｛擠、掐｝義；〔～牙膏〕擠牙膏
 恰	haap8	hap3	1	
 恰	hap7	hɐp5	1	
 洽	hap7	hɐp5		
 峽	haap9	hap2		
-狹	haap9	hap2		
+狹	haap9	hap2		文讀
+狹	kiap9	kʰɪ̯ɐp2		白讀，表示空間很窄
 凹	nap7	nɐp5		
 廉	lim4	lim22		
 鐮	lim4	lim22		
@@ -4726,7 +4729,8 @@ chara	jpp	ipa	alt_group	note
 挖	vaak8	ʋak3		
 碗	vuung2	ʋuŋ25		
 碟	dip9	tip2		
-碘	diing2	tiŋ25		
+碘	diing2	tiŋ25	1	推導音/習讀音
+碘	dim2	tim25	1	推導音/習讀音
 碳	taang3	tʰaŋ33		
 碰	pung3	pʰʊŋ33		
 觔	gang1	kɐŋ55		
@@ -4921,7 +4925,8 @@ chara	jpp	ipa	alt_group	note
 咪	mi1	mi55		貓咪
 咪	mi4	mi22		口語用詞，相當於「不」，「咪就係......」=「不就是......」
 咕	gu1	ku55		
-咖	kaa3	kʰa33		
+咖	kaa3	kʰa33		咖啡
+咖	kaa1	kʰa55		大咖
 咐	fu3	fu33		
 咒	zau3	ʦɐu33		
 咚	dung1	tʊŋ55		
@@ -7459,12 +7464,13 @@ chara	jpp	ipa	alt_group	note
 鉿	gaap8	kap3		穿透的聲音：鉿然有穿
 鉿	haa1	ha55		金屬元素，符號Hf
 鉿	hap9	hɐp2		鉿匝
-犉	sang4	sɐŋ22		
-踳	cang2	ʦʰɐŋ25	1	
-踳	ciing2	ʦʰiŋ25	1	
-踔	ciok8	ʦʰɪ̯o̞k3		
-辵	ciok8	ʦʰɪ̯o̞k3		
-歠	ziik8	ʦik3		
+犉	sang4	sɐŋ22		推導音
+踳	cang2	ʦʰɐŋ25	1	推導音
+踳	ciing2	ʦʰiŋ25	1	推導音
+踔	ciok8	ʦʰɪ̯o̞k3		推導音
+辵	ciok8	ʦʰɪ̯o̞k3		推導音
+歠	ziik8	ʦik3		文讀，推導音
+歠	cwe1	ʦʰʷɛ55		白讀，或爲借字，同「啜」，｛大吃一餐｝之意，借自遂城黎話
 骴	ci1	ʦʰi55		
 堲	zik7	ʦɪk5		
 佌	ci2	ʦʰi25		
